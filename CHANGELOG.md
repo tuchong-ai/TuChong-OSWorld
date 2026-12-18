@@ -3,6 +3,31 @@
 All notable changes to the public Tuchong-OSWorld dataset are documented
 here. Versions follow the Tuchong-OSWorld dataset release version.
 
+## Unreleased — post-v3.1.0 audit documentation corrections
+
+- Corrected v3.0.0 leftovers in `README.md` / `README.zh-CN.md` (five task
+  images, all five tasks in `harbor/dataset.toml`, flat task layout).
+- Clarified trajectory layout: every attempt has `trajectory.json`,
+  screenshots, `verifier/`, `artifacts/`, `final_answer.txt`, and
+  `summary.json`; `episodes/` logs are present in the recorded failure
+  attempts (13/13) and absent from success attempts (0/3).
+- Corrected screenshot wording: 2,232 WebP files total = 2,216 observation
+  references + 16 initial screenshots.
+- Clarified `CHECKSUMS.sha256` scope (7,202 checksummed payload files;
+  `README*`, `LICENSE`, `CITATION.cff`, `.gitignore`, `assets/`, and
+  `CHECKSUMS.sha256` itself excluded by design) and the `shasum` behavior
+  before the Release image archive is downloaded.
+- Replaced the stale `RELEASE_AUDIT.md` reference in
+  `docs/VERIFIER_SPEC.md`; fixed the `osworld/adapter/run_task.py --task`
+  help text and the `tools/verify_dataset.py` "demo tasks" message.
+- Added missing third-party notices (`python-docx`, `reportlab`, Debian
+  Python packages, and Harbor's external `computer-1` agent template).
+- No task instructions, verifier code, expected values, Docker images, or
+  trajectory data changed.
+- Open legal/owner confirmations still required: `LICENSE` scope for
+  v3.1.0 content, the GPL-2.0-or-later `tap-file-roller.c` helper, and
+  third-party model-output/Harbor-prompt rights in the trajectory dataset.
+
 ## v3.1.0 — 2026-12-18
 
 Public release expansion: all five Tuchong-OSWorld 3.0 tasks are now public,

@@ -33,7 +33,7 @@
 - **成功轨迹**：完成运行且官方评分 `reward=1.0`（全部固定验证器检查通过）的轨迹。
 - **模型失败轨迹**：完成运行、评分有效（`reward_valid=true`，无环境异常）且 `reward<1.0` 由模型自身输出或行为导致的轨迹；环境/工具故障、中止运行与验证器误判不计入。
 - **数量**：`task_01` 0 成功 / 6 失败；`task_02` 0 / 3；`task_03` 1 / 0；`task_04` 1 / 0；`task_05` 1 / 4；合计 **3 条成功 / 13 条模型失败 / 16 条轨迹**，**2,232 张截图**。
-- **目录**：`trajectories/task_0X/{success,failed/<attempt_label>}/`；每次尝试包含 `trajectory.json`（ATIF JSON）、`screenshot_*.webp`、`episodes/`、`verifier/`、`artifacts/`、`final_answer.txt` 与 `summary.json`。OSWorld 任务 JSON 的 `trajectory` 字段指向对应 `trajectories/task_0X` 目录。
+- **目录**：`trajectories/task_0X/{success,failed/<attempt_label>}/`；每次尝试包含 `trajectory.json`（ATIF JSON）、`screenshot_*.webp`、`verifier/`、`artifacts/`、`final_answer.txt` 与 `summary.json`；记录的失败尝试还包含 `episodes/` 提示/响应日志。OSWorld 任务 JSON 的 `trajectory` 字段指向对应 `trajectories/task_0X` 目录。
 - **来源配置**：Harbor 0.27.0，agent `computer-1` v1.0.0，模型 `anthropic/deepseek-v4.1-flash`（`anthropic_messages`），启用截图，1280×800，temperature 0.7，未显式设置 `reasoning_effort`/thinking budget。字段说明与使用示例见 `trajectories/README.md` 与 `docs/TRAJECTORY_FORMAT.md`。
 
 ## 公开版本与范围
@@ -65,7 +65,7 @@
 | 进程守卫安全矩阵 | 14/14 PASS |
 | GUI / PyAutoGUI 行为矩阵 | 12/12 PASS |
 | 数据集完整性（`tools/verify_dataset.py`） | ALL PASS（任务 + 轨迹 + 校验和） |
-| 轨迹数据集 | 3 成功 / 13 模型失败 / 16 总计；数量、路径、检查结果、ATIF 与 2,232 张截图引用均校验通过 |
+| 轨迹数据集 | 3 成功 / 13 模型失败 / 16 总计；数量、路径、检查结果、ATIF 与 2,232 张 WebP 截图均校验通过（2,216 条观测引用 + 16 张初始截图） |
 
 详细结果与遗留风险见 Release 说明与包内文档。
 
@@ -84,7 +84,7 @@ OSWorld 适配器默认处于 **strict** 模式：模型动作仅限受保护的
 - 验证器镜像：钉定 `python:3.12-slim` digest + 固定版本 PyPI 包（`openpyxl==3.1.5`、`pypdf==5.1.0`、`python-docx==1.1.2`）。
 - 初始状态由 root 执行的 `init_state.py` 确定性生成（固定 zip 时间戳与文档元数据）。
 - 预构建 arm64 镜像归档作为 GitHub Release 资产发布；源码构建使用 `harbor/build.sh`（需要访问固定 Debian 快照与验证器 pip 依赖）。
-- `tools/verify_dataset.py` 校验 bundle/index/checksum/任务/OSWorld/轨迹一致性；`CHECKSUMS.sha256` 覆盖全部载荷文件与镜像归档。
+- `tools/verify_dataset.py` 校验 bundle/index/checksum/任务/OSWorld/轨迹一致性；`CHECKSUMS.sha256` 覆盖全部 7,202 个被校验载荷文件与镜像归档（元数据文档按设计排除）。
 
 ## 字段与泄漏边界
 

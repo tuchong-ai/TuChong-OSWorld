@@ -103,8 +103,8 @@ contradiction, negation, duplicate, missing, extra, cross-file inconsistency,
 adversarial corrupt input, and regression cases). Expected rewards are declared
 by the test cases, not derived from the verifier. All five public tasks passed
 104/104 independent cases (task_01 18, task_02 25, task_03 29, task_04 16,
-task_05 16); see the dataset validation records in Release notes and
-`RELEASE_AUDIT.md`.
+task_05 16); see the validation summary in `DATA_CARD.md` (Release Evidence)
+and the GitHub Release notes.
 
 Semantic boundaries that are intentionally not auto-adjudicated are limited to
 free-form prose quality beyond the required facts, creative synonyms outside

@@ -104,7 +104,7 @@ This repository contains the complete five-task public release:
 | Estimated GUI actions · 预计 GUI 动作 | 380 |
 | Difficulty labels (rubric) · 难度标签（规则标注） | L3 ×3, L4 ×2 |
 | Formats · 数据格式 | Harbor-native + OSWorld-compatible |
-| Trajectory trajectories · 轨迹数量 | 3 success / 13 model-failure / 16 total (2,232 screenshots) |
+| Trajectories · 轨迹数量 | 3 success / 13 model-failure / 16 total (2,232 screenshots) |
 | Verified runtime architecture · 已验证架构 | `linux/arm64` |
 | Docker images · 镜像 | 1 base + 5 task images |
 | Task package version · 任务包版本 | `3.0.0` (`v3.1.0` public packaging) |
@@ -138,10 +138,11 @@ agent against the five task packages:
   to model output/actions. Environment/tooling failures, aborted runs, and
   verifier false-negative cases are excluded.
 - Each task directory follows `trajectories/task_0X/` with `success/` and
-  `failed/<attempt_label>/` subdirectories; each attempt contains
-  `trajectory.json` (ATIF JSON), WebP screenshots, `episodes/`, `verifier/`,
-  `artifacts/`, `final_answer.txt`, and `summary.json`. Each OSWorld task JSON's
-  `trajectory` field points to the matching `trajectories/task_0X` directory.
+  `failed/<attempt_label>/` subdirectories; every attempt contains
+  `trajectory.json` (ATIF JSON), WebP screenshots, `verifier/`, `artifacts/`,
+  `final_answer.txt`, and `summary.json`; recorded failure attempts also contain
+  `episodes/` prompt/response logs. Each OSWorld task JSON's `trajectory` field
+  points to the matching `trajectories/task_0X` directory.
 - Machine-readable counts, paths, and per-file hashes are in
   [`trajectories/MANIFEST.json`](trajectories/MANIFEST.json); field-level
   format and parsing examples are in
@@ -247,7 +248,7 @@ curl -L -o images/TuChong-OSWorld-v3.1.0-images-arm64.tar.zst \
   https://github.com/tuchong-ai/TuChong-OSWorld/releases/download/v3.1.0/TuChong-OSWorld-v3.1.0-images-arm64.tar.zst
 
 # 3) Verify integrity · 校验完整性
-shasum -a 256 -c CHECKSUMS.sha256        # all files + trajectories OK
+shasum -a 256 -c CHECKSUMS.sha256        # checksummed payloads + trajectories OK (image asset downloaded in step 2)
 python3 tools/verify_dataset.py .         # task + trajectory structural verification
 
 # 4) Load the six Docker images · 加载六个 Docker 镜像
@@ -281,9 +282,9 @@ python3 tools/verify_dataset.py .
 ls trajectories/
 ```
 
-**One-shot archive · 一站式完整包**: `TuChong-OSWorld-v3.1.0.tar.zst` (Release asset) contains this repository at tag `v3.1.0` plus the image archive, so after extraction `shasum -a 256 -c CHECKSUMS.sha256` verifies every file without further downloads.
+**One-shot archive · 一站式完整包**: `TuChong-OSWorld-v3.1.0.tar.zst` (Release asset) contains this repository at tag `v3.1.0` plus the image archive, so after extraction `shasum -a 256 -c CHECKSUMS.sha256` verifies all 7,202 checksummed files without further downloads. (`README*`, `LICENSE`, `CITATION.cff`, `.gitignore`, `assets/`, and `CHECKSUMS.sha256` itself are excluded from checksum coverage by design; see `tools/verify_dataset.py`.)
 
-**一站式压缩包** `TuChong-OSWorld-v3.1.0.tar.zst`（Release 资产）包含本仓库 `v3.1.0` 全部内容及镜像归档，解压后开箱即可通过 `CHECKSUMS.sha256` 校验全部文件。
+**一站式压缩包** `TuChong-OSWorld-v3.1.0.tar.zst`（Release 资产）包含本仓库 `v3.1.0` 全部内容及镜像归档，解压后开箱即可通过 `CHECKSUMS.sha256` 校验全部 7,202 个被校验文件。（`README*`、`LICENSE`、`CITATION.cff`、`.gitignore`、`assets/` 与 `CHECKSUMS.sha256` 自身按设计不纳入校验覆盖范围，详见 `tools/verify_dataset.py`。）
 
 ---
 
@@ -316,7 +317,7 @@ and verified by the separate verifier environment. Full details and digests:
 The `harbor/` directory is a Harbor-native dataset:
 
 ```bash
-cd harbor && bash build.sh        # build base + three task images (or docker load the Release archive)
+cd harbor && bash build.sh        # build base + five task images (or docker load the Release archive)
 cd ..
 harbor lint harbor/tasks/task_01_vendor_reconciliation
 harbor run -p harbor/tasks/task_01_vendor_reconciliation -a oracle --job-name demo_oracle_t01 --yes
@@ -326,7 +327,7 @@ harbor run -p harbor/tasks/task_01_vendor_reconciliation -a nop    --job-name de
 - Task schema `1.4`; tested with Harbor `0.27.0`.
 - `[verifier] environment_mode = "separate"` — the verifier runs in a fresh container built from `tests/Dockerfile` against collected artifacts.
 - `[environment].docker_image` points at the prebuilt task image tags; Harbor uses locally present images. Build them with `harbor/build.sh` or load the Release archive first.
-- `harbor/dataset.toml` lists the demo tasks and task-tree digests.
+- `harbor/dataset.toml` lists all five tasks and task-tree digests.
 
 See [`harbor/README.md`](harbor/README.md) and [`docs/HARBOR_FORMAT.md`](docs/HARBOR_FORMAT.md).
 
@@ -348,7 +349,7 @@ Key boundaries:
 - **Strict mode (default):** model actions are limited to guarded Python `pyautogui` commands (`/execute` with `["python","-c",code]`, `/run_python`); bash/shell/non-Python requests return HTTP 403.
 - **Compat mode (`OSWORLD_ADAPTER_ALLOW_BASH=1`):** required by official bash-capable OSWorld agents; explicitly **not GUI-only** — do not mix with strict GUI-only results.
 - **Docker provider, not VM snapshot:** task JSON `snapshot` fields are legacy metadata; reset starts a fresh container.
-- **Runner:** use `osworld/adapter/run_task.py` or `from adapter.install import install`; stock upstream `run.py` does not consume the flat demo layout directly.
+- **Runner:** use `osworld/adapter/run_task.py` or `from adapter.install import install`; stock upstream `run.py` does not consume the flat task layout used here directly.
 - **Scores match Harbor:** the same `tests/verify.py` runs via the `osw_task_verifier` metric, with identical reward and check counts.
 - **Trajectory link:** each task JSON `trajectory` field points to `trajectories/task_0X`; see [`docs/TRAJECTORY_FORMAT.md`](docs/TRAJECTORY_FORMAT.md).
 
@@ -367,9 +368,9 @@ See [`osworld/README.md`](osworld/README.md) and [`docs/OSWORLD_FORMAT.md`](docs
 | Verifier mutation matrix | 104/104 independent cases PASS across the five tasks (18/25/29/16/16; Oracle, NOP, positive/negative mutation, contradiction, negation, duplicate, missing, extra, adversarial corrupt input, regression) |
 | Process guard security | Guard matrix 14/14 PASS — startup-hook isolation, loader/procfs aliases, TOCTOU, syscall denials, dispatcher peer auth, D-Bus activation block |
 | GUI / PyAutoGUI behavior | 12/12 PASS — real X11 state changes through the strict adapter and shim |
-| Trajectory dataset integrity | 3 success + 13 model-failure trajectories; counts/paths/checks match, all ATIF trajectories parse, all screenshot paths resolve, 2,232 WebP screenshots; enforced by `tools/verify_dataset.py` |
-| Dataset integrity | `tools/verify_dataset.py` ALL PASS; `CHECKSUMS.sha256` covers every payload file and the image archive |
-| Security / license scan | No credentials, host paths, internal URLs, or bundled third-party creative assets |
+| Trajectory dataset integrity | 3 success + 13 model-failure trajectories; counts/paths/checks match, all ATIF trajectories parse, all 2,216 observation screenshot references resolve (2,232 WebP screenshots including 16 initial screenshots); enforced by `tools/verify_dataset.py` |
+| Dataset integrity | `tools/verify_dataset.py` ALL PASS; `CHECKSUMS.sha256` covers all 7,202 checksummed payload files and the image archive (metadata docs excluded by design) |
+| Security / license scan | No credentials, host paths, or internal URLs; third-party runtime and agent notices are in `THIRD_PARTY_NOTICES.md` |
 
 **Verifier design.** Every check is named and independent; expected values are stored in `tests/expected.json` and golden fixtures. The verifier never trusts task input blindly: it parses workbook/PDF/DOCX/state/archive contents structurally, applies semantic rules where required (for example affirmative duplicate-charge reason and email negation/contradiction handling in `task_03`), and rejects duplicates, extra rows/columns/records, missing items, cross-file inconsistencies, and modified collateral state.
 

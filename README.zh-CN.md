@@ -114,7 +114,7 @@ This repository contains the complete five-task public release: all five tasks i
 
 - **成功轨迹（Success）**：完成运行且官方评分 `reward=1.0`（全部固定验证器检查通过）的轨迹。
 - **失败轨迹（Failure）**：完成运行、评分有效（`reward_valid=true`，无环境异常）且 `reward<1.0` 由模型输出/行为导致的轨迹；环境/工具故障、中止运行与验证器误判不计入。
-- 目录按任务组织：`trajectories/task_0X/{success,failed/<attempt_label>}`；每次尝试包含 `trajectory.json`（ATIF JSON）、WebP 截图、`episodes/`、`verifier/`、`artifacts/`、`final_answer.txt` 与 `summary.json`。每个 OSWorld 任务 JSON 的 `trajectory` 字段指向对应 `trajectories/task_0X` 目录。
+- 目录按任务组织：`trajectories/task_0X/{success,failed/<attempt_label>}`；每次尝试包含 `trajectory.json`（ATIF JSON）、WebP 截图、`verifier/`、`artifacts/`、`final_answer.txt` 与 `summary.json`；记录的失败尝试还包含 `episodes/` 提示/响应日志。每个 OSWorld 任务 JSON 的 `trajectory` 字段指向对应 `trajectories/task_0X` 目录。
 - 机器可读的数量、路径与逐文件哈希见 [`trajectories/MANIFEST.json`](trajectories/MANIFEST.json)；字段说明与解析示例见 [`docs/TRAJECTORY_FORMAT.md`](docs/TRAJECTORY_FORMAT.md) 与 [`trajectories/README.md`](trajectories/README.md)。
 
 **轨迹统计**：当前收集共 3 条官方成功轨迹、13 条模型失败轨迹、16 条轨迹，覆盖 5 个任务；其中 task_03/task_04 没有符合条件的模型失败轨迹，task_01/task_02 暂无官方 `reward=1.0` 成功轨迹。
@@ -229,7 +229,7 @@ python3 tools/verify_dataset.py .
 ls trajectories/
 ```
 
-**一站式完整包** `TuChong-OSWorld-v3.1.0.tar.zst`（Release 资产）包含本仓库 `v3.1.0` 全部内容及镜像归档，解压后开箱即可通过 `CHECKSUMS.sha256` 校验全部文件。
+**一站式完整包** `TuChong-OSWorld-v3.1.0.tar.zst`（Release 资产）包含本仓库 `v3.1.0` 全部内容及镜像归档，解压后开箱即可通过 `CHECKSUMS.sha256` 校验全部 7,202 个被校验文件。（`README*`、`LICENSE`、`CITATION.cff`、`.gitignore`、`assets/` 与 `CHECKSUMS.sha256` 自身按设计不纳入校验覆盖范围，详见 `tools/verify_dataset.py`。）
 
 ---
 
@@ -311,9 +311,9 @@ PYTHONPATH=osworld python3 osworld/adapter/run_task.py \
 | 验证器变异矩阵 | 五个任务 104/104 独立用例 PASS（18/25/29/16/16：Oracle、NOP、正/负向变异、矛盾、否定、重复、缺失、多余、跨文件不一致、对抗性损坏输入、回归） |
 | 进程守卫安全 | 守卫矩阵 14/14 PASS |
 | GUI / PyAutoGUI 行为 | 12/12 PASS |
-| 轨迹数据集完整性 | 3 条成功 + 13 条模型失败轨迹；数量/路径/检查结果一致，ATIF 全部可解析，2,232 张 WebP 截图引用全部可解析；由 `tools/verify_dataset.py` 强制校验 |
-| 数据集完整性 | `tools/verify_dataset.py` ALL PASS；`CHECKSUMS.sha256` 覆盖全部载荷文件与镜像归档 |
-| 安全 / 许可扫描 | 无凭据、主机路径、内部 URL 或内置第三方创意素材 |
+| 轨迹数据集完整性 | 3 条成功 + 13 条模型失败轨迹；数量/路径/检查结果一致，ATIF 全部可解析，2,216 条观测截图引用全部可解析（共 2,232 张 WebP 截图，含 16 张初始截图）；由 `tools/verify_dataset.py` 强制校验 |
+| 数据集完整性 | `tools/verify_dataset.py` ALL PASS；`CHECKSUMS.sha256` 覆盖全部 7,202 个被校验载荷文件与镜像归档（元数据文档按设计排除） |
+| 安全 / 许可扫描 | 无凭据、主机路径或内部 URL；第三方运行时与 Agent 声明见 `THIRD_PARTY_NOTICES.md` |
 
 **验证器设计**：每项检查均有名称且相互独立；期望值保存在 `tests/expected.json` 与 golden 夹具中；验证器结构化解析工作簿/PDF/DOCX/状态/压缩包内容，必要时应用语义规则（如 `task_03` 的肯定式重复扣费原因与邮件否定/矛盾检测），并拒绝重复、多余行/列/记录、缺失项、跨文件不一致及旁路状态被修改。
 
@@ -390,7 +390,7 @@ The public release data in this repository — all five task packages and the tr
 | 🌐 **AIGC 数据平台** | [stock.tuchong.com/landing-page/aigc](https://stock.tuchong.com/landing-page/aigc?source=tc_pc_home) |
 | 🏢 **组织** | [github.com/tuchong-ai](https://github.com/tuchong-ai) |
 
-如果需要更大规模的任务数据、更多应用场景、定制化 Benchmark 环境或完整数据集商业授权，可联系图虫 AI 实验室。
+如果需要更大规模的任务数据、更多应用场景、定制化 Benchmark 环境或商业授权，可联系图虫 AI 实验室。
 
 ---
 

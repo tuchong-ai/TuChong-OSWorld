@@ -27,7 +27,7 @@ DELIVERY_ROOT = Path(__file__).resolve().parents[2]
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--task", required=True, help="task_01, task_03, or task_05")
+    ap.add_argument("--task", required=True, help="task_01, task_02, task_03, task_04, or task_05")
     ap.add_argument("--mode", choices=["oracle", "nop"], default="oracle")
     ap.add_argument("--out", required=True)
     ap.add_argument("--osworld-dir", default=os.environ.get("OSWORLD_DIR", ""))

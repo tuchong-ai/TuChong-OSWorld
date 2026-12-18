@@ -370,7 +370,7 @@ def verify(repo: Path) -> bool:
         f"{len(osw_index)} vs {declared_count}",
     )
     all_ok &= check(
-        "osworld task UUID lists cover exactly the demo tasks",
+        "osworld task UUID lists cover exactly the five tasks",
         sorted(safe_read_json(repo / "osworld" / "evaluation_examples" / "test_all.json") or []) == sorted(uuids)
         and sorted(safe_read_json(repo / "osworld" / "evaluation_examples" / "test_small.json") or []) == sorted(uuids),
     )

@@ -38,6 +38,9 @@ trajectories/task_0X/
         └── summary.json
 ```
 
+Success attempts omit `episodes/`; the `episodes/episode-*/` prompt/response
+logs are included with the recorded failure attempts.
+
 ### `trajectory.json` (ATIF)
 
 The canonical trajectory file is a JSON object emitted by Harbor's
@@ -113,6 +116,12 @@ Verify the whole repository (including trajectories) with:
 shasum -a 256 -c CHECKSUMS.sha256
 python3 tools/verify_dataset.py .
 ```
+
+`CHECKSUMS.sha256` covers 7,202 checksummed data payload files including
+`trajectories/`; `README*`, `LICENSE`, `CITATION.cff`, `.gitignore`, `assets/`,
+and `CHECKSUMS.sha256` itself are excluded by design. If the Release image
+archive has not been downloaded into `images/`, `shasum` reports that single
+asset as unreadable while `tools/verify_dataset.py` skips it.
 
 `tools/verify_dataset.py` checks manifest consistency, task-to-directory links,
 trajectory counts, JSON validity, screenshot path resolution, and absence of

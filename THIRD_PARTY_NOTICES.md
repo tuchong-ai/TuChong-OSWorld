@@ -25,11 +25,14 @@ installed in the images under `/usr/share/doc/<package>/copyright`.
 | zip / unzip | `3.0-13+deb12u1` / `6.0-28+deb12u1` | Info-ZIP license | http://www.info-zip.org/ |
 | Xvfb / X11 utilities | Debian bookworm packages | MIT/X11-style | https://www.x.org/ |
 | Python | `3.11.2-*` (task images), `3.12-slim` (verifier image) | PSF-2.0 | https://www.python.org/ |
-| openpyxl | `3.1.5` (verifier image) | MIT | https://openpyxl.readthedocs.io/ |
-| pypdf | `5.1.0` (verifier image) | BSD-3-Clause | https://pypdf.readthedocs.io/ |
+| openpyxl | `3.1.5` (task_01 verifier image); Debian `python3-openpyxl` `3.0.9-1` (task_01 image) | MIT | https://openpyxl.readthedocs.io/ |
+| pypdf | `5.1.0` (verifier images for task_01, task_02, task_05) | BSD-3-Clause | https://pypdf.readthedocs.io/ |
+| python-docx | `1.1.2` (task_02 verifier image); Debian `python3-docx` `0.8.11+dfsg1-5` (task_02 image) | MIT (Expat) | https://github.com/python-openxml/python-docx |
+| reportlab | Debian `python3-reportlab` `3.6.12-1+deb12u1` (task_05 image) | BSD-3-Clause (LibHnj: LGPL/MPL) | https://www.reportlab.com/ |
 | Pillow | Debian `python3-pil` (task images) | HPND | https://python-pillow.org/ |
 | DejaVu fonts | Debian `fonts-dejavu-core` | Bitstream Vera / DejaVu license | https://dejavu-fonts.github.io/ |
 | OSWorld harness (external, not vendored) | upstream commit `824274da89357f35f0be3d2dcb5c1f568c0ebf80` | Apache-2.0 | https://github.com/xlang-ai/OSWorld |
+| Harbor framework / computer-1 agent (external, not vendored) | `0.27.0` (tested); agent `computer-1` `1.0.0` | Apache-2.0 | https://github.com/harbor-framework/harbor |
 
 ## Generated assets and original code
 
@@ -44,6 +47,10 @@ installed in the images under `/usr/share/doc/<package>/copyright`.
   to match the Thunar archive-plugin interface; its source is included.
 - `osworld/evaluation_examples/examples/*.json` use the public OSWorld task
   JSON schema (Apache-2.0); the task content is Tuchong AI Lab's.
+- Trajectory episode logs retain the system prompt/template of Harbor's
+  `computer-1` agent (`harbor/agents/computer_1/templates/computer-1-json.txt`
+  in the upstream Harbor package); Harbor is external Apache-2.0 software and
+  is not vendored in this repository.
 
 ## Compliance notes
 
@@ -54,8 +61,10 @@ installed in the images under `/usr/share/doc/<package>/copyright`.
   complying with GPL/LGPL/MPL source-availability obligations. Debian source
   archives are available from `http://snapshot.debian.org/archive/debian/20261215T000000Z/`
   and `http://snapshot.debian.org/archive/debian-security/20261215T000000Z/`.
-- The verifier image (`tests/Dockerfile`) installs pinned PyPI packages
-  (`openpyxl==3.1.5`, `pypdf==5.1.0`) from `https://pypi.org/simple` (override
-  with `--build-arg PIP_INDEX_URL=...`).
+- Verifier images (`tests/Dockerfile`, pinned `python:3.12-slim`) install
+  pinned PyPI packages from `https://pypi.org/simple` (override with
+  `--build-arg PIP_INDEX_URL=...`): `openpyxl==3.1.5` and `pypdf==5.1.0`
+  (task_01), `python-docx==1.1.2` and `pypdf==5.1.0` (task_02), and
+  `pypdf==5.1.0` (task_05); task_03 and task_04 use the standard library.
 - No third-party API credentials or licensed commercial application binaries
   are included in this repository.

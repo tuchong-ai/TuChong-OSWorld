@@ -38,9 +38,10 @@ Per-task summaries, paths, digests, and Oracle/NOP results are in
 - **Counts:** `task_01` 0 success / 6 failure; `task_02` 0 / 3; `task_03` 1 / 0;
   `task_04` 1 / 0; `task_05` 1 / 4; total **3 success / 13 failure / 16
   trajectories**, **2,232 screenshots**.
-- **Layout:** `trajectories/task_0X/{success, failed/<attempt_label>}/`; each
+- **Layout:** `trajectories/task_0X/{success, failed/<attempt_label>}/`; every
   attempt includes `trajectory.json` (ATIF JSON), `screenshot_*.webp`,
-  `episodes/`, `verifier/`, `artifacts/`, `final_answer.txt`, and `summary.json`.
+  `verifier/`, `artifacts/`, `final_answer.txt`, and `summary.json`; recorded
+  failure attempts also include `episodes/` prompt/response logs.
   OSWorld task JSON `trajectory` fields point to the matching
   `trajectories/task_0X` directories.
 - **Provenance:** Harbor 0.27.0, agent `computer-1` v1.0.0, model
@@ -101,7 +102,7 @@ Validated on a native `linux/arm64` Docker host (Harbor 0.27.0, OSWorld commit
 | Guard security matrix | 14/14 PASS |
 | GUI / PyAutoGUI behavior matrix | 12/12 PASS |
 | Dataset integrity (`tools/verify_dataset.py`) | ALL PASS (tasks + trajectories + checksums) |
-| Trajectory dataset | 3 success / 13 model-failure / 16 total; counts, paths, checks, ATIF JSON, and 2,232 screenshot references validated |
+| Trajectory dataset | 3 success / 13 model-failure / 16 total; counts, paths, checks, ATIF JSON, and 2,232 WebP screenshots validated (2,216 observation references + 16 initial screenshots) |
 
 Detailed results and residual risks are published in the release notes and
 package documentation.
@@ -139,8 +140,8 @@ Residual boundaries and out-of-scope threats are listed in
   use `harbor/build.sh` (network required for the fixed Debian snapshot and
   verifier pip dependencies).
 - `tools/verify_dataset.py` checks bundle/index/checksum/task/OSWorld/trajectory
-  consistency; `CHECKSUMS.sha256` covers every payload file and the image
-  archive.
+  consistency; `CHECKSUMS.sha256` covers all 7,202 checksummed payload files
+  and the image archive (metadata docs excluded by design).
 
 ## Field and Leakage Boundaries
 
