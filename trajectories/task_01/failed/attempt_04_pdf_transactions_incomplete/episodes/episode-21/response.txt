@@ -1,0 +1,9 @@
+{
+  "analysis": "J2 contains the USD conversion formula. I need to fill it down through row 13.",
+  "plan": "Select J2, extend the selection to J13, then use Ctrl+D to fill the formula down.",
+  "action": {
+    "type": "click",
+    "x": 953,
+    "y": 217
+  }
+}

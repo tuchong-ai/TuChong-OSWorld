@@ -1,0 +1,11 @@
+The CSV file is created. Now I'll open it in Mousepad to write the report content.
+
+{
+  "analysis": "triage_report.csv created and selected on Desktop.",
+  "plan": "Double-click triage_report.csv to open it in Mousepad.",
+  "action": {
+    "type": "double_click",
+    "x": 362,
+    "y": 143
+  }
+}

@@ -1,0 +1,10 @@
+The Find field text is selected. Now I'll type the estimated impact placeholder.
+
+{
+  "analysis": "Find field text {{FAILED_CHECKOUTS}} is selected.",
+  "plan": "Type the estimated impact placeholder to replace the selection.",
+  "action": {
+    "type": "type",
+    "text": "{{ESTIMATED_IMPACT}}"
+  }
+}

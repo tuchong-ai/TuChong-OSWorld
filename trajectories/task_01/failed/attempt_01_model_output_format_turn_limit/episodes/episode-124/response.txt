@@ -1,0 +1,7 @@
+J1 is now selected. Let me type the header for Amount (USD) and Duplicate?.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="type">
+<｜｜DSML｜｜ parameter name="text" string="true">Amount (USD)	Duplicate?</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

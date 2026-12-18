@@ -1,0 +1,6 @@
+Committing K12 with Enter to finish the Duplicate column.
+
+<｜｜DSML｜｜invoke name="keypress">
+<｜｜DSML｜｜parameter name="keys">["Return"]</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+<｜｜DSML｜｜calls>

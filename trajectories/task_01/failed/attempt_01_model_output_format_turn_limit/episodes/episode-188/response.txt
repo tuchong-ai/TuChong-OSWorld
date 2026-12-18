@@ -1,0 +1,5 @@
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="zoom">
+<｜｜DSML｜｜ parameter="zoom_region" string="false">[1100, 155, 1280, 215]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

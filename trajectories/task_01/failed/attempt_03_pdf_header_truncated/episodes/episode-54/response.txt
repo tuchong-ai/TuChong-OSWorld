@@ -1,0 +1,1 @@
+{"analysis":"Duplicate formula is filled; visible YES rows include row4 and later rows, but row8 (another NW-2201) needs verification.","plan":"Zoom into the K2:K13 area to read each duplicate flag accurately.","action":{"type":"zoom","zoom_region":[525,160,720,440]}}

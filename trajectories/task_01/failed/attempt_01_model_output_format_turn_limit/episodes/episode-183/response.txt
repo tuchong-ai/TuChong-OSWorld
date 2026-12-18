@@ -1,0 +1,7 @@
+The formula appears stuck in edit mode. Let me try pressing "Enter" as the key name instead.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter="keys" string="false">["Enter"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

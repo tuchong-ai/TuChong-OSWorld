@@ -1,0 +1,3 @@
+invoice_draft.pdf selected. Cut it.
+
+{"analysis": "invoice_draft.pdf selected. Cut and move to Duplicates unchanged.", "plan": "Ctrl+X, navigate to Duplicates, Ctrl+V.", "action": {"type": "keypress", "keys": ["ctrl", "x"]}}

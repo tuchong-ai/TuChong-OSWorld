@@ -1,0 +1,9 @@
+COUNTIF of "NO" returns 0 though K looked like it had NO values. Let me inspect K2's actual content.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">124</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">732</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="button" string="true">left</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

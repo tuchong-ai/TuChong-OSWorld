@@ -1,0 +1,1 @@
+{"analysis":"The archive filename is now 2025-Q4-reports, but the format is still .tar.gz. The policy requires a ZIP archive.","plan":"Open the archive-format dropdown and select .zip.","action":{"type":"click","x":790,"y":338,"button":"left"}}

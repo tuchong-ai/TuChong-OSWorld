@@ -1,0 +1,8 @@
+{
+  "analysis": "The clean report now includes all sections through Root Cause. Only the Action Items section and saving/exporting remain.",
+  "plan": "Add the Action Items heading and exactly the three agreed follow-ups with type, action, owner, and due date.",
+  "action": {
+    "type": "type",
+    "text": "5. Action Items"
+  }
+}

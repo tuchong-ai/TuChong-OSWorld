@@ -1,0 +1,10 @@
+Replace field content is now selected (highlighted). Typing 'Severity 1'.
+
+{
+  "analysis": "Replace field content is selected.",
+  "plan": "Type 'Severity 1' to overwrite.",
+  "action": {
+    "type": "type",
+    "text": "Severity 1"
+  }
+}

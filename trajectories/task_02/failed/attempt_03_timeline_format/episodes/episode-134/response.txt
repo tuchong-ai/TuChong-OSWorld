@@ -1,0 +1,8 @@
+{
+  "analysis": "Duration is filled. The cursor is on a new blank paragraph.",
+  "plan": "Enter the failed checkouts line, then add estimated impact and continue with the timeline section.",
+  "action": {
+    "type": "type",
+    "text": "Failed checkouts: 1,840"
+  }
+}

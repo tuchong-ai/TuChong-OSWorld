@@ -1,0 +1,7 @@
+I'm still in edit mode. Tab should commit and move to K1.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter="keys" string="false">["Tab"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

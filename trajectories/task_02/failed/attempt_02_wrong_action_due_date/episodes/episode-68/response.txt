@@ -1,0 +1,8 @@
+{
+  "analysis": "The cursor is on a new paragraph under Severity and Impact.",
+  "plan": "Type the severity line.",
+  "action": {
+    "type": "type",
+    "text": "Severity: Severity 1"
+  }
+}

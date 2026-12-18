@@ -1,0 +1,1 @@
+{"analysis":"The Inbox is open with eight files. I will rename and move the invoice first.","plan":"Select a_invoice_scan.pdf, rename it to INVOICE_NORTHWIND_PAPER_2025-10-04.pdf, then cut and paste it into Invoices.","action":{"type":"click","x":239,"y":130,"button":"left"}}

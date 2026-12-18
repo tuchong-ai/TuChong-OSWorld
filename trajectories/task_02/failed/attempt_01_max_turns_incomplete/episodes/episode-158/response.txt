@@ -1,0 +1,10 @@
+Autocomplete appended the old text as a selected remainder. Pressing Delete to remove it.
+
+{
+  "analysis": "Replace field shows 'Lena Fischer ' with autocomplete-selected remainder of EVENT_4 text.",
+  "plan": "Press Delete to remove the selected autocomplete remainder, leaving 'Lena Fischer'.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Delete"]
+  }
+}

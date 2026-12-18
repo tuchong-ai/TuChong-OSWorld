@@ -1,0 +1,1 @@
+{"analysis":"K2 is selected. Replace the COUNTIFS version with a SUMPRODUCT-based formula that directly compares earlier dates.","plan":"Type the SUMPRODUCT formula in K2, commit, and verify expected YES rows.","action":{"type":"type","text":"=IF(SUMPRODUCT(($C$2:C2=C2)*($E$2:E2=E2)*($B$2:B2<B2))>0;\"YES\";\"NO\")"}}

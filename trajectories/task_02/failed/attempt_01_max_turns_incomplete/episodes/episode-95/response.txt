@@ -1,0 +1,8 @@
+{
+  "analysis": "Replace field '08:53' is selected.",
+  "plan": "Type '08:58' to replace it, then click Replace All.",
+  "action": {
+    "type": "type",
+    "text": "08:58"
+  }
+}

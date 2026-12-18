@@ -1,0 +1,11 @@
+B2 correctly shows 1235 for Engineering. Now I'll copy the formula down to B5.
+
+{
+  "analysis": "B2 computed 1235 for Engineering (935 Approved + 300 Approved). The active cell moved to B4. I need B2:B5 filled.",
+  "plan": "Select B2, copy it, paste into B3:B5, then add the SUM total in B6.",
+  "action": {
+    "type": "click",
+    "x": 168,
+    "y": 187
+  }
+}

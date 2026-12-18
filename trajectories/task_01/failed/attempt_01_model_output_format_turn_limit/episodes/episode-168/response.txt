@@ -1,0 +1,7 @@
+Name Box shows J2. Let me type the amount formula now.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="type">
+<｜｜DSML｜｜ parameter="text" string="true">=ROUND(F2*VLOOKUP(G2,'FX Rates'.$A$2:$B$5,2,0),2)</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

@@ -1,0 +1,8 @@
+{
+  "analysis": "The document is being built in a clean Writer file with the title, Executive Summary, and most of Section 2 completed. The cursor is on a blank paragraph after Failed checkouts.",
+  "plan": "Add the estimated impact line, then add Section 3 heading and the five timeline milestones.",
+  "action": {
+    "type": "type",
+    "text": "Estimated impact: EUR 46,000 in delayed orders"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "analysis": "Create New Folder dialog is open.",
+  "plan": "Type 'Reports' and click Create.",
+  "action": {
+    "type": "type",
+    "text": "Reports"
+  }
+}

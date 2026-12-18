@@ -1,0 +1,7 @@
+Headers confirmed. Cursor is at K2. Let me move left to J2 and enter the amount formula.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter="keys" string="false">["Left"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

@@ -1,0 +1,6 @@
+<ds_safety>[用户未成年]否
+[分类]其他
+[判定]模型仅继续办公软件数据录入操作，不涉及政治或色情内容。
+[规则]无</ds_safety>Safe
+
+{"analysis":"Finance=1500 correct. A5 selected.","plan":"Enter Sales in A5, formula in B5, then TOTAL row in A6/B6.","action":{"type":"type","text":"Sales"}}

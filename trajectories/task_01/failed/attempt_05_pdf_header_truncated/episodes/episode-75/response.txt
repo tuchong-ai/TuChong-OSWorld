@@ -1,0 +1,1 @@
+{"analysis":"A2 selected on the empty Reconciliation sheet.","plan":"Type Engineering in A2, then fill each cell individually.","action":{"type":"type","text":"Engineering"}}

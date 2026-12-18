@@ -1,0 +1,9 @@
+{
+  "analysis": "Contracts name is entered.",
+  "plan": "Click Create.",
+  "action": {
+    "type": "click",
+    "x": 751,
+    "y": 483
+  }
+}

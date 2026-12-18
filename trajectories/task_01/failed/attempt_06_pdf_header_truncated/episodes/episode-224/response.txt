@@ -1,0 +1,3 @@
+The Export click isn't registering. Let me try pressing Enter to submit.
+
+{"action":{"type":"keypress","keys":["Return"]},"analysis":"Export dialog open with correct filename. Export button clicks not registering.","plan":"Press Enter to submit."}

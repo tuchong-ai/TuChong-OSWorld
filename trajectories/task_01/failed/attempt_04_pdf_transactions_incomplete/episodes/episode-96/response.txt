@@ -1,0 +1,10 @@
+Menu clicks aren't registering. I'll use the Alt+I keyboard shortcut to open the Insert menu.
+
+{
+  "analysis": "The Insert menu isn't opening via mouse clicks. I'll use the keyboard shortcut Alt+I instead.",
+  "plan": "Press Alt+I to open Insert menu, then choose Chart.",
+  "action": {
+    "type": "keypress",
+    "keys": ["alt", "i"]
+  }
+}

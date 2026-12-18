@@ -1,0 +1,8 @@
+{
+  "analysis": "policy_excerpt.txt opened but appears blank; selecting all should reveal the text as with raw_notes.txt.",
+  "plan": "Press Ctrl+A to select all text so it becomes visible.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "a"]
+  }
+}

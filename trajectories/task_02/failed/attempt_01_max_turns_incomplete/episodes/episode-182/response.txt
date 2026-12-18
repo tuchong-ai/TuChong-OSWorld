@@ -1,0 +1,10 @@
+The Replace field shows "Configuration change" selected. Clearing it and typing the explanation.
+
+{
+  "analysis": "Replace field 'Configuration change' is selected.",
+  "plan": "Press Delete to clear the Replace field.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Delete"]
+  }
+}

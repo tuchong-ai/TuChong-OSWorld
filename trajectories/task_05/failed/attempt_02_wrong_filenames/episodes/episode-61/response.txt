@@ -1,0 +1,1 @@
+{"analysis":"The renamed invoice has been successfully moved into Triage/Invoices. Next is the duplicate invoice copy, which must stay unchanged and go to Duplicates.","plan":"Return to the Inbox, select invoice_draft.pdf, and cut it for moving to Triage/Duplicates.","action":{"type":"keypress","keys":["ctrl","l"]}}

@@ -1,0 +1,8 @@
+{
+  "analysis": "Root Cause section is complete. The remaining section is Action Items with exactly three agreed follow-ups from the review meeting.",
+  "plan": "Type the Action Items heading, then add each agreed action with type, description, owner, and due date on separate lines.",
+  "action": {
+    "type": "type",
+    "text": "5. Action Items"
+  }
+}

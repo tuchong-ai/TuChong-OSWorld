@@ -1,0 +1,9 @@
+{
+  "analysis": "Find & Replace remains open. I'll use it methodically: replace each remaining placeholder one by one, ensuring all are filled and no unagreed suggestions are added.",
+  "plan": "Replace {{SEVERITY}}, then {{DURATION}}, {{FAILED_CHECKOUTS}}, {{ESTIMATED_IMPACT}}, timeline placeholders, root cause placeholders, and action item placeholders.",
+  "action": {
+    "type": "click",
+    "x": 911,
+    "y": 535
+  }
+}

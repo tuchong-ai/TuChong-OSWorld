@@ -1,0 +1,9 @@
+{
+  "analysis": "Find and Replace is populated for the incident ID.",
+  "plan": "Replace all incident ID placeholders, then continue with the remaining placeholders.",
+  "action": {
+    "type": "click",
+    "x": 849,
+    "y": 363
+  }
+}

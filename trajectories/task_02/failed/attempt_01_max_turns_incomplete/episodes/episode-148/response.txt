@@ -1,0 +1,11 @@
+Find = EVENT_4. Now updating the Replace field with the customer impact description.
+
+{
+  "analysis": "Find = {{EVENT_4}}, Replace = Daniel Okafor (needs update).",
+  "plan": "Triple-click Replace field to select content, delete to clear, and type the customer impact event.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 320
+  }
+}

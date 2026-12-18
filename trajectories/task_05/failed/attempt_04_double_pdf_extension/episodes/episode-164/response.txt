@@ -1,0 +1,1 @@
+{"analysis": "Cursor on line 3. Type the invoice_draft.pdf row.", "plan": "Type duplicate row.", "action": {"type": "type", "text": "invoice_draft.pdf,Triage/Duplicates/invoice_draft.pdf,Duplicates,duplicate_moved"}}

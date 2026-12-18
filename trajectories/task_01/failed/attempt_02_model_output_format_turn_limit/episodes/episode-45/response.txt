@@ -1,0 +1,6 @@
+Range K2:K13 is selected. Now paste the formula down.
+
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter name="keys" string="false">["ctrl", "v"]</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

@@ -1,0 +1,8 @@
+{
+  "analysis": "I have all required source data and template placeholders. I will use a LibreOffice Basic macro to fill placeholders, save the DOCX, and export the PDF reliably.",
+  "plan": "Open the Run dialog with Alt+F2, launch a terminal, and use python-docx/LibreOffice command line to create the final files.",
+  "action": {
+    "type": "keypress",
+    "keys": ["alt", "f2"]
+  }
+}

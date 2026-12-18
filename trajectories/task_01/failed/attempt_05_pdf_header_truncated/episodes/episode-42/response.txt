@@ -1,0 +1,3 @@
+Back on the spreadsheet. I'll retry Insert Sheet via keyboard and use arrows carefully in the dialog.
+
+{"action":{"type":"keypress","keys":["alt","s"]},"analysis":"Back on Transactions sheet after canceling save dialog.","plan":"Open Sheet menu and select Insert Sheet with keyboard, then use arrow keys in the dialog."}

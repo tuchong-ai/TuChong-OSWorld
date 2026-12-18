@@ -1,0 +1,1 @@
+{"analysis":"K11 now shows YES. K12 is the last cell to fix - it should be YES (BT-5512 duplicate of row 5).","plan":"Click K12, type YES, press Enter, then verify the full column.","action":{"type":"click","x":1038,"y":362}}

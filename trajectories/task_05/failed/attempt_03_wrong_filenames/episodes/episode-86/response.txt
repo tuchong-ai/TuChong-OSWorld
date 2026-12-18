@@ -1,0 +1,8 @@
+{
+  "analysis": "Duplicates path is entered in the location bar.",
+  "plan": "Press Enter to navigate to Duplicates.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

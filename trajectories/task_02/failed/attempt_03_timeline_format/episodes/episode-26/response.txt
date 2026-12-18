@@ -1,0 +1,8 @@
+{
+  "analysis": "All malformed content is selected.",
+  "plan": "Delete the selected content, then re-enter the report line by line so paragraph breaks are preserved.",
+  "action": {
+    "type": "keypress",
+    "keys": ["backspace"]
+  }
+}

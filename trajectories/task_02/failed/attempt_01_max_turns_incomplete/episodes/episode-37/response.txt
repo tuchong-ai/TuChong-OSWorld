@@ -1,0 +1,11 @@
+Find field restored correctly. Now I'll carefully click into the Replace field.
+
+{
+  "analysis": "Find field has {{EXECUTIVE_SUMMARY}} and Replace field is empty.",
+  "plan": "Click precisely in the Replace field to focus it, then type the summary.",
+  "action": {
+    "type": "click",
+    "x": 600,
+    "y": 322
+  }
+}

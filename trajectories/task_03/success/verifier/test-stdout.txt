@@ -1,0 +1,321 @@
+{
+  "reward": 1.0,
+  "checks_passed": 48,
+  "checks_total": 48,
+  "partial_score": 1.0,
+  "goal_checks_passed": 25,
+  "goal_checks_total": 25,
+  "checks": [
+    {
+      "name": "state_file_valid_json",
+      "passed": true,
+      "detail": "loaded /var/lib/harborops/state.json",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "orders_exact_keys",
+      "passed": true,
+      "detail": "keys=['ORD-2041', 'ORD-2042', 'ORD-2043', 'ORD-2044']",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "ORD-2041_status",
+      "passed": true,
+      "detail": "status='Ready to ship'",
+      "weight": 1
+    },
+    {
+      "name": "ORD-2041_total",
+      "passed": true,
+      "detail": "total=260.0",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "ORD-2041_items",
+      "passed": true,
+      "detail": "items=[{'name': 'Aster Desk Lamp', 'qty': 4, 'sku': 'DESK-LAMP-01', 'unit_price': 65.0}]",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "ORD-2041_address",
+      "passed": true,
+      "detail": "address={'city': 'Portland', 'postal_code': '97209', 'state': 'OR', 'street': '14 Harbor Lane'}",
+      "weight": 1
+    },
+    {
+      "name": "ORD-2041_customer_id",
+      "passed": true,
+      "detail": "customer_id='CUST-118'",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "ORD-2041_customer_name",
+      "passed": true,
+      "detail": "customer_name='Brightwell Studio'",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "ORD-2041_customer_email",
+      "passed": true,
+      "detail": "customer_email='orders@brightwell.example'",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "ORD-2041_customer_note",
+      "passed": true,
+      "detail": "customer_note='Our new studio address is 14 Harbor Lane, Portland, OR 97209. Please use that for the order.'",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "ORD-2042_status",
+      "passed": true,
+      "detail": "status='Ready to ship'",
+      "weight": 1
+    },
+    {
+      "name": "ORD-2042_total",
+      "passed": true,
+      "detail": "total=230.0",
+      "weight": 1
+    },
+    {
+      "name": "ORD-2042_items",
+      "passed": true,
+      "detail": "items=[{'name': 'Stoneware Mug Set Plus', 'qty': 5, 'sku': 'MUG-CERAMIC-04-PLUS', 'unit_price': 46.0}]",
+      "weight": 1
+    },
+    {
+      "name": "ORD-2042_address",
+      "passed": true,
+      "detail": "address={'city': 'Madison', 'postal_code': '53703', 'state': 'WI', 'street': '88 Cedar Street'}",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "ORD-2042_customer_id",
+      "passed": true,
+      "detail": "customer_id='CUST-124'",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "ORD-2042_customer_name",
+      "passed": true,
+      "detail": "customer_name='Northpine Cafe'",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "ORD-2042_customer_email",
+      "passed": true,
+      "detail": "customer_email='manager@northpine.example'",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "ORD-2042_customer_note",
+      "passed": true,
+      "detail": "customer_note='If the Stoneware Mug Set is unavailable, the Stoneware Mug Set Plus is acceptable as long as the order total stays under $500. If that is not possible, please cancel the order and refund it in full.'",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "ORD-2043_status",
+      "passed": true,
+      "detail": "status='Cancelled'",
+      "weight": 1
+    },
+    {
+      "name": "ORD-2043_total",
+      "passed": true,
+      "detail": "total=318.0",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "ORD-2043_items",
+      "passed": true,
+      "detail": "items=[{'name': 'Canvas Market Tote', 'qty': 6, 'sku': 'TOTE-CANVAS-08', 'unit_price': 53.0}]",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "ORD-2043_address",
+      "passed": true,
+      "detail": "address={'city': 'Tucson', 'postal_code': '85701', 'state': 'AZ', 'street': '203 Sunset Road'}",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "ORD-2043_customer_id",
+      "passed": true,
+      "detail": "customer_id='CUST-131'",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "ORD-2043_customer_name",
+      "passed": true,
+      "detail": "customer_name='Lena Ortiz'",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "ORD-2043_customer_email",
+      "passed": true,
+      "detail": "customer_email='lena.ortiz@example.com'",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "ORD-2043_customer_note",
+      "passed": true,
+      "detail": "customer_note='If I have been charged twice, please cancel the order and make sure the extra charge is credited back.'",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "ORD-2044_unchanged",
+      "passed": true,
+      "detail": "actual={'customer_email': 'office@cedarco.example', 'customer_id': 'CUST-107', 'customer_name': 'Cedar & Co.', 'customer_note': '', 'hold_reason': '', 'items': [{'name': 'A4 Copy Paper (500 sheets)', 'qty': 8, 'sku': 'PAPER-A4-500', 'unit_price': 12.0}], 'shipping_address': {'city': 'Albany', 'postal_code': '12207', 'state': 'NY', 'street': '5 Market Square'}, 'status': 'Ready to ship', 'total': 96.0}",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "inventory_exact",
+      "passed": true,
+      "detail": "inventory={'DESK-LAMP-01': {'name': 'Aster Desk Lamp', 'on_hand': 5, 'unit_price': 65.0}, 'LANYARD-10': {'name': 'Event Lanyards (10 pack)', 'on_hand': 10, 'unit_price': 9.0}, 'MUG-CERAMIC-04': {'name': 'Stoneware Mug Set', 'on_hand': 0, 'unit_price': 42.0}, 'MUG-CERAMIC-04-PLUS': {'name': 'Stoneware Mug Set Plus', 'on_hand': 2, 'unit_price': 46.0}, 'NOTEBOOK-A5': {'name': 'A5 Hardcover Notebook', 'on_hand': 15, 'unit_price': 14.0}, 'PAPER-A4-500': {'name': 'A4 Copy Paper (500 sheets)', 'on_hand': 25, 'unit_price': 12.0}, 'PEN-BLUE-12': {'name': 'Blue Pens (12 pack)', 'on_hand': 18, 'unit_price': 8.0}, 'TOTE-CANVAS-08': {'name': 'Canvas Market Tote', 'on_hand': 12, 'unit_price': 53.0}}",
+      "weight": 1
+    },
+    {
+      "name": "charges_unchanged",
+      "passed": true,
+      "detail": "charges={'CHG-9001': {'amount': 318.0, 'captured_at': '2025-10-18 10:14', 'order_id': 'ORD-2043', 'status': 'Captured', 'type': 'Sale'}, 'CHG-9002': {'amount': 318.0, 'captured_at': '2025-10-18 10:16', 'order_id': 'ORD-2043', 'status': 'Captured', 'type': 'Sale'}, 'CHG-9003': {'amount': 260.0, 'captured_at': '2025-10-18 09:30', 'order_id': 'ORD-2041', 'status': 'Captured', 'type': 'Sale'}, 'CHG-9004': {'amount': 96.0, 'captured_at': '2025-10-17 15:12', 'order_id': 'ORD-2044', 'status': 'Captured', 'type': 'Sale'}}",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "credits_exactly_one",
+      "passed": true,
+      "detail": "count=1 keys=['CRD-2001']",
+      "weight": 1
+    },
+    {
+      "name": "credit_order",
+      "passed": true,
+      "detail": "order_id='ORD-2043'",
+      "weight": 1
+    },
+    {
+      "name": "credit_amount",
+      "passed": true,
+      "detail": "amount=318.0",
+      "weight": 1
+    },
+    {
+      "name": "credit_reference",
+      "passed": true,
+      "detail": "ref='CHG-9002'",
+      "weight": 1
+    },
+    {
+      "name": "credit_status_issued",
+      "passed": true,
+      "detail": "status='Issued'",
+      "weight": 1
+    },
+    {
+      "name": "credit_reason_present",
+      "passed": true,
+      "detail": "reason='Duplicate charge - later of two captured sale charges for ORD-2043'",
+      "weight": 1
+    },
+    {
+      "name": "credit_reason_explains_duplicate",
+      "passed": true,
+      "detail": "reason='Duplicate charge - later of two captured sale charges for ORD-2043'",
+      "weight": 1
+    },
+    {
+      "name": "messages_exactly_one_new",
+      "passed": true,
+      "detail": "count=2",
+      "weight": 1
+    },
+    {
+      "name": "initial_inbox_unchanged",
+      "passed": true,
+      "detail": "original inbox message must remain unchanged",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "outgoing_exactly_one",
+      "passed": true,
+      "detail": "count=1",
+      "weight": 1
+    },
+    {
+      "name": "email_recipient",
+      "passed": true,
+      "detail": "to='ops@harborops.test'",
+      "weight": 1
+    },
+    {
+      "name": "email_subject_present",
+      "passed": true,
+      "detail": "subject='Handoff: exception orders cleared'",
+      "weight": 1
+    },
+    {
+      "name": "email_mentions_all_orders",
+      "passed": true,
+      "detail": "all three order IDs must appear (case-insensitive)",
+      "weight": 1
+    },
+    {
+      "name": "email_2041_ready",
+      "passed": true,
+      "detail": "ORD-2041 must be associated with Ready to ship",
+      "weight": 1
+    },
+    {
+      "name": "email_2042_ready",
+      "passed": true,
+      "detail": "ORD-2042 must be associated with Ready to ship",
+      "weight": 1
+    },
+    {
+      "name": "email_2043_cancelled",
+      "passed": true,
+      "detail": "ORD-2043 must be associated with Cancelled",
+      "weight": 1
+    },
+    {
+      "name": "email_2041_total",
+      "passed": true,
+      "detail": "ORD-2041 must be associated with its own total 260",
+      "weight": 1
+    },
+    {
+      "name": "email_2042_total",
+      "passed": true,
+      "detail": "ORD-2042 must be associated with its own total 230",
+      "weight": 1
+    },
+    {
+      "name": "email_2043_total",
+      "passed": true,
+      "detail": "ORD-2043 must be associated with its own total 318",
+      "weight": 1
+    }
+  ]
+}

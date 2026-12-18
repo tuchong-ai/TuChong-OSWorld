@@ -1,0 +1,8 @@
+{
+  "analysis": "Cursor is on line 7, ready for the vendor_quote.txt row.",
+  "plan": "Type the vendor_quote.txt row.",
+  "action": {
+    "type": "type",
+    "text": "vendor_quote.txt,Triage/Reports/vendor_quote.txt,Reports,moved"
+  }
+}

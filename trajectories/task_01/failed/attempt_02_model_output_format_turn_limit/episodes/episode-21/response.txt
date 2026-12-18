@@ -1,0 +1,1 @@
+{"analysis":"Formula typed in J2. Commit with Enter and verify the result.","plan":"Press Enter, then fill the formula down to J13.","action":{"type":"keypress","keys":["Return"]}}

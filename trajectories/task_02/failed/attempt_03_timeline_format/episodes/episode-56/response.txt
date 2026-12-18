@@ -1,0 +1,9 @@
+{
+  "analysis": "The Find text is {{SHORT_TITLE}} and the Replace text is the checkout incident title.",
+  "plan": "Click Replace All, then replace the executive summary placeholder.",
+  "action": {
+    "type": "click",
+    "x": 849,
+    "y": 363
+  }
+}

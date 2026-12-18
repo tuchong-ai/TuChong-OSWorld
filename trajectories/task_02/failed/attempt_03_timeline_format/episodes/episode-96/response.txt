@@ -1,0 +1,9 @@
+{
+  "analysis": "Find and Replace works but many placeholders remain. The Basic Organizer can automate all replacements and exports if accessible.",
+  "plan": "Open Tools > Macros and choose Organize Macros, then use the Basic organizer to create and run a fill/export macro.",
+  "action": {
+    "type": "click",
+    "x": 264,
+    "y": 70
+  }
+}

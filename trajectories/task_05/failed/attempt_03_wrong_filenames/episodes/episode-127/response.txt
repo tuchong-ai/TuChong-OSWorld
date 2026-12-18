@@ -1,0 +1,11 @@
+The Create Document submenu shows "Empty File" option. I'll click it.
+
+{
+  "analysis": "Submenu shows Empty File option.",
+  "plan": "Click Empty File to create a blank document.",
+  "action": {
+    "type": "click",
+    "x": 762,
+    "y": 488
+  }
+}

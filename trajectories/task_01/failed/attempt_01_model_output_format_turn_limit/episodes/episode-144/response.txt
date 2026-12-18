@@ -1,0 +1,5 @@
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter="keys" string="false">["alt", "F11"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

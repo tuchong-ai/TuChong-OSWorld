@@ -1,0 +1,9 @@
+{
+  "analysis": "Find & Replace is ready with {{EXECUTIVE_SUMMARY}} in the Find field.",
+  "plan": "Enter the executive summary and replace all.",
+  "action": {
+    "type": "click",
+    "x": 662,
+    "y": 320
+  }
+}

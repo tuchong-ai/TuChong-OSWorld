@@ -1,0 +1,8 @@
+{
+  "analysis": "K2 is selected for the duplicate formula. Because rows are in ascending date order, checking all prior rows for the same Vendor and Invoice suffices.",
+  "plan": "Enter a COUNTIFS formula in K2 comparing Vendor and Invoice # to earlier rows, returning YES/NO, then fill down.",
+  "action": {
+    "type": "type",
+    "text": "=IF(COUNTIFS($C$1:C1,C2,$E$1:E1,E2)>0,\"YES\",\"NO\")"
+  }
+}

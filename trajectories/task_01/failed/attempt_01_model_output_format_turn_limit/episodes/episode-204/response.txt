@@ -1,0 +1,1 @@
+{"analysis": "Value 1200 shows in J2 (from earlier formula). I need to fill J2 down to J13. I'll select the range J2:J13 via Name Box then Ctrl+D fill down.", "plan": "Click Name Box, type J2:J13, press Return, then Ctrl+D to fill down.", "action": {"type": "click", "x": 92, "y": 172}}

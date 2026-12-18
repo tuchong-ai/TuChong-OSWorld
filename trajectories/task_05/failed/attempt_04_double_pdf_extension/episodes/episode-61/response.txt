@@ -1,0 +1,3 @@
+a_invoice_scan.pdf selected. Press F2 to rename.
+
+{"analysis": "a_invoice_scan.pdf selected. Rename to INVOICE_NORTHWINDPAPER_2025-10-04.pdf.", "plan": "Press F2 to trigger rename dialog.", "action": {"type": "keypress", "keys": ["F2"]}}

@@ -1,0 +1,8 @@
+{
+  "analysis": "Media path typed in the location bar.",
+  "plan": "Press Enter, then paste the two images.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

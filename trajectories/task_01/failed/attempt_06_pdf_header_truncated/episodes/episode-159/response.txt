@@ -1,0 +1,3 @@
+The menu bar zoom shows Insert is further right. Let me click it precisely.
+
+{"analysis":"Menu positions: File~75, Edit~115, View~157, Insert~213. Click Insert.","plan":"Click Insert at (213,45) then choose Chart.","action":{"type":"click","x":213,"y":45,"button":"left"}}

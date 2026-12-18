@@ -1,0 +1,11 @@
+A Sparkline Properties dialog opened by mistake. I'll close it and choose Chart instead.
+
+{
+  "analysis": "The wrong menu item (Sparkline) was triggered. Need to close this dialog and insert a proper Chart.",
+  "plan": "Click Close to dismiss Sparkline dialog, then reopen Insert menu and click Chart...",
+  "action": {
+    "type": "click",
+    "x": 754,
+    "y": 624
+  }
+}

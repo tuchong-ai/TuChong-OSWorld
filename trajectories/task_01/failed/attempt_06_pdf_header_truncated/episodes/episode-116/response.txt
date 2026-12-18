@@ -1,0 +1,3 @@
+The COUNTIF with "NO" returns 0 — likely LibreOffice AutoCorrect converted my straight quotes into curly quotes. I need to disable that setting.
+
+{"analysis":"COUNTIF criteria quotes likely autocorrected to curly quotes, breaking string matching. Need to disable AutoCorrect quote replacement.","plan":"Open Tools > AutoCorrect Options > Localized Options, uncheck double/single quote replacement, then re-enter formulas.","action":{"type":"click","x":263,"y":45,"button":"left"}}

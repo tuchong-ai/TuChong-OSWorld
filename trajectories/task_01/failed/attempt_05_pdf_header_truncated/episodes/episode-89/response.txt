@@ -1,0 +1,1 @@
+{"analysis":"B4 formula is in edit mode for Finance. Commit it with Enter.","plan":"Press Return to commit B4, then add Sales row and TOTAL row.","action":{"type":"keypress","keys":["Return"]}}

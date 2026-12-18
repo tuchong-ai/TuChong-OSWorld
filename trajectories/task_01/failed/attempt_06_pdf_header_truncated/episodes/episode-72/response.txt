@@ -1,0 +1,3 @@
+The Reconciliation sheet is created and A1 is selected. Now I'll enter the header and table.
+
+{"analysis":"On Reconciliation sheet, A1 selected. Need headers Department, Approved USD and department rows.","plan":"Type Department header, Tab, Approved USD header, then department rows and SUMIFS formulas.","action":{"type":"type","text":"Department"}}

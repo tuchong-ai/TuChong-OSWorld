@@ -1,0 +1,5 @@
+<|DSML|function_calls>
+<|DSML|invoke name="action">
+{"type": "type", "text": "/home/oai/Inbox"}
+</|DSML|invoke>
+</|DSML|function_calls>

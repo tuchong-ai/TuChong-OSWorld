@@ -1,0 +1,1 @@
+{"analysis": "Need to ensure location text is selected before typing. Use Ctrl+A.", "plan": "Ctrl+A then type Contracts path.", "action": {"type": "keypress", "keys": ["ctrl", "a"]}}

@@ -1,0 +1,11 @@
+I now have all inputs. Policy: Severity 1 because failed transactions exceed 1,000 and revenue impact exceeds EUR 25,000. Timeline: 08:42 opened, 08:53 root cause, 08:58 rollback, 09:07 customer impact, 09:10 resolved. Root cause category: Configuration change. Three agreed action items only.
+
+{
+  "analysis": "I have read raw_notes.txt and policy_excerpt.txt. Now I need to return to template.docx to see its remaining sections before filling placeholders.",
+  "plan": "Switch back to the template.docx window via the Window menu.",
+  "action": {
+    "type": "click",
+    "x": 383,
+    "y": 33
+  }
+}

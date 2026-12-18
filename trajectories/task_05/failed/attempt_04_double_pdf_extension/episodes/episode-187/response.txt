@@ -1,0 +1,3 @@
+The archive manager may not have launched. The zip (961 bytes) was created directly from the 3 selected files, which places them at the root of the archive (not in a subfolder). Let me try opening it once more to verify.
+
+{"analysis": "Archive manager didn't visibly open. Zip was created from 3 directly-selected files, so they are at root. Let me try double-clicking to verify.", "plan": "Double-click the zip to open in archive manager.", "action": {"type": "double_click", "x": 244, "y": 143}}

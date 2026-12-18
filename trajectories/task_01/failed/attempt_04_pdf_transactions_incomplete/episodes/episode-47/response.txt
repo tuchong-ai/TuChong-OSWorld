@@ -1,0 +1,8 @@
+{
+  "analysis": "The replace confirmation reappeared because the Cancel click landed on Save. I'll dismiss it with Escape and then close the Save As dialog safely.",
+  "plan": "Press Escape to dismiss the confirmation, then press Escape again to close the Save As dialog.",
+  "action": {
+    "type": "keypress",
+    "keys": ["escape"]
+  }
+}

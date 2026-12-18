@@ -1,0 +1,7 @@
+The dialog is still open. I'll click the Cancel button directly.
+
+<|DSML|invoke name="click">
+<|DSML|parameter name="x">648</|DSML|parameter>
+<|DSML|parameter name="y">488</|DSML|parameter>
+</|DSML|invoke>
+</|DSML|calls>

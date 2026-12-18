@@ -1,0 +1,8 @@
+{
+  "analysis": "B1 is selected. Enter the Approved USD header.",
+  "plan": "Type 'Approved USD', press Enter, then enter SUMIFS formula in B2.",
+  "action": {
+    "type": "type",
+    "text": "Approved USD"
+  }
+}

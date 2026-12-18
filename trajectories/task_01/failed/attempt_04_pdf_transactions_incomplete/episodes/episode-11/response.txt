@@ -1,0 +1,8 @@
+{
+  "analysis": "A1 is selected. I can move right nine columns to reach J1.",
+  "plan": "Press Right nine times, then type the Amount (USD) header in J1.",
+  "action": {
+    "type": "keypress",
+    "keys": ["right", "right", "right", "right", "right", "right", "right", "right", "right"]
+  }
+}

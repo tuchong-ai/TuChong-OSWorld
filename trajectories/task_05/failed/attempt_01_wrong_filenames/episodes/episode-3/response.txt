@@ -1,0 +1,9 @@
+{
+  "analysis": "The Inbox is visible again with a_invoice_scan.pdf selected. Next I will inspect invoice_draft.pdf.",
+  "plan": "Open invoice_draft.pdf and read its invoice number/date and vendor details.",
+  "action": {
+    "type": "double_click",
+    "x": 391,
+    "y": 151
+  }
+}

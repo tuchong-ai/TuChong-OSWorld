@@ -1,0 +1,9 @@
+{
+  "analysis": "The filename is now correct: Postmortem_INC-2291.docx. However, the file type is still ODF Text Document, which would save the wrong format.",
+  "plan": "Open the File type dropdown and select Word 2007-365 (.docx).",
+  "action": {
+    "type": "click",
+    "x": 610,
+    "y": 513
+  }
+}

@@ -1,0 +1,1 @@
+{"analysis":"K11 edit shows YES but Return isn't committing visibly. Clicking another cell should commit it.","plan":"Click K12 directly to commit K11 and select K12, then set K12 to YES.","action":{"type":"click","x":1038,"y":362}}

@@ -1,0 +1,9 @@
+{
+  "analysis": "Tools menu is open. I will navigate to Macros > Organize Macros to automate filling and export.",
+  "plan": "Click Macros, then Organize Macros in the submenu.",
+  "action": {
+    "type": "mouse_move",
+    "x": 380,
+    "y": 445
+  }
+}

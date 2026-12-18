@@ -1,0 +1,1 @@
+{"analysis":"Range B2:B5 is selected, with B2 containing the department approved-total formula.","plan":"Use Ctrl+D to fill the formula down for Facilities, Finance, and Sales.","action":{"type":"keypress","keys":["ctrl","d"]}}

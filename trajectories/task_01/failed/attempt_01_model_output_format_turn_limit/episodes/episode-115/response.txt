@@ -1,0 +1,7 @@
+Let me check the current state of the menu.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="wait">
+
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

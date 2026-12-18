@@ -1,0 +1,10 @@
+The Replace field is empty. Typing the agreed action 1.
+
+{
+  "analysis": "Replace field is clear for ACTION_1.",
+  "plan": "Type the action 1 description, then click Replace All.",
+  "action": {
+    "type": "type",
+    "text": "Add a change-freeze guard for payment-service config"
+  }
+}

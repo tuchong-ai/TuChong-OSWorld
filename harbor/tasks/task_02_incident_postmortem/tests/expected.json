@@ -1,0 +1,237 @@
+{
+  "schema_version": 2,
+  "headings": [
+    "1. executive summary",
+    "2. severity and impact",
+    "3. timeline (utc)",
+    "4. root cause",
+    "5. action items"
+  ],
+  "incident_id": "INC-2291",
+  "severity": 1,
+  "duration_minutes": 28,
+  "failed_checkouts": 1840,
+  "impact_eur": 46000,
+  "short_title_min_words": 2,
+  "short_title_max_words": 8,
+  "short_title_keywords": [
+    "checkout",
+    "payment"
+  ],
+  "forbidden_document_terms": [
+    "samir patel",
+    "samir",
+    "replace the payment provider",
+    "payment provider"
+  ],
+  "timeline": [
+    {
+      "time": "08:42",
+      "owner": "Priya Nair",
+      "keywords": [
+        "open",
+        "opened",
+        "incident opened"
+      ]
+    },
+    {
+      "time": "08:53",
+      "owner": "Daniel Okafor",
+      "keywords": [
+        "root cause",
+        "identified"
+      ]
+    },
+    {
+      "time": "08:58",
+      "owner": "Daniel Okafor",
+      "keywords": [
+        "rollback",
+        "rolled back",
+        "roll"
+      ]
+    },
+    {
+      "time": "09:07",
+      "owner": "Lena Fischer",
+      "keywords": [
+        "impact",
+        "customer",
+        "reported"
+      ]
+    },
+    {
+      "time": "09:10",
+      "owner": "Priya Nair",
+      "keywords": [
+        "resolved",
+        "resolve"
+      ]
+    }
+  ],
+  "root_cause_category": "configuration change",
+  "root_cause_tokens": [
+    "retry_timeout_ms",
+    "cfg-4417"
+  ],
+  "root_cause_value": 50,
+  "actions": [
+    {
+      "type": "prevent recurrence",
+      "owner": "Daniel Okafor",
+      "month": 11,
+      "day": 14,
+      "keyword_groups": [
+        [
+          "change-freeze",
+          "change freeze",
+          "change-freeze guard",
+          "change freeze guard",
+          "freeze",
+          "change-control",
+          "change control",
+          "change management",
+          "config freeze",
+          "configuration freeze",
+          "freeze changes",
+          "deployment guard",
+          "deployment control",
+          "freeze payment-service config",
+          "freeze payment service config"
+        ],
+        [
+          "payment-service",
+          "payment service",
+          "payment",
+          "config",
+          "configuration"
+        ]
+      ],
+      "forbidden_tokens": [
+        "abandon",
+        "abolish",
+        "bypass",
+        "cancel",
+        "defer",
+        "delete",
+        "disable",
+        "drop",
+        "ignore",
+        "no longer",
+        "postpone",
+        "provider",
+        "remove",
+        "replace",
+        "revert",
+        "scrap",
+        "shut down",
+        "skip",
+        "turn off",
+        "undo"
+      ]
+    },
+    {
+      "type": "detect earlier",
+      "owner": "Priya Nair",
+      "month": 11,
+      "day": 12,
+      "keyword_groups": [
+        [
+          "alert",
+          "monitor",
+          "monitoring",
+          "detect",
+          "detection",
+          "warn",
+          "warning"
+        ],
+        [
+          "webhook"
+        ],
+        [
+          "retry",
+          "retry-rate",
+          "retry rate",
+          "rate",
+          "800",
+          "/min",
+          "per minute"
+        ]
+      ],
+      "forbidden_tokens": [
+        "abandon",
+        "abolish",
+        "bypass",
+        "cancel",
+        "defer",
+        "delete",
+        "disable",
+        "drop",
+        "ignore",
+        "no longer",
+        "postpone",
+        "provider",
+        "remove",
+        "replace",
+        "revert",
+        "scrap",
+        "shut down",
+        "skip",
+        "turn off",
+        "undo"
+      ]
+    },
+    {
+      "type": "improve response",
+      "owner": "Lena Fischer",
+      "month": 11,
+      "day": 17,
+      "keyword_groups": [
+        [
+          "customer",
+          "status page",
+          "status-page",
+          "statuspage",
+          "communication",
+          "notify",
+          "notification"
+        ],
+        [
+          "macro",
+          "template",
+          "status page",
+          "status-page",
+          "statuspage"
+        ],
+        [
+          "checkout",
+          "outage",
+          "incident"
+        ]
+      ],
+      "forbidden_tokens": [
+        "abandon",
+        "abolish",
+        "bypass",
+        "cancel",
+        "defer",
+        "delete",
+        "disable",
+        "drop",
+        "ignore",
+        "no longer",
+        "postpone",
+        "provider",
+        "remove",
+        "replace",
+        "revert",
+        "samir",
+        "scrap",
+        "shut down",
+        "skip",
+        "turn off",
+        "undo"
+      ]
+    }
+  ]
+}

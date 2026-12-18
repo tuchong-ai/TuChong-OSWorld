@@ -1,0 +1,9 @@
+{
+  "analysis": "Duplicates typed.",
+  "plan": "Click Create, completing the folder structure.",
+  "action": {
+    "type": "click",
+    "x": 751,
+    "y": 483
+  }
+}

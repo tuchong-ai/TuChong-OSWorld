@@ -1,0 +1,3 @@
+The Sparkline dialog opened by mistake. I'll close it and pick the correct Chart item.
+
+{"analysis":"Sparkline Properties dialog opened instead of Chart. Need to close and use Insert > Chart (the 'Chart...' item, not Sparkline).","plan":"Click Close, then open Insert menu and click 'Chart...' at the top.","action":{"type":"click","x":758,"y":625}}

@@ -1,0 +1,3 @@
+Data in A1:B5 has been lost. Let me verify A1 and rebuild the table.
+
+{"analysis":"Reconciliation data got cleared (A2 empty, B6=0). Need to rebuild the table.","plan":"Check A1, then re-enter headers, departments, and SUMIFS formulas.","action":{"type":"click","x":88,"y":152,"button":"left"}}

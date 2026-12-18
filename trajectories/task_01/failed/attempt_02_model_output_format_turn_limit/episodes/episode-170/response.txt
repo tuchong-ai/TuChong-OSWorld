@@ -1,0 +1,6 @@
+K9 got YES typed by mistake — it should be NO. I'll press Escape to cancel, then fix K9.
+
+<｜｜DSML｜｜invoke name="keypress">
+<｜｜DSML｜｜parameter name="keys">["Escape"]</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+<｜｜DSML｜｜calls>

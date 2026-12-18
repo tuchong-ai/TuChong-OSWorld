@@ -1,0 +1,8 @@
+Given the menu difficulties, I'll do this methodically via the grid. Existing data is columns A–I; new columns J and K will hold Amount (USD) and Duplicate?. Let me click cell I1 first.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">1130</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter name="y" string="false">133</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

@@ -1,0 +1,11 @@
+Find has {{DURATION}}. Now update the Replace field.
+
+{
+  "analysis": "Find = {{DURATION}}, Replace still has 'Severity 1'.",
+  "plan": "Triple-click Replace field at (600,322) to select, type '28 minutes'.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 322
+  }
+}

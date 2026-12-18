@@ -1,0 +1,8 @@
+{
+  "analysis": "Documents is empty. I need to create the Triage folder here.",
+  "plan": "Use the New Folder shortcut, name it Triage, and open it.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "shift", "n"]
+  }
+}

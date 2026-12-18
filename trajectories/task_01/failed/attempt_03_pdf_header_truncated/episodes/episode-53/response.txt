@@ -1,0 +1,1 @@
+{"analysis":"Whole Duplicate? range K2:K13 is selected, with K2 showing the corrected formula.","plan":"Fill the corrected formula down with Ctrl+D and inspect YES rows.","action":{"type":"keypress","keys":["ctrl","d"]}}

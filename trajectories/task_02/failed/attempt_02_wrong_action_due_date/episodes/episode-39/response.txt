@@ -1,0 +1,9 @@
+{
+  "analysis": "The Macros submenu is open with Run Macro highlighted. I need Edit Macros, located just below Run Macro.",
+  "plan": "Click directly on the 'Edit Macros...' item in the submenu.",
+  "action": {
+    "type": "click",
+    "x": 604,
+    "y": 466
+  }
+}

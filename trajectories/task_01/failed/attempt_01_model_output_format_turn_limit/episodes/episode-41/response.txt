@@ -1,0 +1,7 @@
+The Basic IDE doesn't seem to have opened. Let me try Alt+F11 again.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter name="keys" string="false">["alt", "F11"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

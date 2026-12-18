@@ -1,0 +1,1 @@
+{"analysis":"Ctrl+A selected the entire sheet. I need to edit the formula bar text directly instead.","plan":"Click into the formula bar input, select all text there, and type the corrected formula.","action":{"type":"click","x":500,"y":123}}

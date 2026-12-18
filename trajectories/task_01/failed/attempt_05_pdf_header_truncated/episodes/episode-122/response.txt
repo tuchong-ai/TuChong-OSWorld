@@ -1,0 +1,1 @@
+{"analysis":"Filename is set to Vendor_Ledger_Reviewed with xlsx type.","plan":"Click Save to write the reviewed workbook.","action":{"type":"click","x":923,"y":496}}

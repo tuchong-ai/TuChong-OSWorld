@@ -1,0 +1,1 @@
+{"analysis":"Reconciliation has Department and Approved USD headers with Engineering, Facilities, and Finance entered; A5 is selected.","plan":"Enter Sales in A5, then TOTAL in A6.","action":{"type":"type","text":"Sales"}}

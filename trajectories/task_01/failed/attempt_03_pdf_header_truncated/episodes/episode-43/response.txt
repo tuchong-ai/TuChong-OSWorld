@@ -1,0 +1,1 @@
+{"analysis":"All duplicates incorrectly show NO. Need replace with a direct SUMPRODUCT comparison that compares preceding dates as text/ISO values.","plan":"Navigate to K2, overwrite the formula with SUMPRODUCT, commit, test, then fill down.","action":{"type":"click","x":105,"y":121,"button":"left"}}

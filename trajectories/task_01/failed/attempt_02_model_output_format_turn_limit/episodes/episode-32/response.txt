@@ -1,0 +1,1 @@
+{"analysis":"J2 selected with formula. Copy it, then select J3:J13 and paste.","plan":"Ctrl+C, shift-click J13, Ctrl+V.","action":{"type":"keypress","keys":["ctrl","c"]}}

@@ -1,0 +1,535 @@
+{
+  "reward": 0.0,
+  "checks_passed": 3,
+  "checks_total": 87,
+  "partial_score": 0.0,
+  "goal_checks_passed": 0,
+  "goal_checks_total": 84,
+  "checks": [
+    {
+      "name": "reviewed_xlsx_exists",
+      "passed": false,
+      "detail": "missing /home/oai/Documents/Vendor_Ledger_Reviewed.xlsx",
+      "weight": 1
+    },
+    {
+      "name": "reviewed_xlsx_valid",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "sheet_Transactions",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "sheet_Reconciliation",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "sheet_FX_Rates",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "fx_rates_unchanged",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "header_J_Amount_USD",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "header_K_Duplicate",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "transactions_12_rows",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "transactions_exact_row_count",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "transactions_unique_transactions",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "transactions_headers_original",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "transactions_no_extra_cells",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "transactions_source_data_preserved",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1001",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1002",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1003",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1004",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1005",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1006",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1007",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1008",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1009",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1010",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1011",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1012",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1001",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1002",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1003",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1004",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1005",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1006",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1007",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1008",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1009",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1010",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1011",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1012",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "summary_header_found",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "summary_departments_order",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "summary_value_engineering",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "summary_value_facilities",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "summary_value_finance",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "summary_value_sales",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "summary_total_found",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "summary_total_value",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "summary_no_extra_rows",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "chart_on_reconciliation_sheet",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "chart_present_column",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "chart_has_series",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "chart_references_reconciliation",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "chart_data_matches_summary",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "reviewed_pdf_valid",
+      "passed": false,
+      "detail": "missing /home/oai/Documents/Vendor_Ledger_Reviewed.pdf",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_transactions_header",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_transaction_rows_complete",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1001",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1002",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1003",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1004",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1005",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1006",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1007",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1008",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1009",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1010",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1011",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1012",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1001",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1002",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1003",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1004",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1005",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1006",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1007",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1008",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1009",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1010",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1011",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1012",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_transaction_rows_not_duplicated",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_fx_table",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_summary_headers",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_summary_rows_exact",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_total_exact",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "original_sheets_unchanged",
+      "passed": true,
+      "detail": "sheets=['Transactions', 'FX Rates']",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "original_transactions_fully_unchanged",
+      "passed": true,
+      "detail": "header_ok=True rows_ok=True extra_data=False",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "original_fx_fully_unchanged",
+      "passed": true,
+      "detail": "fx=[('Currency', 'USD per unit'), ('CAD', 0.75), ('EUR', 1.1), ('GBP', 1.25), ('USD', 1)]",
+      "weight": 0,
+      "invariant": true
+    }
+  ]
+}

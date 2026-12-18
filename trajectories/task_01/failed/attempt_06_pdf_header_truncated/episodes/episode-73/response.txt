@@ -1,0 +1,1 @@
+{"analysis":"Department header in A1. Now enter B1 header.","plan":"Tab to B1, type 'Approved USD', then fill department rows A2:A6 and formulas B2:B6.","action":{"type":"keypress","keys":["Tab"]}}

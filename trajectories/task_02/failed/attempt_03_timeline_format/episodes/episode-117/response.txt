@@ -1,0 +1,8 @@
+{
+  "analysis": "The document is partially filled but many placeholders remain. A terminal would allow a single Python script to replace all remaining placeholders and export the final DOCX/PDF.",
+  "plan": "Try launching a terminal with the standard shortcut now that the Development Tools inspector is closed.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "alt", "t"]
+  }
+}

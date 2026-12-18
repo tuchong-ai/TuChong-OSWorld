@@ -1,0 +1,10 @@
+Text is selected. I'll delete it and retype line by line.
+
+{
+  "analysis": "All content selected in the editor.",
+  "plan": "Press Delete to clear, then type each line separately with Return keypresses between them.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Delete"]
+  }
+}

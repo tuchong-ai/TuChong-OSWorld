@@ -1,0 +1,3 @@
+The dialog flow is unreliable; I'll use a Basic macro to create the sheet and the chart.
+
+{"action":{"type":"keypress","keys":["alt","t"]},"analysis":"File picker closed. Instead of fighting the insert-sheet dialog, I'll use Tools > Macros to build the Reconciliation sheet and chart programmatically.","plan":"Open Tools menu, choose Macros > Edit Basic/Organize Macros, and run a Basic script."}

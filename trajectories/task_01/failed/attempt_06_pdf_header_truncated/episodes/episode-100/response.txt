@@ -1,0 +1,8 @@
+Now on Transactions. Amounts and Duplicate columns exist. Let me scroll left to verify Department (D) and check the K column duplicate values clearly.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="scroll">
+<｜｜DSML｜｜ parameter name="scroll_x" string="false">-400</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="scroll_y" string="false">0</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

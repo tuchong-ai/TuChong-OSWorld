@@ -1,0 +1,7 @@
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="right_click">
+<｜｜DSML｜｜ parameter name="x" string="false">149</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">730</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="button" string="true">right</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

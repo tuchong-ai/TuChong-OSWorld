@@ -6,9 +6,12 @@
 2. **Native x86_64 guarded runtime NOT CERTIFIED.** The guarded runtime is
    verified on `linux/arm64` only. amd64 build success or emulation smoke is not
    certification. See [`ENVIRONMENT_BUILD.md`](ENVIRONMENT_BUILD.md).
-3. **Small demo set.** This repository contains three public demo tasks. It is
-   a representative subset, not the complete benchmark distribution; the full
-   Tuchong-OSWorld 3.0 benchmark is available under commercial license.
+3. **Five-task public release; rubric-based difficulty.** This repository
+   contains all five tasks of Tuchong-OSWorld 3.0.0, but it is still a small
+   benchmark with rubric-based L3/L4 labels. The real-model trajectory set is not
+   a multi-model calibration: `task_01` and `task_02` have no official
+   `reward=1.0` success trajectory in this collection, and model-failure
+   examples are concentrated in `task_01`, `task_02`, and `task_05`.
 4. **Strict OSWorld adapter is Python-pyautogui-only.** Official bash-capable
    OSWorld agents require explicit `OSWORLD_ADAPTER_ALLOW_BASH=1` compatibility
    mode, which is **not GUI-only** and must be reported separately.
@@ -20,9 +23,9 @@
    JSON `snapshot` values are legacy metadata and reset starts a fresh
    container.
 7. **Oracle solutions are programmatic.** `solution/solve.sh` scripts and
-   trusted host-side Oracle execution are not click-by-click GUI trajectories.
-   Real GUI behavior is covered separately by the strict adapter and PyAutoGUI
-   shim tests.
+   trusted host-side Oracle execution are not click-by-click GUI trajectories;
+   real GUI rollouts are published separately under `trajectories/` (see
+   [`TRAJECTORY_FORMAT.md`](TRAJECTORY_FORMAT.md)).
 8. **PyAutoGUI `locate*` is exact template matching.** Lower-confidence
    approximate visual matching is not implemented.
 9. **Harmless official harness warning.** `Could not verify that X11 key

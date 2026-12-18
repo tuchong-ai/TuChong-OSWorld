@@ -1,0 +1,1 @@
+{"analysis":"The cursor is on a new blank line after the first data row.","plan":"Enter the duplicate invoice row, then add a Return for the next row.","action":{"type":"type","text":"invoice_draft.pdf,Triage/Duplicates/invoice_draft.pdf,Duplicates,duplicate_moved"}}

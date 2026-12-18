@@ -1,0 +1,1 @@
+{"analysis":"A1 is active but the previous range A1:B6 appears still highlighted; I'll shift-click B5 to set A1:B5 precisely.","plan":"Shift-click B5, verify selection is A1:B5, then Insert > Chart.","action":{"type":"click","x":162,"y":221,"modifier":"shift"}}

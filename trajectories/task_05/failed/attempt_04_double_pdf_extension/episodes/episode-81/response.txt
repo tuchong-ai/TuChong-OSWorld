@@ -1,0 +1,3 @@
+Now 7 files remain. Let me process invoice_draft.pdf (duplicate → Duplicates). Select and cut it.
+
+{"analysis": "Inbox has 7 files. invoice_draft.pdf is the duplicate to move unchanged to Duplicates.", "plan": "Select invoice_draft.pdf, Ctrl+X to cut.", "action": {"type": "click", "x": 237, "y": 143}}

@@ -1,0 +1,1 @@
+{"analysis":"FX Rates sheet has USD per unit: CAD 0.75, EUR 1.10, GBP 1.25, USD 1.00. Need make reviewed copy before editing to keep original unchanged.","plan":"Use Save As to create Documents/Vendor_Ledger_Reviewed.xlsx, then return to Transactions and add helper columns/formulas.","action":{"type":"keypress","keys":["ctrl","shift","s"]}}

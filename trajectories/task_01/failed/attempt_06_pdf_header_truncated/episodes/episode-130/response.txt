@@ -1,0 +1,3 @@
+K14 selected. Extend to K17 and delete.
+
+{"analysis":"K14 selected, need to clear K14:K17 strays.","plan":"Shift-click K17 then Delete.","action":{"type":"click","x":1017,"y":461,"button":"left","modifier":"shift"}}

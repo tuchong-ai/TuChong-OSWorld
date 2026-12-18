@@ -1,0 +1,8 @@
+{
+  "analysis": "The Replace field is focused.",
+  "plan": "Enter the short descriptive title and replace all occurrences.",
+  "action": {
+    "type": "type",
+    "text": "Checkout API Configuration Outage"
+  }
+}

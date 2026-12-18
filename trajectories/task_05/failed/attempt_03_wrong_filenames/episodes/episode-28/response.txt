@@ -1,0 +1,8 @@
+{
+  "analysis": "I am in /home/oai/Documents, which is empty. I need to create the Triage folder and its five subfolders. I'll create Triage via the context menu or keyboard shortcut.",
+  "plan": "Press Ctrl+Shift+N to open the new folder dialog.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "shift", "n"]
+  }
+}

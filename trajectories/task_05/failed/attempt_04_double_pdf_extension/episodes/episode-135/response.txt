@@ -1,0 +1,3 @@
+Path shows Inbox. Press Enter.
+
+{"analysis": "Inbox path shown. Press Enter.", "plan": "Press Enter to navigate to Inbox.", "action": {"type": "keypress", "keys": ["Return"]}}

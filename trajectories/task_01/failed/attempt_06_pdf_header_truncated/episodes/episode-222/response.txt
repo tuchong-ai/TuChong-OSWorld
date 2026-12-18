@@ -1,0 +1,3 @@
+Export dialog open with filename Vendor_Ledger_Reviewed and PDF format, in Documents. Click Export.
+
+{"action":{"type":"click","x":922,"y":484,"button":"left"},"analysis":"Export dialog with correct filename Vendor_Ledger_Reviewed and PDF format.","plan":"Click Export to save the PDF."}

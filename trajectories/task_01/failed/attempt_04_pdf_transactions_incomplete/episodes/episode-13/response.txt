@@ -1,0 +1,8 @@
+{
+  "analysis": "The Amount (USD) text is being edited in J1. Need to commit it.",
+  "plan": "Press Enter to commit J1, move right to K1, and type the Duplicate? header.",
+  "action": {
+    "type": "keypress",
+    "keys": ["enter"]
+  }
+}

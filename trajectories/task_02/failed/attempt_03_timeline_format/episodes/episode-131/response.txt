@@ -1,0 +1,8 @@
+{
+  "analysis": "The new report document is underway: title, Executive Summary, and Severity are entered. Next is the Duration line.",
+  "plan": "Insert a new paragraph and type the duration value.",
+  "action": {
+    "type": "keypress",
+    "keys": ["enter"]
+  }
+}

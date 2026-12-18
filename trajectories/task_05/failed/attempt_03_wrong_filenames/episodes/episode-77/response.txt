@@ -1,0 +1,10 @@
+Contract is filed. Now I'll handle the duplicate invoice_draft.pdf by moving it unchanged to Duplicates.
+
+{
+  "analysis": "Contract filed in Contracts. Now move invoice_draft.pdf (duplicate) to Duplicates.",
+  "plan": "Return to Inbox, select invoice_draft.pdf, cut it, and paste into Triage/Duplicates.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "l"]
+  }
+}

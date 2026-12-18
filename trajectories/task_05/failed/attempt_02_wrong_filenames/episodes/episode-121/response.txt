@@ -1,0 +1,1 @@
+{"analysis":"The header row has been typed correctly on its own line.","plan":"Insert a newline, then type the first sorted data row for a_invoice_scan.pdf.","action":{"type":"keypress","keys":["Return"]}}

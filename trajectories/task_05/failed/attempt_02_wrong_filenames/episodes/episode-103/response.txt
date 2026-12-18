@@ -1,0 +1,1 @@
+{"analysis":"warehouse_door.jpg is selected; whiteboard_photo.png still needs to be added to the multi-selection.","plan":"Ctrl-click whiteboard_photo.png, then cut both images and paste them into Triage/Media.","action":{"type":"click","x":383,"y":130,"button":"left","modifier":"ctrl"}}

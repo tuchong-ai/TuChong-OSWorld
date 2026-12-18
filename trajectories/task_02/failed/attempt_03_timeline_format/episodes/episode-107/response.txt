@@ -1,0 +1,8 @@
+{
+  "analysis": "The Macros submenu is open with Organize Macros grayed out, but Run Macro is also disabled. Therefore, manual Find & Replace remains the only viable completion path.",
+  "plan": "Close the menu and proceed to replace each remaining placeholder one at a time with Find & Replace.",
+  "action": {
+    "type": "keypress",
+    "keys": ["escape"]
+  }
+}

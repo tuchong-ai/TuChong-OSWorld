@@ -1,0 +1,11 @@
+ACTION_2 shows "replaced 1 times". Now ACTION_OWNER_2 = Priya Nair.
+
+{
+  "analysis": "ACTION_2 replaced. Next: {{ACTION_OWNER_2}} = Priya Nair.",
+  "plan": "Select Find field and type the ACTION_OWNER_2 placeholder.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 249
+  }
+}

@@ -1,0 +1,1 @@
+{"analysis":"A submenu opened because the click hit Delete Page Break instead of Insert Sheet. Need dismiss the submenu and choose the correct item.","plan":"Press Escape to close the submenu, then click Insert Sheet... at its actual menu row.","action":{"type":"keypress","keys":["esc"]}}

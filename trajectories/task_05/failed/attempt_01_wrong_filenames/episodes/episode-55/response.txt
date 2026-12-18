@@ -1,0 +1,8 @@
+{
+  "analysis": "I'm now in the empty Invoices folder. The renamed invoice PDF is on the clipboard.",
+  "plan": "Paste the file with Ctrl+V.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "v"]
+  }
+}

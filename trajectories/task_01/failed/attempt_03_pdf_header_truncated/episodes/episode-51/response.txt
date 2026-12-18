@@ -1,0 +1,1 @@
+{"analysis":"Name Box is focused showing K3.","plan":"Enter K2:K13 to select the whole Duplicate? data range.","action":{"type":"type","text":"K2:K13"}}

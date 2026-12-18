@@ -1,0 +1,8 @@
+{
+  "analysis": "The undo left the malformed replacement content. I will close this document without saving and reopen the original template.",
+  "plan": "Close the current Writer window with Ctrl+W, discard changes, then reopen template.docx.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "w"]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "analysis": "Manual paragraph formatting is error-prone. A LibreOffice Basic macro can populate, save, and export the document reliably in one step.",
+  "plan": "Open Tools > Macros > Basic Macros to create and run a short macro that writes the final postmortem and exports both required files.",
+  "action": {
+    "type": "click",
+    "x": 265,
+    "y": 70
+  }
+}

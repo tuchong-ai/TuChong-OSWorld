@@ -1,0 +1,8 @@
+{
+  "analysis": "Rename dialog is open with the base name selected. I'll select all text and type the new invoice filename.",
+  "plan": "Select all with Ctrl+A, type INVOICE_NORTHWIND_PAPER_2025-10-04.pdf, then click Rename.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "a"]
+  }
+}

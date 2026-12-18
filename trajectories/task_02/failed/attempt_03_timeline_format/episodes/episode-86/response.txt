@@ -1,0 +1,8 @@
+{
+  "analysis": "The current document has been partially filled, but a more reliable automated route is still preferable. I will try the Organize Macros dialog, which may allow opening the Basic IDE.",
+  "plan": "Close Find & Replace, open Tools > Macros, and select Organize Macros.",
+  "action": {
+    "type": "keypress",
+    "keys": ["escape"]
+  }
+}

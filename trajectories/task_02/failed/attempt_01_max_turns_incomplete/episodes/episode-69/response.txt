@@ -1,0 +1,10 @@
+Find field has the DURATION placeholder selected. I'll type the new placeholder.
+
+{
+  "analysis": "Find field shows {{DURATION}} selected. Need to replace with FAILED_CHECKOUTS placeholder.",
+  "plan": "Type the FAILED_CHECKOUTS placeholder to replace the selected Find text.",
+  "action": {
+    "type": "type",
+    "text": "{{FAILED_CHECKOUTS}}"
+  }
+}

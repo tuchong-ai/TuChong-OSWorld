@@ -1,0 +1,1 @@
+{"analysis":"The Media folder name is entered in the dialog.","plan":"Create Media, then add the final Duplicates folder.","action":{"type":"click","x":746,"y":484,"button":"left"}}

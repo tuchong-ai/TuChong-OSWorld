@@ -1,0 +1,7 @@
+The typing went into cell C3 instead of the Name Box, overwriting it. Let me cancel this edit immediately.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter="keys" string="false">["Escape"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

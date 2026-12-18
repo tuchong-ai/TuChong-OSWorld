@@ -1,0 +1,3 @@
+Keyboard navigation works (Name Box now shows B1). Clicks seem unreliable, so I'll do everything via keyboard. Data is in A–I (Notes = I). I'll add J="Amount (USD)" and K="Duplicate?". Let me navigate to J1.
+
+{"analysis": "Keyboard navigation confirmed working. Columns: A=TxnID, B=Date, C=Vendor, D=Department, E=Invoice#, F=Amount, G=Currency, H=PaymentStatus, I=Notes. Need to add J=Amount (USD), K=Duplicate?. Currently at B1.", "plan": "Press Right 8 times to move from B1 to J1.", "action": {"type": "keypress", "keys": ["Right", "Right", "Right", "Right", "Right", "Right", "Right", "Right"]}}

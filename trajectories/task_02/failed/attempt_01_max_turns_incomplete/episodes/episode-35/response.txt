@@ -1,0 +1,11 @@
+The text went into the Find field instead of Replace. I need to fix this. Let me clear the Find field.
+
+{
+  "analysis": "The summary text was typed into the Find field instead of the Replace field. Need to clear Find and restore the placeholder.",
+  "plan": "Triple-click inside the Find field to select all its text, then type the correct placeholder.",
+  "action": {
+    "type": "triple_click",
+    "x": 668,
+    "y": 249
+  }
+}

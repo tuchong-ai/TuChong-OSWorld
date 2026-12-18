@@ -1,0 +1,3 @@
+The field is scrolled. Let me zoom to verify whether the .pdf extension is present.
+
+{"analysis": "Field shows tail of new name with cursor at end. Need to verify .pdf extension presence.", "plan": "Zoom the text field to check for .pdf.", "action": {"type": "zoom", "zoom_region": [576, 410, 784, 440]}}

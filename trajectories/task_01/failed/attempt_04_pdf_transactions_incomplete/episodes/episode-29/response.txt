@@ -1,0 +1,9 @@
+{
+  "analysis": "K2 has NO and K3 is active. I need to fill the duplicate formula down from K2 through K13.",
+  "plan": "Click K2, shift-click K13, then Ctrl+D to fill down.",
+  "action": {
+    "type": "click",
+    "x": 1021,
+    "y": 180
+  }
+}

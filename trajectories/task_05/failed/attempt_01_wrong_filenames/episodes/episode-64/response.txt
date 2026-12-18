@@ -1,0 +1,8 @@
+{
+  "analysis": "The contract PDF is cut to the clipboard.",
+  "plan": "Navigate to /home/oai/Documents/Triage/Contracts and paste.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "l"]
+  }
+}

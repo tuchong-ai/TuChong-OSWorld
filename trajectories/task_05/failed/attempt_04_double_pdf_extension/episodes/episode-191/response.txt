@@ -1,0 +1,3 @@
+Triage path typed. Press Enter to verify the folder structure.
+
+{"analysis": "Triage path typed. Press Enter to view structure.", "plan": "Press Enter.", "action": {"type": "keypress", "keys": ["Return"]}}

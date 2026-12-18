@@ -1,0 +1,8 @@
+{
+  "analysis": "All five timeline milestones are now entered. The remaining content is Root Cause and Action Items, followed by saving as DOCX and exporting to PDF.",
+  "plan": "Press Return, enter the Root Cause section, then the Action Items section.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

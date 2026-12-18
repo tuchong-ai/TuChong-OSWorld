@@ -1,0 +1,57 @@
+{
+  "task_id": "task_02",
+  "record_type": "failure",
+  "failure_class": "model_capability",
+  "failure_subtype": "wrong_document_format",
+  "failure_label": "attempt_03_timeline_format",
+  "failure_description": "Timeline rows used '08:42 UTC - ...' instead of the template's TIME - EVENT - OWNER columns, so UTC was parsed as the event column; 11 DOCX/PDF timeline and parity checks failed; 59/70 checks passed.",
+  "model": "anthropic/deepseek-v4.1-flash",
+  "agent": "computer-1 v1.0.0",
+  "reward": 0.0,
+  "checks_passed": 59,
+  "checks_total": 70,
+  "goal_checks_passed": 59,
+  "goal_checks_total": 70,
+  "partial_score": 0.8429,
+  "early_termination_reason": "task_complete",
+  "trajectory_steps": 186,
+  "screenshot_count": 186,
+  "episode_log_count": 185,
+  "trajectory_sha256": "ec5b4bfd2f734d9d23e09aeaca54b83642f429e5d15aeb7e8295ba32ef6d908b",
+  "failed_checks_preview": [
+    {
+      "name": "timeline_row_1",
+      "detail": "line='08:42 UTC - Incident opened by Priya Nair after checkout API error rate crossed 18%.' parsed={'time': '08:42', 'event': 'UTC', 'owner': 'Incident opened by Priya Nair after checkout API error rate crossed 18%.', 'raw': '08:42 UTC - Incident opened by Priya Nair after checkout API error rate crossed 18%.'}"
+    },
+    {
+      "name": "timeline_row_2",
+      "detail": "line='08:53 UTC - Root cause identified by Daniel Okafor: configuration change cfg-4417 set retry_timeout_ms to 50.' parsed={'time': '08:53', 'event': 'UTC', 'owner': 'Root cause identified by Daniel Okafor: configuration change cfg-4417 set retry_timeout_ms to 50.', 'raw': '08:53 UTC - Root cause identified by Daniel Okafor: configuration change cfg-4417 set retry_timeout_ms to 50.'}"
+    },
+    {
+      "name": "timeline_row_3",
+      "detail": "line='08:58 UTC - Rollback completed by Daniel Okafor; cfg-4417 reverted.' parsed={'time': '08:58', 'event': 'UTC', 'owner': 'Rollback completed by Daniel Okafor; cfg-4417 reverted.', 'raw': '08:58 UTC - Rollback completed by Daniel Okafor; cfg-4417 reverted.'}"
+    },
+    {
+      "name": "timeline_row_4",
+      "detail": "line='09:07 UTC - Customer impact reported by Lena Fischer: 1,840 failed checkouts across the EU and US, with approximately EUR 46,000 in delayed orders.' parsed={'time': '09:07', 'event': 'UTC', 'owner': 'Customer impact reported by Lena Fischer: 1,840 failed checkouts across the EU and US, with approximately EUR 46,000 in delayed orders.', 'raw': '09:07 UTC - Customer impact reported by Lena Fis"
+    },
+    {
+      "name": "timeline_row_5",
+      "detail": "line='09:10 UTC - Incident resolved by Priya Nair; checkout error rate fell below 1%.' parsed={'time': '09:10', 'event': 'UTC', 'owner': 'Incident resolved by Priya Nair; checkout error rate fell below 1%.', 'raw': '09:10 UTC - Incident resolved by Priya Nair; checkout error rate fell below 1%.'}"
+    },
+    {
+      "name": "pdf_timeline_row_1",
+      "detail": "row={'time': '08:42', 'event': 'UTC', 'owner': 'Incident opened by Priya Nair after checkout API error rate crossed 18%.', 'raw': 'UTC - Incident opened by Priya Nair after checkout API error rate crossed 18%.'}"
+    },
+    {
+      "name": "pdf_timeline_row_2",
+      "detail": "row={'time': '08:53', 'event': 'UTC', 'owner': 'Root cause identified by Daniel Okafor: configuration change cfg- 4417 set retry_timeout_ms to 50.', 'raw': 'UTC - Root cause identified by Daniel Okafor: configuration change cfg- 4417 set retry_timeout_ms to 50.'}"
+    },
+    {
+      "name": "pdf_timeline_row_3",
+      "detail": "row={'time': '08:58', 'event': 'UTC', 'owner': 'Rollback completed by Daniel Okafor; cfg-4417 reverted.', 'raw': 'UTC - Rollback completed by Daniel Okafor; cfg-4417 reverted.'}"
+    }
+  ],
+  "started_at": "2026-12-18T07:08:56.005172Z",
+  "finished_at": "2026-12-18T07:41:27.919595Z"
+}

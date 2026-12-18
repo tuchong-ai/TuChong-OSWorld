@@ -1,0 +1,3 @@
+K1 committed. Now I'll enter the formula in J2. Cursor should be at K2; let me move left to J2.
+
+{"analysis": "Headers J1 and K1 set. Now I need formulas. Cursor likely at K2 after Return. Planned values: amounts = amount*FX rate rounded 2dp; Duplicate? = YES if same Vendor+Invoice appeared on earlier row/date.", "plan": "Move to J2 (Left), type ROUND(*VLOOKUP(...)) formula, commit, then fill down.", "action": {"type": "keypress", "keys": ["Left"]}}

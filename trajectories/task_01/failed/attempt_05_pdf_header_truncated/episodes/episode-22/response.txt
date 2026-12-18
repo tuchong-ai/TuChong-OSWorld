@@ -1,0 +1,1 @@
+{"analysis":"J2 selected. Shift-click K13 to select the block for filling.","plan":"Shift-click K13, then Ctrl+D to fill down.","action":{"type":"click","x":1017,"y":404,"modifier":"shift"}}

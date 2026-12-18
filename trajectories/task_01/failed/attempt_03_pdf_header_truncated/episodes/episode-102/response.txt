@@ -1,0 +1,1 @@
+{"analysis":"A6 is selected below Sales; TOTAL row remains to be added.","plan":"Enter TOTAL in A6 and commit.","action":{"type":"type","text":"TOTAL"}}

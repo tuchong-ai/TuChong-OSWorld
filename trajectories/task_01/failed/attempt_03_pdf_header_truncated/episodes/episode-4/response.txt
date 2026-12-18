@@ -1,0 +1,1 @@
+{"analysis":"Filename field is in the Save As dialog, currently showing Vendor_Ledger. Need replace it with Vendor_Ledger_Reviewed.","plan":"Click the filename field, select all, type the reviewed filename, then save.","action":{"type":"click","x":578,"y":442,"button":"left"}}

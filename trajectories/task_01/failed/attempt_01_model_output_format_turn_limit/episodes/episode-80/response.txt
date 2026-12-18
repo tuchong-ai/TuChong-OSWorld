@@ -1,0 +1,8 @@
+The full sheet keeps getting selected. Let me click a single data cell to reset properly.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">253</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter name="y" string="false">184</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

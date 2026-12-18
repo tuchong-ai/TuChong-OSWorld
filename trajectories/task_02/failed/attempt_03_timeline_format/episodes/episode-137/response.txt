@@ -1,0 +1,8 @@
+{
+  "analysis": "The new document has title, Executive Summary, and the full Severity and Impact section. The cursor is after the estimated impact line.",
+  "plan": "Create spacing and add the Timeline (UTC) heading, then enter the five required milestones as separate lines.",
+  "action": {
+    "type": "keypress",
+    "keys": ["enter", "enter"]
+  }
+}

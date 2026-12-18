@@ -1,0 +1,11 @@
+Executive summary replaced. Next: Severity.
+
+{
+  "analysis": "Executive summary replaced. Next placeholder {{SEVERITY}}.",
+  "plan": "Select Find field text, type {{SEVERITY}}, fill Replace with 'Severity 1'.",
+  "action": {
+    "type": "triple_click",
+    "x": 668,
+    "y": 249
+  }
+}

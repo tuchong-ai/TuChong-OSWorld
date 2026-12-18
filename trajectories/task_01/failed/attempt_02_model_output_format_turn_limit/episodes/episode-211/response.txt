@@ -1,0 +1,7 @@
+K11 is now YES. K12 still shows NO and needs YES. Let me click K12.
+
+<｜｜DSML｜｜invoke name="click">
+<｜｜DSML｜｜parameter name="x">1038</｜｜DSML｜｜parameter>
+<｜｜DSML｜｜parameter name="y">362</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+<｜｜DSML｜｜calls>

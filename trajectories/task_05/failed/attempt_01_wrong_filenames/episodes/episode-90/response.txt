@@ -1,0 +1,9 @@
+{
+  "analysis": "The right-click menu shows 'Create Archive...' which will let me create the zip archive.",
+  "plan": "Click 'Create Archive...' to open the archive creation dialog.",
+  "action": {
+    "type": "click",
+    "x": 306,
+    "y": 348
+  }
+}

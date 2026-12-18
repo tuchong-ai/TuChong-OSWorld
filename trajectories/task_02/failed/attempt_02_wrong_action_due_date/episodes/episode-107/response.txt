@@ -1,0 +1,8 @@
+{
+  "analysis": "The filename field still contains the unwanted 'Untitled 2' prefix. I will replace the entire field contents.",
+  "plan": "Select all text in the filename field and type the exact required filename.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "a"]
+  }
+}

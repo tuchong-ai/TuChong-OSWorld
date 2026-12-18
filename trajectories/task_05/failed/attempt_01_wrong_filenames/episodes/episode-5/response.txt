@@ -1,0 +1,9 @@
+{
+  "analysis": "invoice_draft.pdf is confirmed as a duplicate of a_invoice_scan.pdf. Now I need to inspect scan_contract.pdf.",
+  "plan": "Double-click scan_contract.pdf to view its contents.",
+  "action": {
+    "type": "double_click",
+    "x": 818,
+    "y": 151
+  }
+}

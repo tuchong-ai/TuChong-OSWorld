@@ -1,0 +1,8 @@
+{
+  "analysis": "New Folder dialog is open.",
+  "plan": "Type 'Media' and create it.",
+  "action": {
+    "type": "type",
+    "text": "Media"
+  }
+}

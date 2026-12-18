@@ -1,0 +1,10 @@
+The type keeps prepending instead of overwriting. I'll clear the field with Delete after selecting all.
+
+{
+  "analysis": "Typing prepends to selection in this combo field. Need to clear content first: Ctrl+A then Delete, then type.",
+  "plan": "Ctrl+A to select all, press Delete to clear the Replace field.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "a"]
+  }
+}

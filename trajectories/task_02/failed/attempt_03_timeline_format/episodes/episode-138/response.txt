@@ -1,0 +1,8 @@
+{
+  "analysis": "Section 2 is complete. A blank paragraph is ready for the Timeline heading.",
+  "plan": "Type the Timeline heading, then add the five UTC milestones line by line.",
+  "action": {
+    "type": "type",
+    "text": "3. Timeline (UTC)"
+  }
+}

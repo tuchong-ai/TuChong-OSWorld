@@ -1,0 +1,3 @@
+2 files selected. Now Ctrl+click vendor_quote.txt.
+
+{"analysis": "2 report files selected (401 bytes). Add vendor_quote.txt.", "plan": "Ctrl+click vendor_quote.txt.", "action": {"type": "click", "x": 526, "y": 143, "modifier": "ctrl"}}

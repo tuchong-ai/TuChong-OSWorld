@@ -1,0 +1,1 @@
+{"analysis": "Menu hover/click isn't expanding the Macros submenu reliably. I'll close the menu and try keyboard shortcuts.", "plan": "Escape to close menu, then try opening Basic IDE.", "action": {"type": "keypress", "keys": ["Escape"]}}

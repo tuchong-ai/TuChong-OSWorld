@@ -1,0 +1,10 @@
+Find field is selected. Typing the OWNER_3 placeholder.
+
+{
+  "analysis": "Find field {{EVENT_3}} is selected.",
+  "plan": "Type {{OWNER_3}} to replace the Find selection.",
+  "action": {
+    "type": "type",
+    "text": "{{OWNER_3}}"
+  }
+}

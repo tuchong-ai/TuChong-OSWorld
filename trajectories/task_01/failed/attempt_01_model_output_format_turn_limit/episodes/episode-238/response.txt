@@ -1,0 +1,6 @@
+Let me verify the current position.
+
+< <｜DSML｜｜ invoke name="zoom">
+<｜｜DSML｜｜ parameter="zoom_region" string="false">[0, 155, 320, 200]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

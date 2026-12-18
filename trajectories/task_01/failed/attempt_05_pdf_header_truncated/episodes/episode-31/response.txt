@@ -1,0 +1,1 @@
+{"action":{"type":"keypress","keys":["escape"]},"analysis":"The Insert file dialog is still showing; clicking Cancel didn't close it.","plan":"Press Escape to close the dialog."}

@@ -1,0 +1,3 @@
+The field shows "Duplicatess" — an extra "s". Let me clear and retype.
+
+{"analysis": "The name field shows 'Duplicatess' with an extra s. Need to fix it.", "plan": "Select all in field and retype Duplicates.", "action": {"type": "keypress", "keys": ["ctrl", "a"]}}

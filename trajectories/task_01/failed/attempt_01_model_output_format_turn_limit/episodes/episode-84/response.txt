@@ -1,0 +1,7 @@
+The whole sheet keeps staying selected with a sum showing. Let me press Escape and then click a single cell to properly reset.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter name="keys" string="false">["Escape"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

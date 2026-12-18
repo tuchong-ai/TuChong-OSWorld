@@ -1,0 +1,1 @@
+{"analysis":"TOTAL=5710 correct. Reconciliation table complete. Now I'll create the column chart from A1:B5.","plan":"Select A1:B5, then Insert > Chart to add a column chart.","action":{"type":"click","x":83,"y":168}}

@@ -1,0 +1,1 @@
+{"analysis":"G2 intact at USD. Now select J2:J13 by clicking J2 then shift-clicking J13, then fill down.","plan":"Click J2, shift-click J13, then Ctrl+D.","action":{"type":"click","x":569,"y":188,"button":"left"}}

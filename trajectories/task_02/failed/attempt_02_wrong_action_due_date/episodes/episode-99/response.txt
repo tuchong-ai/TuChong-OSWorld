@@ -1,0 +1,8 @@
+{
+  "analysis": "The first agreed action item is entered. Two more agreed action items remain before saving and exporting.",
+  "plan": "Press Return to start a new line, then type the second agreed action item.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

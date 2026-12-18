@@ -1,0 +1,9 @@
+{
+  "analysis": "The document is partially filled, but the Development Tools panel occupies the lower half. I will minimize Writer and try to launch a terminal from the desktop to automate the remaining edits and exports.",
+  "plan": "Click the window minimize button, inspect the desktop, then open a terminal if available.",
+  "action": {
+    "type": "click",
+    "x": 1138,
+    "y": 10
+  }
+}

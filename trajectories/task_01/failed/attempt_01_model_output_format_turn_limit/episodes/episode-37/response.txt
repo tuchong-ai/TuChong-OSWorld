@@ -1,0 +1,9 @@
+The submenu isn't showing. Let me try clicking on Macros directly.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">291</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter name="y" string="false">493</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜>

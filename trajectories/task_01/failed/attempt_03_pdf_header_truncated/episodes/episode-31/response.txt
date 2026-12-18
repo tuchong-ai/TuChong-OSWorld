@@ -1,0 +1,1 @@
+{"analysis":"Amount (USD) values filled correctly for all transaction rows. Need add Duplicate? header in K1 and a prior-row duplicate formula.","plan":"Navigate to K1 using the Name Box.","action":{"type":"click","x":104,"y":121,"button":"left"}}

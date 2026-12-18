@@ -1,0 +1,3 @@
+Now empty. Let me type the content line by line, pressing Enter after each line. Starting with the header.
+
+{"analysis": "File is empty now. Type line by line with Enter keypresses between.", "plan": "Type header line, then Enter, then each row.", "action": {"type": "type", "text": "source_filename,destination_relative_path,category,action"}}

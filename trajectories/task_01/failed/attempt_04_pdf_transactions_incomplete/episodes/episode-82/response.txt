@@ -1,0 +1,8 @@
+{
+  "analysis": "The SUMIFS formula is entered in B2 for Engineering.",
+  "plan": "Press Return to commit, then fill the formula down to B5 and add a SUM total in B6.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

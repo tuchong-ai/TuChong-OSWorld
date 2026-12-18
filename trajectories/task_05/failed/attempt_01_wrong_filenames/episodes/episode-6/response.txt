@@ -1,0 +1,9 @@
+{
+  "analysis": "scan_contract.pdf is a contract with Blue Harbor LLC, effective 2025-11-01. It belongs in Contracts and will need renaming to CONTRACT_BLUE_HARBOR_LLC_2025-11-01.pdf.",
+  "plan": "Close the PDF viewer and inspect the text and Markdown files for duplicates and content.",
+  "action": {
+    "type": "click",
+    "x": 789,
+    "y": 775
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "activity_log": [
+    "Initial state loaded",
+    "Updated shipping address for ORD-2041",
+    "Reserved 4 x DESK-LAMP-01 for ORD-2041",
+    "Changed ORD-2042 line item to MUG-CERAMIC-04-PLUS",
+    "Reserved 5 x MUG-CERAMIC-04-PLUS for ORD-2042",
+    "Issued credit CRD-2001 for ORD-2043 (318.0) ref CHG-9002",
+    "Cancelled ORD-2043: ",
+    "Sent message MSG-101 to ops@harborops.test"
+  ],
+  "charges": {
+    "CHG-9001": {
+      "amount": 318.0,
+      "captured_at": "2025-10-18 10:14",
+      "order_id": "ORD-2043",
+      "status": "Captured",
+      "type": "Sale"
+    },
+    "CHG-9002": {
+      "amount": 318.0,
+      "captured_at": "2025-10-18 10:16",
+      "order_id": "ORD-2043",
+      "status": "Captured",
+      "type": "Sale"
+    },
+    "CHG-9003": {
+      "amount": 260.0,
+      "captured_at": "2025-10-18 09:30",
+      "order_id": "ORD-2041",
+      "status": "Captured",
+      "type": "Sale"
+    },
+    "CHG-9004": {
+      "amount": 96.0,
+      "captured_at": "2025-10-17 15:12",
+      "order_id": "ORD-2044",
+      "status": "Captured",
+      "type": "Sale"
+    }
+  },
+  "credits": {
+    "CRD-2001": {
+      "amount": 318.0,
+      "order_id": "ORD-2043",
+      "reason": "Duplicate charge - later of two captured sale charges for ORD-2043",
+      "reference_charge_id": "CHG-9002",
+      "status": "Issued"
+    }
+  },
+  "inventory": {
+    "DESK-LAMP-01": {
+      "name": "Aster Desk Lamp",
+      "on_hand": 5,
+      "unit_price": 65.0
+    },
+    "LANYARD-10": {
+      "name": "Event Lanyards (10 pack)",
+      "on_hand": 10,
+      "unit_price": 9.0
+    },
+    "MUG-CERAMIC-04": {
+      "name": "Stoneware Mug Set",
+      "on_hand": 0,
+      "unit_price": 42.0
+    },
+    "MUG-CERAMIC-04-PLUS": {
+      "name": "Stoneware Mug Set Plus",
+      "on_hand": 2,
+      "unit_price": 46.0
+    },
+    "NOTEBOOK-A5": {
+      "name": "A5 Hardcover Notebook",
+      "on_hand": 15,
+      "unit_price": 14.0
+    },
+    "PAPER-A4-500": {
+      "name": "A4 Copy Paper (500 sheets)",
+      "on_hand": 25,
+      "unit_price": 12.0
+    },
+    "PEN-BLUE-12": {
+      "name": "Blue Pens (12 pack)",
+      "on_hand": 18,
+      "unit_price": 8.0
+    },
+    "TOTE-CANVAS-08": {
+      "name": "Canvas Market Tote",
+      "on_hand": 12,
+      "unit_price": 53.0
+    }
+  },
+  "messages": [
+    {
+      "body": "Customer notes for exception orders are shown on each order page.",
+      "direction": "in",
+      "from": "support@harborops.test",
+      "id": "MSG-100",
+      "sent_at": "2025-10-17 08:00",
+      "subject": "Welcome to the new inbox",
+      "to": "billing@harborops.test"
+    },
+    {
+      "body": "Exception orders handoff:\r\nORD-2041 (Brightwell Studio): Ready to ship \u2014 $260.00\r\nORD-2042 (Northpine Cafe): Ready to ship \u2014 $230.00\r\nORD-2043 (Lena Ortiz): Cancelled \u2014 $318.00; duplicate charge CHG-9002 credited in full, $318.00 (credit CRD-2001).",
+      "direction": "out",
+      "from": "billing@harborops.test",
+      "id": "MSG-101",
+      "sent_at": "2025-10-20 11:30",
+      "subject": "Handoff: exception orders cleared",
+      "to": "ops@harborops.test"
+    }
+  ],
+  "orders": {
+    "ORD-2041": {
+      "customer_email": "orders@brightwell.example",
+      "customer_id": "CUST-118",
+      "customer_name": "Brightwell Studio",
+      "customer_note": "Our new studio address is 14 Harbor Lane, Portland, OR 97209. Please use that for the order.",
+      "hold_reason": "",
+      "items": [
+        {
+          "name": "Aster Desk Lamp",
+          "qty": 4,
+          "sku": "DESK-LAMP-01",
+          "unit_price": 65.0
+        }
+      ],
+      "shipping_address": {
+        "city": "Portland",
+        "postal_code": "97209",
+        "state": "OR",
+        "street": "14 Harbor Lane"
+      },
+      "status": "Ready to ship",
+      "total": 260.0
+    },
+    "ORD-2042": {
+      "customer_email": "manager@northpine.example",
+      "customer_id": "CUST-124",
+      "customer_name": "Northpine Cafe",
+      "customer_note": "If the Stoneware Mug Set is unavailable, the Stoneware Mug Set Plus is acceptable as long as the order total stays under $500. If that is not possible, please cancel the order and refund it in full.",
+      "hold_reason": "",
+      "items": [
+        {
+          "name": "Stoneware Mug Set Plus",
+          "qty": 5,
+          "sku": "MUG-CERAMIC-04-PLUS",
+          "unit_price": 46.0
+        }
+      ],
+      "shipping_address": {
+        "city": "Madison",
+        "postal_code": "53703",
+        "state": "WI",
+        "street": "88 Cedar Street"
+      },
+      "status": "Ready to ship",
+      "total": 230.0
+    },
+    "ORD-2043": {
+      "customer_email": "lena.ortiz@example.com",
+      "customer_id": "CUST-131",
+      "customer_name": "Lena Ortiz",
+      "customer_note": "If I have been charged twice, please cancel the order and make sure the extra charge is credited back.",
+      "hold_reason": "Cancelled",
+      "items": [
+        {
+          "name": "Canvas Market Tote",
+          "qty": 6,
+          "sku": "TOTE-CANVAS-08",
+          "unit_price": 53.0
+        }
+      ],
+      "shipping_address": {
+        "city": "Tucson",
+        "postal_code": "85701",
+        "state": "AZ",
+        "street": "203 Sunset Road"
+      },
+      "status": "Cancelled",
+      "total": 318.0
+    },
+    "ORD-2044": {
+      "customer_email": "office@cedarco.example",
+      "customer_id": "CUST-107",
+      "customer_name": "Cedar & Co.",
+      "customer_note": "",
+      "hold_reason": "",
+      "items": [
+        {
+          "name": "A4 Copy Paper (500 sheets)",
+          "qty": 8,
+          "sku": "PAPER-A4-500",
+          "unit_price": 12.0
+        }
+      ],
+      "shipping_address": {
+        "city": "Albany",
+        "postal_code": "12207",
+        "state": "NY",
+        "street": "5 Market Square"
+      },
+      "status": "Ready to ship",
+      "total": 96.0
+    }
+  }
+}

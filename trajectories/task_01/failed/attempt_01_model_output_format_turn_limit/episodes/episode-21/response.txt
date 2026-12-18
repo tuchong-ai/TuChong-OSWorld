@@ -1,0 +1,9 @@
+The whole sheet got selected. Let me click a single cell to reset the selection.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">758</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">208</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜>

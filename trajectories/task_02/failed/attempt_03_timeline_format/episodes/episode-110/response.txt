@@ -1,0 +1,8 @@
+{
+  "analysis": "Find & Replace is open with the previous Find text selected. I will continue replacing placeholders while preserving the template formatting.",
+  "plan": "Replace {{DURATION}} with 28 minutes, then continue with the remaining placeholders.",
+  "action": {
+    "type": "type",
+    "text": "{{DURATION}}"
+  }
+}

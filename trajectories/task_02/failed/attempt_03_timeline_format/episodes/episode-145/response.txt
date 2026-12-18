@@ -1,0 +1,8 @@
+{
+  "analysis": "The clean report document has title, summary, severity/impact, and three timeline milestones. Cursor is after milestone 3.",
+  "plan": "Add milestone 4 (customer impact reported) and milestone 5 (incident resolved), then complete root cause and action items.",
+  "action": {
+    "type": "keypress",
+    "keys": ["enter"]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "analysis": "On empty line 4.",
+  "plan": "Type the notes_client_call.txt row.",
+  "action": {
+    "type": "type",
+    "text": "notes_client_call.txt,Triage/Reports/notes_client_call.txt,Reports,moved"
+  }
+}

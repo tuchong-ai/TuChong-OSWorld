@@ -1,0 +1,3 @@
+A2 selected. Let me fill the department names down column A quickly.
+
+{"analysis":"A2 selected. Enter departments and TOTAL down column A.","plan":"Type Engineering, Enter, Facilities, Enter, Finance, Enter, Sales, Enter, TOTAL.","action":{"type":"type","text":"Engineering"}}

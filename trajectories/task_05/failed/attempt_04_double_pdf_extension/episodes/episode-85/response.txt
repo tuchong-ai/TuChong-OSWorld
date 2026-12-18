@@ -1,0 +1,3 @@
+The field text doesn't appear selected. Let me triple-click to select it fully.
+
+{"analysis": "Location bar shows Inbox path. Need to ensure full selection before typing.", "plan": "Triple-click the location bar text to select all.", "action": {"type": "triple_click", "x": 458, "y": 70}}

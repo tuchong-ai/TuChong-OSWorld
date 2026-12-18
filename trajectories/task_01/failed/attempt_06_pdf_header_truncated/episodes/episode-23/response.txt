@@ -1,0 +1,1 @@
+{"analysis":"Formulas filled rows 2-13 correctly; rows 14-16 show #N/A and need clearing.","plan":"Select J14:J16 and delete contents.","action":{"type":"click","x":569,"y":371,"button":"left"}}

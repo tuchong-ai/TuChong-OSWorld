@@ -1,0 +1,3 @@
+The Export dialog is open with the filename already set to Vendor_Ledger_Reviewed and PDF format. Clicking Export.
+
+{"analysis":"Export dialog for PDF open with filename Vendor_Ledger_Reviewed and PDF format selected.","plan":"Click Export to save the PDF.","action":{"type":"click","x":923,"y":489}}

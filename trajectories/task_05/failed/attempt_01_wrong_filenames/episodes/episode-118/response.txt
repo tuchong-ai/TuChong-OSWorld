@@ -1,0 +1,7 @@
+The text was typed without line breaks. I'll clear it and type line by line with Return keypresses.
+
+<｜DSML|function_calls>
+<｜DSML|invoke name="action">
+{"type": "keypress", "keys": ["Delete"]}
+</|DSML|invoke>
+</|DSML|function_calls>

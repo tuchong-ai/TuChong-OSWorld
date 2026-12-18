@@ -1,0 +1,8 @@
+{
+  "analysis": "J1 contains the Amount (USD) header. The active cell is J2. I need K1 for the Duplicate? header.",
+  "plan": "Press Up to K1, type Duplicate?, press Enter, then enter the conversion formula in J2.",
+  "action": {
+    "type": "keypress",
+    "keys": ["up"]
+  }
+}

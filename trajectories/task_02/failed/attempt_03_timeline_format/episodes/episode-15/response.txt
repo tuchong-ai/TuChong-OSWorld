@@ -1,0 +1,8 @@
+{
+  "analysis": "The policy excerpt is active; the template document should still be open in another Writer window.",
+  "plan": "Close the policy excerpt to return to the template window.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "w"]
+  }
+}

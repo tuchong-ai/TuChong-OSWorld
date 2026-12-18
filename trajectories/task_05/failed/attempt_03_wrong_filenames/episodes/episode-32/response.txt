@@ -1,0 +1,8 @@
+{
+  "analysis": "Inside the Triage folder. Need to create five subfolders.",
+  "plan": "Create the Invoices folder first using Ctrl+Shift+N.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "shift", "n"]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "analysis": "The Tools menu is open. Macros is the menu item at approximately y=445, not the lower Development Tools row.",
+  "plan": "Click Macros to open its submenu, then choose Organize Macros.",
+  "action": {
+    "type": "click",
+    "x": 395,
+    "y": 445
+  }
+}

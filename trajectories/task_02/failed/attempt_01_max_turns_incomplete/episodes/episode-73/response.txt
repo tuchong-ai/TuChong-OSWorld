@@ -1,0 +1,11 @@
+Estimated impact is the next placeholder. I'll set Find to {{ESTIMATED_IMPACT}}.
+
+{
+  "analysis": "FAILED_CHECKOUTS replaced with 1,840. Next placeholder is {{ESTIMATED_IMPACT}}; value from notes: approximately EUR 46,000 in delayed orders.",
+  "plan": "Triple-click the Find field to select its content, then type the new placeholder.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 249
+  }
+}

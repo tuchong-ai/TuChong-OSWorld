@@ -1,0 +1,3 @@
+The menu is still showing; the previous click didn't register. Let me click "Export as PDF..." directly.
+
+{"action":{"type":"click","x":62,"y":303,"button":"left"},"analysis":"File menu still open showing Export as PDF option.","plan":"Click Export as PDF option."}

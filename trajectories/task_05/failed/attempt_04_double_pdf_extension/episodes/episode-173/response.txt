@@ -1,0 +1,1 @@
+{"analysis": "7 data rows done. Add warehouse_door.jpg row.", "plan": "Press Enter, type warehouse_door.jpg row.", "action": {"type": "keypress", "keys": ["Return"]}}

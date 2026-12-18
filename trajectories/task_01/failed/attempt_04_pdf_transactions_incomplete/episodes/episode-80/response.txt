@@ -1,0 +1,8 @@
+{
+  "analysis": "B1 contains Approved USD in edit mode. Commit and enter the SUMIFS formula in B2.",
+  "plan": "Press Return, then in B2 enter combined SUMIFS for Paid and Approved non-duplicates for the department in A2.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

@@ -1,0 +1,1 @@
+{"analysis":"Export dialog canceled. Need to insert a new sheet. Use Sheet > Insert Sheet.","plan":"Open the Sheet menu at x=188,y=45 and choose Insert Sheet.","action":{"type":"click","x":211,"y":45,"button":"left"}}

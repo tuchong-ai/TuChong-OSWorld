@@ -1,0 +1,1 @@
+{"analysis":"K2 has the SUMPRODUCT formula showing NO. I need to extend selection to K13 and fill down, but K3:K13 still contain the old COUNTIFS formulas.","plan":"Shift-click K13 to select K2:K13, then press Ctrl+D to fill the new formula down, overwriting old formulas.","action":{"type":"click","x":1038,"y":392,"modifier":"shift"}}

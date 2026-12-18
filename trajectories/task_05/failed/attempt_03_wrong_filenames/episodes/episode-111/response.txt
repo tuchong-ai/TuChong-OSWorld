@@ -1,0 +1,12 @@
+warehouse_door.jpg is selected. Adding whiteboard_photo.png.
+
+{
+  "analysis": "warehouse_door.jpg selected.",
+  "plan": "Ctrl+click whiteboard_photo.png to add to selection.",
+  "action": {
+    "type": "click",
+    "x": 383,
+    "y": 143,
+    "modifier": "ctrl"
+  }
+}

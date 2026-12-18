@@ -1,0 +1,5 @@
+<｜｜DSML｜｜ invoke name="keypress">
+  <keys>["ctrl", "l"]</keys>
+</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

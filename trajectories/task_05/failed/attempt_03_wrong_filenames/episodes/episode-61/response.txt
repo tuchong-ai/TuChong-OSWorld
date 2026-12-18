@@ -1,0 +1,8 @@
+{
+  "analysis": "The invoice file is cut to clipboard. I need to navigate to the Invoices destination folder.",
+  "plan": "Open the location bar with Ctrl+L, type /home/oai/Documents/Triage/Invoices, and press Enter.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "l"]
+  }
+}

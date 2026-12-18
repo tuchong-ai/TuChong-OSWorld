@@ -1,0 +1,11 @@
+The Replace field shows the tail end of the text (scrolled right). Let me verify the beginning is intact.
+
+{
+  "analysis": "Replace field is scrolled right; need to verify the full text start.",
+  "plan": "Click in the Replace field and press Home to see the beginning of the text.",
+  "action": {
+    "type": "click",
+    "x": 600,
+    "y": 320
+  }
+}

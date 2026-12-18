@@ -1,0 +1,7 @@
+First data row typed correctly. Continuing with the next row.
+
+<|DSML|function_calls>
+<|DSML|invoke name="action">
+{"type": "keypress", "keys": ["Return"]}
+</|DSML|invoke>
+</|DSML|function_calls>

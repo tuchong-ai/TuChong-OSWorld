@@ -1,0 +1,9 @@
+{
+  "analysis": "Find & Replace is open with {{SEVERITY}} in Find and a stale value in Replace. I'll set the replacement to Severity 1 and replace all.",
+  "plan": "Clear the Replace field, type Severity 1, click Replace All, then proceed with duration.",
+  "action": {
+    "type": "click",
+    "x": 666,
+    "y": 320
+  }
+}

@@ -1,0 +1,1 @@
+{"analysis":"Back on Transactions. I'll navigate to J1 via the Name Box since J/K columns are near/past the visible edge.","plan":"Select J1, type header, tab to K1, type header, then enter formulas.","action":{"type":"click","x":146,"y":172}}

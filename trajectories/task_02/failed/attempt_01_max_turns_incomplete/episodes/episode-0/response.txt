@@ -1,0 +1,8 @@
+{
+  "analysis": "LibreOffice Writer is open with template.docx showing placeholders. I need to explore Documents/Incident_Review to read raw notes, policy excerpt, and template.",
+  "plan": "Open a terminal to list files in Documents/Incident_Review and read the notes/policy.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "alt", "t"]
+  }
+}

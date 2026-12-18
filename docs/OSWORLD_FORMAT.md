@@ -1,6 +1,6 @@
 # OSWorld-Compatible Format
 
-The `osworld/` directory provides the same three tasks in the OSWorld task JSON
+The `osworld/` directory provides the same five tasks in the OSWorld task JSON
 schema and runs them through an **unmodified upstream OSWorld checkout** via the
 included adapter.
 
@@ -19,7 +19,7 @@ osworld/
 │   ├── metric.py                   # osw_task_verifier metric (runs the task's verify.py)
 │   └── run_task.py                 # DesktopEnv reset/step/evaluate runner
 └── evaluation_examples/
-    ├── test_all.json / test_small.json   # flat UUID lists (3 demo tasks)
+    ├── test_all.json / test_small.json   # flat UUID lists (5 tasks)
     └── examples/<category>/task_0X.json  # OSWorld task JSONs
 ```
 
@@ -27,7 +27,8 @@ Each task JSON follows the standard OSWorld fields: `id`, `snapshot`,
 `instruction`, `source`, `config`, `trajectory`, `related_apps`, `evaluator`
 (`func = "osw_task_verifier"`, `result.type = "osw_artifact_bundle"`,
 `options.task_id/task_dir`), `proxy`, `fixed_ip`,
-`possibility_of_env_change`.
+`possibility_of_env_change`. The `trajectory` field points to the matching
+`trajectories/task_0X` directory; see [`TRAJECTORY_FORMAT.md`](TRAJECTORY_FORMAT.md).
 
 ## Requirements
 
@@ -63,7 +64,7 @@ PYTHONPATH=osworld python3 osworld/adapter/run_task.py \
 ```
 
 `--mode nop` runs the initial state without solving. `--task` accepts
-`task_01`, `task_03`, `task_05`.
+`task_01`, `task_02`, `task_03`, `task_04`, or `task_05`.
 
 Outputs in `--out`:
 

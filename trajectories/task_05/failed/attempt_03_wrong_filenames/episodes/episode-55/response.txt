@@ -1,0 +1,7 @@
+The visible text is scrolled and appears truncated. I'll select all and retype to ensure the full name.
+
+<｜｜DSML｜｜ invoke name="keypress">
+  <keys>["ctrl", "a"]</keys>
+</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

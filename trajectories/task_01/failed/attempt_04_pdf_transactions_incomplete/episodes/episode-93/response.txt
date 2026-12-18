@@ -1,0 +1,12 @@
+A1 is selected. I'll extend the selection to B5 for the chart data.
+
+{
+  "analysis": "A1 is selected. Need to select A1:B5 to chart only departments (excluding TOTAL).",
+  "plan": "Shift-click B5 to select A1:B5, then Insert > Chart.",
+  "action": {
+    "type": "click",
+    "x": 168,
+    "y": 233,
+    "modifier": "shift"
+  }
+}

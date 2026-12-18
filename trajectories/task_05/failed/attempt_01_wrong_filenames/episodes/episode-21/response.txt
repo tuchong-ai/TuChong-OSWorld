@@ -1,0 +1,9 @@
+{
+  "analysis": "Reports name entered.",
+  "plan": "Click Create and then repeat for Media and Duplicates.",
+  "action": {
+    "type": "click",
+    "x": 751,
+    "y": 483
+  }
+}

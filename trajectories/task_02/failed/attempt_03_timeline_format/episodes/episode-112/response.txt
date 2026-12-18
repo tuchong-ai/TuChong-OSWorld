@@ -1,0 +1,8 @@
+{
+  "analysis": "Find & Replace is open with {{DURATION}} in the Find field and the Replace field focused.",
+  "plan": "Replace duration with 28 minutes, then continue filling remaining placeholders.",
+  "action": {
+    "type": "type",
+    "text": "28 minutes"
+  }
+}

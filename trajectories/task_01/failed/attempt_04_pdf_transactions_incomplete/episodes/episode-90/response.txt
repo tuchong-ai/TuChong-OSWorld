@@ -1,0 +1,10 @@
+B6 is selected for the total. I'll enter the SUM formula.
+
+{
+  "analysis": "B6 is active under the TOTAL row. Enter =SUM(B2:B5) to total the department amounts.",
+  "plan": "Type the SUM formula and press Return.",
+  "action": {
+    "type": "type",
+    "text": "=SUM(B2:B5)"
+  }
+}

@@ -1,0 +1,3 @@
+A column complete with TOTAL at A6. Now enter the SUMIFS formula in B2. Let me jump there via Name Box.
+
+{"action":{"type":"click","x":78,"y":107,"button":"left"},"analysis":"Departments done, TOTAL at A6. Need B2 formula.","plan":"Name Box to B2, enter SUMIFS formula, fill down, set B6 SUM."}

@@ -1,0 +1,1 @@
+{"analysis":"The header is followed by an empty second line ready for the first data row.","plan":"Enter the a_invoice_scan.pdf row, then use Return to start the duplicate row.","action":{"type":"type","text":"a_invoice_scan.pdf,Triage/Invoices/INVOICE_NORTHWIND_PAPER_2025-10-04.pdf,Invoices,moved"}}

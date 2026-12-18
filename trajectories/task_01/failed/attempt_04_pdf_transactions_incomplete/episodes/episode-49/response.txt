@@ -1,0 +1,8 @@
+{
+  "analysis": "The confirmation dialog keeps reopening. Pressing Enter should activate the default No button.",
+  "plan": "Press Enter to choose No, then Escape to close the Save As dialog.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

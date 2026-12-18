@@ -1,0 +1,1 @@
+{"analysis":"TOTAL label entered. Need place SUMIFS formulas in B2:B5 and total in B6.","plan":"Click B2 directly, enter the formula, and later fill down.","action":{"type":"click","x":173,"y":216,"button":"left"}}

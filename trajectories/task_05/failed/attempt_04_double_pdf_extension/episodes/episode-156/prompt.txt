@@ -1,0 +1,5 @@
+Previous response had parsing errors:
+ERROR: Invalid JSON: Expecting ':' delimiter: line 1 column 179 (char 178) | Content preview: '{"analysis": "Mousepad open with empty triage_report.csv. Type the complete CSV content.", "plan": "'...
+WARNINGS: - Extra text detected before JSON object
+
+Please fix these issues and provide a proper JSON response.

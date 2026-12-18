@@ -1,0 +1,8 @@
+{
+  "analysis": "Tools menu is open with Macros highlighted. A right-arrow key should expand the Macros submenu.",
+  "plan": "Press Right to open the submenu, then choose Organize Macros.",
+  "action": {
+    "type": "keypress",
+    "keys": ["right"]
+  }
+}

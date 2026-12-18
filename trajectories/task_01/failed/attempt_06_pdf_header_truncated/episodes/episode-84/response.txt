@@ -1,0 +1,1 @@
+{"analysis":"Sales entered in A5. Need TOTAL row at A6.","plan":"Return, type TOTAL in A6, then add SUMPRODUCT formulas in B2:B6.","action":{"type":"keypress","keys":["Return"]}}

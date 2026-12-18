@@ -1,0 +1,3 @@
+Empty CSV created. Now open it in Mousepad to write content.
+
+{"analysis": "triage_report.csv created (0 bytes). Open it in Mousepad to write CSV content.", "plan": "Double-click triage_report.csv to open in Mousepad.", "action": {"type": "double_click", "x": 362, "y": 133}}

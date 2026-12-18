@@ -1,0 +1,11 @@
+The Replace field now shows just "Priya Nair". Clicking Replace All.
+
+{
+  "analysis": "Find = {{OWNER_5}}, Replace = Priya Nair (clean).",
+  "plan": "Click Replace All to complete OWNER_5.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "analysis": "The template is active. I need to inspect the rest of the document to capture all placeholder fields, including the action items section.",
+  "plan": "Scroll down through the template and note all placeholders.",
+  "action": {
+    "type": "scroll",
+    "x": 1280,
+    "y": 600,
+    "scroll_y": 500
+  }
+}

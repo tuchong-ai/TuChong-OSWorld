@@ -1,0 +1,7 @@
+Let me observe the screen after clicking the checkmark.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="wait">
+
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

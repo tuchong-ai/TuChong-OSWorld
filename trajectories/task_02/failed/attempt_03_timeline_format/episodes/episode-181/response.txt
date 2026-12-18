@@ -1,0 +1,8 @@
+{
+  "analysis": "The final report is saved as Postmortem_INC-2291.docx and the PDF export action has been completed. I will verify the saved document from the top for correctness and absence of placeholders.",
+  "plan": "Scroll or press Ctrl+Home to inspect the beginning of the final document.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "home"]
+  }
+}

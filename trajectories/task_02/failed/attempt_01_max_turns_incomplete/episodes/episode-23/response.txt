@@ -1,0 +1,10 @@
+Replace field text is selected. Typing will replace it.
+
+{
+  "analysis": "Replace field text 'INC-2291' is selected.",
+  "plan": "Type 'Checkout API Outage' to replace the selection, then click Replace All.",
+  "action": {
+    "type": "type",
+    "text": "Checkout API Outage"
+  }
+}

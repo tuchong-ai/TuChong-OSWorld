@@ -1,0 +1,8 @@
+{
+  "analysis": "Find field selected with OWNER_5 placeholder.",
+  "plan": "Type ROOT_CAUSE_CATEGORY placeholder, set Replace to Configuration change.",
+  "action": {
+    "type": "type",
+    "text": "{{ROOT_CAUSE_CATEGORY}}"
+  }
+}

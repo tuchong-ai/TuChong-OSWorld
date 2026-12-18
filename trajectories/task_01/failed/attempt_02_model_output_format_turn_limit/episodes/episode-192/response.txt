@@ -1,0 +1,6 @@
+K8 now shows YES in edit mode. Commit and fix K11 and K12.
+
+<｜｜DSML｜｜invoke name="keypress">
+<｜｜DSML｜｜parameter name="keys">["Return"]</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+<｜｜DSML｜｜calls>

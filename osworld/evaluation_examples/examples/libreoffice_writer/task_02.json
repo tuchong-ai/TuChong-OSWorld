@@ -1,0 +1,35 @@
+{
+  "id": "c037cce0-c8c0-5a91-ba79-0a44aa9de220",
+  "snapshot": "osw_v2_task_02",
+  "instruction": "Please finalize the postmortem for incident INC-2291 using the raw notes, policy excerpt, and template in Documents/Incident_Review. Follow the policy to determine the severity, complete the five UTC timeline milestones, root cause, and the three agreed action items. Fill every template placeholder: include a short descriptive title (2–8 words) after the incident ID that identifies the checkout incident (for example, \"Checkout API Outage\"), state each action's type, actual action, owner, and due date, and do not include or mention unagreed suggestions. Save the completed document as Documents/Incident_Review/Postmortem_INC-2291.docx, export it as Documents/Incident_Review/Postmortem_INC-2291.pdf, and leave no template placeholders.",
+  "source": "Tuchong AI Lab (Tuchong-OSWorld v3.0.0)",
+  "config": [
+    {
+      "type": "sleep",
+      "parameters": {
+        "seconds": 0.5
+      }
+    }
+  ],
+  "trajectory": "trajectories/task_02",
+  "related_apps": [
+    "libreoffice writer"
+  ],
+  "evaluator": {
+    "func": "osw_task_verifier",
+    "result": {
+      "type": "osw_artifact_bundle",
+      "paths": [
+        "home/oai/Documents/Incident_Review/Postmortem_INC-2291.docx",
+        "home/oai/Documents/Incident_Review/Postmortem_INC-2291.pdf"
+      ]
+    },
+    "options": {
+      "task_id": "task_02",
+      "task_dir": "harbor/tasks/task_02_incident_postmortem"
+    }
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

@@ -1,0 +1,10 @@
+The invoice is renamed. Now I'll move it to the Invoices folder using cut and paste.
+
+{
+  "analysis": "INVOICE_NORTHWIND_PAPER_2025-10-04.pdf is created and selected. I'll cut it and paste into Triage/Invoices.",
+  "plan": "Press Ctrl+X to cut the file, navigate to Triage/Invoices, and paste.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "x"]
+  }
+}

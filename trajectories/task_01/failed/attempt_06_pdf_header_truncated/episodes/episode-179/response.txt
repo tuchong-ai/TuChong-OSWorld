@@ -1,0 +1,3 @@
+B2=1235 correct. B6 has stale value. Now fill B2:B5 and fix B6.
+
+{"action":{"type":"click","x":78,"y":107,"button":"left"},"analysis":"B2 correct. Select B2:B5 to fill down.","plan":"Name Box B2:B5, Ctrl+D, then B6=SUM(B2:B5)."}

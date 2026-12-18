@@ -1,0 +1,8 @@
+{
+  "analysis": "The Invoices path has been typed in the location bar.",
+  "plan": "Press Enter to navigate into the Invoices folder.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

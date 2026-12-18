@@ -1,0 +1,10 @@
+Row 5 correct. Continuing with remaining rows.
+
+{
+  "analysis": "Rows 1-5 complete (header through q4_metrics).",
+  "plan": "Press Return, then type the scan_contract.pdf row.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

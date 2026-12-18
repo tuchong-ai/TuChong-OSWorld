@@ -1,0 +1,9 @@
+{
+  "analysis": "The document is intact. I can use the Basic IDE via Tools > Macros > Edit Macros to perform exact placeholder replacements.",
+  "plan": "Open the Tools menu.",
+  "action": {
+    "type": "click",
+    "x": 351,
+    "y": 70
+  }
+}

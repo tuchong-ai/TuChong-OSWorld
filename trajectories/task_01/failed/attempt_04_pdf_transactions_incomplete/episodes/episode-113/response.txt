@@ -1,0 +1,8 @@
+{
+  "analysis": "PDF Options dialog is still open; the Export button appears to be the default (highlighted). Mouse clicks aren't registering.",
+  "plan": "Press Enter to trigger the default Export action.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

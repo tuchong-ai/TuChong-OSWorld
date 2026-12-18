@@ -1,0 +1,1 @@
+{"analysis":"K2 is selected and I have typed the SUMPRODUCT formula to replace the failing COUNTIFS version.","plan":"Press Enter to commit the formula, then visually verify K2 still returns NO and check a duplicate row like K5.","action":{"type":"keypress","keys":["Return"]}}

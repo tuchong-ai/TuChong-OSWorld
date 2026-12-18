@@ -1,0 +1,3 @@
+Name Box is focused. Let me select B2:C6 to clear.
+
+{"analysis":"Name Box in edit mode. Select B2:C6 to clear stale/diagnostic values.","plan":"Type B2:C6, Enter, then Delete to clear.","action":{"type":"type","text":"B2:C6"}}

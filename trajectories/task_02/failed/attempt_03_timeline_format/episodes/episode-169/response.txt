@@ -1,0 +1,9 @@
+{
+  "analysis": "The filename is set to Postmortem_INC-2291. The file type is still ODF Text Document.",
+  "plan": "Open the file type dropdown and select Word 2007-365 (.docx).",
+  "action": {
+    "type": "click",
+    "x": 616,
+    "y": 513
+  }
+}

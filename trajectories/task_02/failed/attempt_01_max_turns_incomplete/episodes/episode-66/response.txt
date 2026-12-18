@@ -1,0 +1,10 @@
+The DURATION placeholder is already selected in the document. I'll type the replacement directly.
+
+{
+  "analysis": "The {{DURATION}} placeholder is selected in the document. Typing will replace it directly.",
+  "plan": "Type '28 minutes' to replace the selected placeholder.",
+  "action": {
+    "type": "type",
+    "text": "28 minutes"
+  }
+}

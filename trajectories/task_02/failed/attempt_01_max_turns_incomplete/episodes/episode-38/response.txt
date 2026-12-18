@@ -1,0 +1,10 @@
+Now I'll type the executive summary into the Replace field.
+
+{
+  "analysis": "Replace field appears focused (cursor in it).",
+  "plan": "Type the executive summary text into the Replace field.",
+  "action": {
+    "type": "type",
+    "text": "An erroneous configuration change in release cfg-4417 lowered the checkout API retry timeout to 50 ms, causing a checkout error surge and failed customer checkouts. The change was rolled back and the service recovered."
+  }
+}

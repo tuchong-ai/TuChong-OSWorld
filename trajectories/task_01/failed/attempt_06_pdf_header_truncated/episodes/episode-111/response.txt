@@ -1,0 +1,3 @@
+C3=935 correct (Engineering+Paid). Now test the duplicate criterion which is likely failing.
+
+{"analysis":"Dept+status SUMIFS works. The failure was in duplicate criterion. Testing it directly in C4.","plan":"Test SUMIFS with dept+Paid+NO duplicate in C4.","action":{"type":"type","text":"=SUMIFS(Transactions.J2:J13,Transactions.D2:D13,A2,Transactions.H2:H13,\"Paid\",Transactions.K2:K13,\"NO\")"}}

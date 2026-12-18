@@ -1,0 +1,10 @@
+The Replace field is empty. Typing the second agreed action item.
+
+{
+  "analysis": "Replace field is clear for ACTION_2.",
+  "plan": "Type the action 2 description, then click Replace All.",
+  "action": {
+    "type": "type",
+    "text": "Add a webhook retry-rate alert at 800/min"
+  }
+}

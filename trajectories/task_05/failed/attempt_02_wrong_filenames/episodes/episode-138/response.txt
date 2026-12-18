@@ -1,0 +1,1 @@
+{"analysis":"The Save As dialog is open with the Desktop selected and the filename field empty.","plan":"Enter triage_report.csv as the filename, then save the report to the Desktop.","action":{"type":"type","text":"triage_report.csv"}}

@@ -1,0 +1,1 @@
+{"analysis":"Need place the Approved USD header in B1; direct cell click is more reliable than the Name Box.","plan":"Click B1 and type the header.","action":{"type":"click","x":173,"y":201,"button":"left"}}

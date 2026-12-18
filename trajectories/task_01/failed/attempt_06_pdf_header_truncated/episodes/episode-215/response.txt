@@ -1,0 +1,3 @@
+Export as PDF is highlighted. Press Enter to open the PDF export dialog.
+
+{"action":{"type":"keypress","keys":["Return"]},"analysis":"Export as PDF highlighted.","plan":"Enter to open PDF Export Options dialog."}

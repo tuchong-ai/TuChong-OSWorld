@@ -1,0 +1,1 @@
+{"analysis":"Need add a Reconciliation sheet. The Sheet menu click did not visibly open; use the insert-sheet keyboard shortcut instead.","plan":"Press Shift+F11 to insert a new sheet, then name it Reconciliation if a dialog appears.","action":{"type":"keypress","keys":["shift","f11"]}}

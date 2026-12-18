@@ -1,0 +1,10 @@
+The Replace field content is selected (shown scrolled). Clearing it.
+
+{
+  "analysis": "Replace field 'Prevent recurrence' is selected (left edge scrolled).",
+  "plan": "Press Delete to clear the field, then type 'Detect earlier'.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Delete"]
+  }
+}

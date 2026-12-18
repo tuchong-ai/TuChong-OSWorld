@@ -1,0 +1,11 @@
+The Replace field now contains the summary (showing tail end due to horizontal scroll). Clicking Replace All.
+
+{
+  "analysis": "Replace field contains the executive summary text.",
+  "plan": "Click Replace All to replace the placeholder.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

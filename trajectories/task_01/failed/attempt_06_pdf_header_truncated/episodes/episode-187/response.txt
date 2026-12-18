@@ -1,0 +1,7 @@
+The chart icon isn't responding. Let me use the Insert menu via keyboard shortcut.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter name="keys" string="false">["alt", "i"]</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

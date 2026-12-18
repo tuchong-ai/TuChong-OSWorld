@@ -1,0 +1,9 @@
+{
+  "analysis": "The type action did not appear in the document, likely because focus remained in the toolbar font-size field rather than the document body.",
+  "plan": "Click inside the document page below the top margin, then type the title.",
+  "action": {
+    "type": "click",
+    "x": 450,
+    "y": 263
+  }
+}

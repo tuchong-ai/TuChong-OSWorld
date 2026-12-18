@@ -1,0 +1,1 @@
+{"analysis":"Clicking the Sheet menu isn't opening it in the screenshots. Use keyboard menu navigation instead.","plan":"Press Alt+S to open the Sheet menu, then inspect available options.","action":{"type":"keypress","keys":["alt","s"]}}

@@ -12,7 +12,7 @@ shared guarded base, build script, and dataset manifest.
   `[verifier] environment_mode = "separate"`.
 - Python ≥ 3.11 on the host for `tools/verify_dataset.py`.
 - For the fast path: the Release image archive
-  `TuChong-OSWorld-v3.0.0-demo-images-arm64.tar.zst` loaded with `docker load`.
+  `TuChong-OSWorld-v3.1.0-images-arm64.tar.zst` loaded with `docker load`.
 - For the source-build path: network access to `snapshot.debian.org` and
   `pypi.org` (verifier images) and a few GB of disk.
 
@@ -22,7 +22,9 @@ shared guarded base, build script, and dataset manifest.
 |---|---|---|
 | `osworld-v3-base:1.0.0` | `harbor/common/Dockerfile` | Debian bookworm desktop base, minimal XFCE session, guard, profiles, PyAutoGUI shim, archive helper, stub browser. |
 | `osw-v3-task_01:latest` | `harbor/tasks/task_01_vendor_reconciliation/environment/Dockerfile` | LibreOffice Calc task image. |
+| `osw-v3-task_02:latest` | `harbor/tasks/task_02_incident_postmortem/environment/Dockerfile` | LibreOffice Writer + Mousepad task image. |
 | `osw-v3-task_03:latest` | `harbor/tasks/task_03_order_exceptions/environment/Dockerfile` | Chromium + HarborOps local app task image. |
+| `osw-v3-task_04:latest` | `harbor/tasks/task_04_workshop_scheduling/environment/Dockerfile` | Chromium + ScheduleHub local app task image. |
 | `osw-v3-task_05:latest` | `harbor/tasks/task_05_inbox_triage/environment/Dockerfile` | Desktop GUI (Thunar/Mousepad/Xpdf/Ristretto/File Roller) task image. |
 
 Build from source:
@@ -54,8 +56,14 @@ harbor lint harbor/tasks/task_01_vendor_reconciliation
 harbor run -p harbor/tasks/task_01_vendor_reconciliation -a oracle --job-name demo_oracle_t01 --yes
 harbor run -p harbor/tasks/task_01_vendor_reconciliation -a nop    --job-name demo_nop_t01    --yes
 
+harbor run -p harbor/tasks/task_02_incident_postmortem -a oracle --job-name demo_oracle_t02 --yes
+harbor run -p harbor/tasks/task_02_incident_postmortem -a nop    --job-name demo_nop_t02    --yes
+
 harbor run -p harbor/tasks/task_03_order_exceptions -a oracle --job-name demo_oracle_t03 --yes
 harbor run -p harbor/tasks/task_03_order_exceptions -a nop    --job-name demo_nop_t03    --yes
+
+harbor run -p harbor/tasks/task_04_workshop_scheduling -a oracle --job-name demo_oracle_t04 --yes
+harbor run -p harbor/tasks/task_04_workshop_scheduling -a nop    --job-name demo_nop_t04    --yes
 
 harbor run -p harbor/tasks/task_05_inbox_triage -a oracle --job-name demo_oracle_t05 --yes
 harbor run -p harbor/tasks/task_05_inbox_triage -a nop    --job-name demo_nop_t05    --yes
@@ -81,7 +89,7 @@ against the collected artifacts.
 
 ## Dataset manifest
 
-`harbor/dataset.toml` lists the three demo tasks and a tree digest for each:
+`harbor/dataset.toml` lists all five tasks and a tree digest for each:
 
 ```text
 digest = sha256( concat over sorted files of (relative_path + "\0" + file_sha256 + "\n") )
@@ -90,7 +98,7 @@ digest = sha256( concat over sorted files of (relative_path + "\0" + file_sha256
 ## What Harbor does not do here
 
 - It does not supply an LLM API key or model. You bring your own agent/model.
-- It does not include the full commercial benchmark; only the three demo
-  tasks are present.
+- All five public tasks are present; commercial licensing support and custom
+  datasets are separate from this repository.
 - It does not install the OSWorld harness; for OSWorld runs see
   [`OSWORLD_FORMAT.md`](OSWORLD_FORMAT.md).

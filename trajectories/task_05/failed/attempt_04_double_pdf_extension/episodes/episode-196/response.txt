@@ -1,0 +1,1 @@
+{"analysis": "Back in Triage. Check Duplicates folder.", "plan": "Double-click Duplicates.", "action": {"type": "double_click", "x": 296, "y": 133}}

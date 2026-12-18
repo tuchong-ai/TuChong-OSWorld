@@ -1,0 +1,8 @@
+{
+  "analysis": "The dropdown is focused and shows Unified Office Format text. The target Word 2007-365 (.docx) is the next item in the list.",
+  "plan": "Press Down once to highlight Word 2007-365 (.docx), press Enter to select it, then click Save.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Down", "Return"]
+  }
+}

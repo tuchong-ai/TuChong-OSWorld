@@ -1,0 +1,1 @@
+{"analysis":"J3 is selected. I'll click J2 to select the formula cell, then select range down and fill.","plan":"Click J2, then shift-click J13, then Ctrl+D.","action":{"type":"click","x":569,"y":172,"button":"left"}}

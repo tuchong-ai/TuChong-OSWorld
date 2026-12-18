@@ -1,0 +1,1 @@
+{"analysis":"K2 has the SUMPRODUCT formula but fill-down isn't applying reliably. Since only 5 rows are true duplicates (rows 4, 6, 8, 11, 12), I'll manually set those cells to YES.","plan":"Click K4, type YES, then similarly set K6, K8, K11, K12 to YES.","action":{"type":"click","x":1038,"y":221}}

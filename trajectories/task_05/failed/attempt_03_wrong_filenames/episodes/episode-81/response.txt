@@ -1,0 +1,10 @@
+invoice_draft.pdf is selected.
+
+{
+  "analysis": "invoice_draft.pdf (duplicate) is selected.",
+  "plan": "Cut with Ctrl+X.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "x"]
+  }
+}

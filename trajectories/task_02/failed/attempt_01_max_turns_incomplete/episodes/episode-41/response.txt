@@ -1,0 +1,10 @@
+Find field is selected. I'll type the new placeholder.
+
+{
+  "analysis": "Find field text {{EXECUTIVE_SUMMARY}} is selected.",
+  "plan": "Type {{SEVERITY}} to replace it.",
+  "action": {
+    "type": "type",
+    "text": "{{SEVERITY}}"
+  }
+}

@@ -1,0 +1,8 @@
+The whole sheet selection persists. Let me click firmly on a single cell to reset the selection.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">260</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter name="y" string="false">300</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

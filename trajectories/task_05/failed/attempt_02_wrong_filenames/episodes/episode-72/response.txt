@@ -1,0 +1,1 @@
+{"analysis":"The Inbox path is typed into the location bar.","plan":"Open the Inbox, then rename and move the contract.","action":{"type":"keypress","keys":["Return"]}}

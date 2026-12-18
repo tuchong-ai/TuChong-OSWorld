@@ -1,0 +1,8 @@
+{
+  "analysis": "There is an accidental leading 'h' in the title. I will delete it, then retry opening the Basic IDE with single-step keyboard navigation.",
+  "plan": "Delete the stray character at the cursor, then open the Tools menu.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Delete"]
+  }
+}

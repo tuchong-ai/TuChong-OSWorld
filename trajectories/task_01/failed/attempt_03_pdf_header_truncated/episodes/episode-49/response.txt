@@ -1,0 +1,1 @@
+{"analysis":"SUMPRODUCT formula is in K2, currently being edited.","plan":"Press Enter to commit and check whether K2 is NO.","action":{"type":"keypress","keys":["enter"]}}

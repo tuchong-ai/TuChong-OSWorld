@@ -1,0 +1,11 @@
+Find = OWNER_5. Updating the Replace field.
+
+{
+  "analysis": "Find = {{OWNER_5}}, Replace = EVENT_5 text (needs update to Priya Nair).",
+  "plan": "Triple-click Replace field to select content, press Delete to clear, then type 'Priya Nair'.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 320
+  }
+}

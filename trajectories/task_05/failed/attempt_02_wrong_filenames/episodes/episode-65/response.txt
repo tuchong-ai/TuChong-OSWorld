@@ -1,0 +1,1 @@
+{"analysis":"invoice_draft.pdf is selected as the duplicate invoice copy.","plan":"Cut it, navigate to Triage/Duplicates, and paste it unchanged.","action":{"type":"keypress","keys":["ctrl","x"]}}

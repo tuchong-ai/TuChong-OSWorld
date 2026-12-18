@@ -1,0 +1,3 @@
+scan_contract.pdf is a CONTRACT with counterparty "Blue Harbor LLC", effective 2025-11-01. Classify as Contracts and rename to CONTRACT_BLUEHARBORLLC_2025-11-01.pdf. Let me close and inspect the text files.
+
+{"analysis": "scan_contract.pdf: CONTRACT, Blue Harbor LLC, effective 2025-11-01. Rename to CONTRACT_BLUEHARBORLLC_2025-11-01.pdf, goes to Contracts.", "plan": "Close PDF. Open notes_client_call.txt next.", "action": {"type": "click", "x": 776, "y": 777}}

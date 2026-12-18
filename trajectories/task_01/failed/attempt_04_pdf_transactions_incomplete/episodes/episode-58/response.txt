@@ -1,0 +1,8 @@
+{
+  "analysis": "The dialog remains despite clicking OK; pressing Enter should trigger the default OK button.",
+  "plan": "Press Enter to confirm sheet creation.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

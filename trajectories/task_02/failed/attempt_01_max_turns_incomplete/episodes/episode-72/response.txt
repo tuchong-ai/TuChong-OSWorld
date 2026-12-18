@@ -1,0 +1,11 @@
+Replace field now correctly shows "1,840". Clicking Replace All.
+
+{
+  "analysis": "Find = FAILED_CHECKOUTS placeholder, Replace = 1,840.",
+  "plan": "Click Replace All to complete this replacement.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

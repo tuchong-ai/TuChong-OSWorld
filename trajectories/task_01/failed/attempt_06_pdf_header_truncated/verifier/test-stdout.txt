@@ -1,0 +1,535 @@
+{
+  "reward": 0.0,
+  "checks_passed": 86,
+  "checks_total": 87,
+  "partial_score": 0.9881,
+  "goal_checks_passed": 83,
+  "goal_checks_total": 84,
+  "checks": [
+    {
+      "name": "reviewed_xlsx_exists",
+      "passed": true,
+      "detail": "/home/oai/Documents/Vendor_Ledger_Reviewed.xlsx",
+      "weight": 1
+    },
+    {
+      "name": "reviewed_xlsx_valid",
+      "passed": true,
+      "detail": "sheets=['Transactions', 'Reconciliation', 'FX Rates']",
+      "weight": 1
+    },
+    {
+      "name": "sheet_Transactions",
+      "passed": true,
+      "detail": "sheets=['Transactions', 'Reconciliation', 'FX Rates']",
+      "weight": 1
+    },
+    {
+      "name": "sheet_Reconciliation",
+      "passed": true,
+      "detail": "sheets=['Transactions', 'Reconciliation', 'FX Rates']",
+      "weight": 1
+    },
+    {
+      "name": "sheet_FX_Rates",
+      "passed": true,
+      "detail": "sheets=['Transactions', 'Reconciliation', 'FX Rates']",
+      "weight": 1
+    },
+    {
+      "name": "fx_rates_unchanged",
+      "passed": true,
+      "detail": "fx=[('Currency', 'USD per unit'), ('CAD', 0.75), ('EUR', 1.1), ('GBP', 1.25), ('USD', 1)]",
+      "weight": 1
+    },
+    {
+      "name": "header_J_Amount_USD",
+      "passed": true,
+      "detail": "J1='Amount (USD)'",
+      "weight": 1
+    },
+    {
+      "name": "header_K_Duplicate",
+      "passed": true,
+      "detail": "K1='Duplicate?'",
+      "weight": 1
+    },
+    {
+      "name": "transactions_12_rows",
+      "passed": true,
+      "detail": "rows=['T-1001', 'T-1002', 'T-1003', 'T-1004', 'T-1005', 'T-1006', 'T-1007', 'T-1008', 'T-1009', 'T-1010', 'T-1011', 'T-1012']",
+      "weight": 1
+    },
+    {
+      "name": "transactions_exact_row_count",
+      "passed": true,
+      "detail": "count=12 expected=12 rows=['T-1001', 'T-1002', 'T-1003', 'T-1004', 'T-1005', 'T-1006', 'T-1007', 'T-1008', 'T-1009', 'T-1010', 'T-1011', 'T-1012']",
+      "weight": 1
+    },
+    {
+      "name": "transactions_unique_transactions",
+      "passed": true,
+      "detail": "rows=['T-1001', 'T-1002', 'T-1003', 'T-1004', 'T-1005', 'T-1006', 'T-1007', 'T-1008', 'T-1009', 'T-1010', 'T-1011', 'T-1012']",
+      "weight": 1
+    },
+    {
+      "name": "transactions_headers_original",
+      "passed": true,
+      "detail": "headers=['Txn ID', 'Date', 'Vendor', 'Department', 'Invoice #', 'Amount', 'Currency', 'Payment Status', 'Notes']",
+      "weight": 1
+    },
+    {
+      "name": "transactions_no_extra_cells",
+      "passed": true,
+      "detail": "extra_cells=[]",
+      "weight": 1
+    },
+    {
+      "name": "transactions_source_data_preserved",
+      "passed": true,
+      "detail": "columns A:I must remain unchanged for all 12 transactions exactly once",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1001",
+      "passed": true,
+      "detail": "count=1 got=1200 expected=1200.0",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1002",
+      "passed": true,
+      "detail": "count=1 got=935 expected=935.0",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1003",
+      "passed": true,
+      "detail": "count=1 got=1200 expected=1200.0",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1004",
+      "passed": true,
+      "detail": "count=1 got=800 expected=800.0",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1005",
+      "passed": true,
+      "detail": "count=1 got=935 expected=935.0",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1006",
+      "passed": true,
+      "detail": "count=1 got=1500 expected=1500.0",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1007",
+      "passed": true,
+      "detail": "count=1 got=1200 expected=1200.0",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1008",
+      "passed": true,
+      "detail": "count=1 got=525 expected=525.0",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1009",
+      "passed": true,
+      "detail": "count=1 got=300 expected=300.0",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1010",
+      "passed": true,
+      "detail": "count=1 got=1500 expected=1500.0",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1011",
+      "passed": true,
+      "detail": "count=1 got=525 expected=525.0",
+      "weight": 1
+    },
+    {
+      "name": "usd_T-1012",
+      "passed": true,
+      "detail": "count=1 got=450 expected=450.0",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1001",
+      "passed": true,
+      "detail": "count=1 got='NO' expected=NO",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1002",
+      "passed": true,
+      "detail": "count=1 got='NO' expected=NO",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1003",
+      "passed": true,
+      "detail": "count=1 got='YES' expected=YES",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1004",
+      "passed": true,
+      "detail": "count=1 got='NO' expected=NO",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1005",
+      "passed": true,
+      "detail": "count=1 got='YES' expected=YES",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1006",
+      "passed": true,
+      "detail": "count=1 got='NO' expected=NO",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1007",
+      "passed": true,
+      "detail": "count=1 got='YES' expected=YES",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1008",
+      "passed": true,
+      "detail": "count=1 got='NO' expected=NO",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1009",
+      "passed": true,
+      "detail": "count=1 got='NO' expected=NO",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1010",
+      "passed": true,
+      "detail": "count=1 got='YES' expected=YES",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1011",
+      "passed": true,
+      "detail": "count=1 got='YES' expected=YES",
+      "weight": 1
+    },
+    {
+      "name": "dup_T-1012",
+      "passed": true,
+      "detail": "count=1 got='NO' expected=NO",
+      "weight": 1
+    },
+    {
+      "name": "summary_header_found",
+      "passed": true,
+      "detail": "found",
+      "weight": 1
+    },
+    {
+      "name": "summary_departments_order",
+      "passed": true,
+      "detail": "got=['Engineering', 'Facilities', 'Finance', 'Sales'] expected=['Engineering', 'Facilities', 'Finance', 'Sales']",
+      "weight": 1
+    },
+    {
+      "name": "summary_value_engineering",
+      "passed": true,
+      "detail": "got=1235 expected=1235.0",
+      "weight": 1
+    },
+    {
+      "name": "summary_value_facilities",
+      "passed": true,
+      "detail": "got=1650 expected=1650.0",
+      "weight": 1
+    },
+    {
+      "name": "summary_value_finance",
+      "passed": true,
+      "detail": "got=1500 expected=1500.0",
+      "weight": 1
+    },
+    {
+      "name": "summary_value_sales",
+      "passed": true,
+      "detail": "got=1325 expected=1325.0",
+      "weight": 1
+    },
+    {
+      "name": "summary_total_found",
+      "passed": true,
+      "detail": "total=5710",
+      "weight": 1
+    },
+    {
+      "name": "summary_total_value",
+      "passed": true,
+      "detail": "got=5710 expected=5710.0",
+      "weight": 1
+    },
+    {
+      "name": "summary_no_extra_rows",
+      "passed": true,
+      "detail": "extra_cells=[] max_row=6 max_col=2",
+      "weight": 1
+    },
+    {
+      "name": "chart_on_reconciliation_sheet",
+      "passed": true,
+      "detail": "charts_on_sheet=['xl/charts/chart1.xml']",
+      "weight": 1
+    },
+    {
+      "name": "chart_present_column",
+      "passed": true,
+      "detail": "column_charts=['xl/charts/chart1.xml']",
+      "weight": 1
+    },
+    {
+      "name": "chart_has_series",
+      "passed": true,
+      "detail": "series_counts=[('xl/charts/chart1.xml', 1)]",
+      "weight": 1
+    },
+    {
+      "name": "chart_references_reconciliation",
+      "passed": true,
+      "detail": "chart_series_refs=[('xl/charts/chart1.xml', [{'val_formulas': ['Reconciliation!$B$2:$B$5'], 'val_cache': ['1235', '1650', '1500', '1325'], 'cat_formulas': ['Reconciliation!$A$2:$A$5'], 'cat_cache': ['Engineering', 'Facilities', 'Finance', 'Sales']}])]",
+      "weight": 1
+    },
+    {
+      "name": "chart_data_matches_summary",
+      "passed": true,
+      "detail": "expected_pairs=[('Engineering', 1235.0), ('Facilities', 1650.0), ('Finance', 1500.0), ('Sales', 1325.0)]",
+      "weight": 1
+    },
+    {
+      "name": "reviewed_pdf_valid",
+      "passed": true,
+      "detail": "pages=3",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_transactions_header",
+      "passed": false,
+      "detail": "header_line='Txn ID Date Vendor Department Invoice # Amount Currency Payment Status Notes Amount (UDuplicate?'",
+      "weight": 1
+    },
+    {
+      "name": "pdf_transaction_rows_complete",
+      "passed": true,
+      "detail": "order=['T-1001', 'T-1002', 'T-1003', 'T-1004', 'T-1005', 'T-1006', 'T-1007', 'T-1008', 'T-1009', 'T-1010', 'T-1011', 'T-1012'] source_errors=[]",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1001",
+      "passed": true,
+      "detail": "got='1200' expected=1200.0 line='T-1001 2025-10-02 Northwind Paper Facilities NW-2201 1200.00 USD Paid office supplies 1200 NO'",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1002",
+      "passed": true,
+      "detail": "got='935' expected=935.0 line='T-1002 2025-10-03 Helios Cloud Engineering HC-8841 850.00 EUR Paid compute 935 NO'",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1003",
+      "passed": true,
+      "detail": "got='1200' expected=1200.0 line='T-1003 2025-10-05 Northwind Paper Facilities NW-2201 1200.00 USD Paid duplicate submission 1200 YES'",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1004",
+      "passed": true,
+      "detail": "got='800' expected=800.0 line='T-1004 2025-10-06 Brightline Travel Sales BT-5510 640.00 GBP Approved conference 800 NO'",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1005",
+      "passed": true,
+      "detail": "got='935' expected=935.0 line='T-1005 2025-10-07 Helios Cloud Engineering HC-8841 850.00 EUR Cancelled later duplicate 935 YES'",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1006",
+      "passed": true,
+      "detail": "got='1500' expected=1500.0 line='T-1006 2025-10-09 Acme Legal Finance AL-3302 2000.00 CAD Approved retainer 1500 NO'",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1007",
+      "passed": true,
+      "detail": "got='1200' expected=1200.0 line='T-1007 2025-10-10 Northwind Paper Facilities NW-2201 1200.00 USD Approved third copy 1200 YES'",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1008",
+      "passed": true,
+      "detail": "got='525' expected=525.0 line='T-1008 2025-10-11 Brightline Travel Sales BT-5512 420.00 GBP Paid client visit 525 NO'",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1009",
+      "passed": true,
+      "detail": "got='300' expected=300.0 line='T-1009 2025-10-12 Helios Cloud Engineering HC-8850 300.00 USD Approved storage 300 NO'",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1010",
+      "passed": true,
+      "detail": "got='1500' expected=1500.0 line='T-1010 2025-10-14 Acme Legal Finance AL-3302 2000.00 CAD Paid duplicate invoice 1500 YES'",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1011",
+      "passed": true,
+      "detail": "got='525' expected=525.0 line='T-1011 2025-10-15 Brightline Travel Sales BT-5512 420.00 GBP Cancelled duplicate submission 525 YES'",
+      "weight": 1
+    },
+    {
+      "name": "pdf_usd_T-1012",
+      "passed": true,
+      "detail": "got='450' expected=450.0 line='T-1012 2025-10-17 Northwind Paper Facilities NW-2205 450.00 USD Paid toner 450 NO'",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1001",
+      "passed": true,
+      "detail": "got='NO' expected=NO",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1002",
+      "passed": true,
+      "detail": "got='NO' expected=NO",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1003",
+      "passed": true,
+      "detail": "got='YES' expected=YES",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1004",
+      "passed": true,
+      "detail": "got='NO' expected=NO",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1005",
+      "passed": true,
+      "detail": "got='YES' expected=YES",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1006",
+      "passed": true,
+      "detail": "got='NO' expected=NO",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1007",
+      "passed": true,
+      "detail": "got='YES' expected=YES",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1008",
+      "passed": true,
+      "detail": "got='NO' expected=NO",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1009",
+      "passed": true,
+      "detail": "got='NO' expected=NO",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1010",
+      "passed": true,
+      "detail": "got='YES' expected=YES",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1011",
+      "passed": true,
+      "detail": "got='YES' expected=YES",
+      "weight": 1
+    },
+    {
+      "name": "pdf_dup_T-1012",
+      "passed": true,
+      "detail": "got='NO' expected=NO",
+      "weight": 1
+    },
+    {
+      "name": "pdf_transaction_rows_not_duplicated",
+      "passed": true,
+      "detail": "counts={'T-1001': 1, 'T-1002': 1, 'T-1003': 1, 'T-1004': 1, 'T-1005': 1, 'T-1006': 1, 'T-1007': 1, 'T-1008': 1, 'T-1009': 1, 'T-1010': 1, 'T-1011': 1, 'T-1012': 1}",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_fx_table",
+      "passed": true,
+      "detail": "header='Currency USD per unit' pairs_errors=[]",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_summary_headers",
+      "passed": true,
+      "detail": "summary_header='DepartmentApproved USD'",
+      "weight": 1
+    },
+    {
+      "name": "pdf_summary_rows_exact",
+      "passed": true,
+      "detail": "rows=[('Engineering', 1235.0), ('Facilities', 1650.0), ('Finance', 1500.0), ('Sales', 1325.0), ('TOTAL', 5710.0)] expected=[('Engineering', 1235.0), ('Facilities', 1650.0), ('Finance', 1500.0), ('Sales', 1325.0), ('TOTAL', 5710.0)]",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_total_exact",
+      "passed": true,
+      "detail": "rows=[('Engineering', 1235.0), ('Facilities', 1650.0), ('Finance', 1500.0), ('Sales', 1325.0), ('TOTAL', 5710.0)]",
+      "weight": 1
+    },
+    {
+      "name": "original_sheets_unchanged",
+      "passed": true,
+      "detail": "sheets=['Transactions', 'FX Rates']",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "original_transactions_fully_unchanged",
+      "passed": true,
+      "detail": "header_ok=True rows_ok=True extra_data=False",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "original_fx_fully_unchanged",
+      "passed": true,
+      "detail": "fx=[('Currency', 'USD per unit'), ('CAD', 0.75), ('EUR', 1.1), ('GBP', 1.25), ('USD', 1)]",
+      "weight": 0,
+      "invariant": true
+    }
+  ]
+}

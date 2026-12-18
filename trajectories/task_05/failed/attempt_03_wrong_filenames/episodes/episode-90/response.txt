@@ -1,0 +1,8 @@
+{
+  "analysis": "Inbox path typed in location bar.",
+  "plan": "Press Enter to go to Inbox.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

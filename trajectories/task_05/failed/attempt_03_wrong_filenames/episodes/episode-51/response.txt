@@ -1,0 +1,4 @@
+<｜｜DSML｜｜ invoke name="keypress">
+  <keys>["F2"]</keys>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

@@ -1,0 +1,8 @@
+{
+  "analysis": "The dialog still persists after clicking. The Excel format button appears to be the default (blue border), so pressing Enter should activate it.",
+  "plan": "Press Enter to confirm the Excel format selection.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

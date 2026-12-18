@@ -1,0 +1,11 @@
+All department totals computed. Now add the TOTAL row formula in B6.
+
+{
+  "analysis": "Department values: Engineering 1235, Facilities 1650, Finance 1500, Sales 1325. Need B6 total.",
+  "plan": "Select B6 and enter =SUM(B2:B5).",
+  "action": {
+    "type": "click",
+    "x": 168,
+    "y": 240
+  }
+}

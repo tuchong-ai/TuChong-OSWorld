@@ -1,0 +1,1 @@
+{"analysis":"A3 selected.","plan":"Enter remaining departments down column A.","action":{"type":"type","text":"Facilities"}}

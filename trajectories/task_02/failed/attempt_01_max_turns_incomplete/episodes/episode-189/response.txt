@@ -1,0 +1,8 @@
+{
+  "analysis": "Replace field is empty for ACTION_TYPE_1.",
+  "plan": "Type 'Prevent recurrence', press Delete to clear any autocomplete remainder, then Replace All.",
+  "action": {
+    "type": "type",
+    "text": "Prevent recurrence"
+  }
+}

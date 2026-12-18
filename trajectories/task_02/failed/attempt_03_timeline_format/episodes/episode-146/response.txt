@@ -1,0 +1,8 @@
+{
+  "analysis": "The clean report document already contains the title, Executive Summary, Severity and Impact, and the first three UTC timeline milestones. The cursor is on a blank line after the rollback milestone.",
+  "plan": "Enter the remaining two timeline milestones, then add Root Cause and the three agreed Action Items.",
+  "action": {
+    "type": "type",
+    "text": "09:07 UTC - Customer impact reported by Lena Fischer: 1,840 failed checkouts across the EU and US, with approximately EUR 46,000 in delayed orders."
+  }
+}

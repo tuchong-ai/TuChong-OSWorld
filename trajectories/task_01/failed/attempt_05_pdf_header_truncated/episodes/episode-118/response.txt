@@ -1,0 +1,3 @@
+Back in normal mode with the chart in place. Now saving as the reviewed copy.
+
+{"analysis":"Chart complete on Reconciliation sheet. Saving via Save As to Documents/Vendor_Ledger_Reviewed.xlsx.","plan":"Press Ctrl+Shift+S to open Save As dialog, enter filename, keep xlsx format, save.","action":{"type":"keypress","keys":["ctrl","shift","s"]}}

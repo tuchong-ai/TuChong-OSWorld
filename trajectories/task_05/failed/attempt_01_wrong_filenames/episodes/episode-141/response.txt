@@ -1,0 +1,8 @@
+{
+  "analysis": "Cursor is on the final line, ready for the whiteboard_photo.png row.",
+  "plan": "Type the last data row.",
+  "action": {
+    "type": "type",
+    "text": "whiteboard_photo.png,Triage/Media/whiteboard_photo.png,Media,moved"
+  }
+}

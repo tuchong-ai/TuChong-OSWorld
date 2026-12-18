@@ -1,0 +1,8 @@
+{
+  "analysis": "The multiline typing did not preserve paragraph breaks and inherited large title formatting. I need to discard this modified document and use a script-based rebuild instead.",
+  "plan": "Close the Tools menu, close the modified document without saving, then launch a terminal through the desktop UI.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Escape"]
+  }
+}

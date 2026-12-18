@@ -1,0 +1,8 @@
+{
+  "analysis": "The action items heading is entered. Need add exactly three agreed actions with type, actual action, owner, and due date.",
+  "plan": "Press Return to start the first action item, then enter each item on its own line.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

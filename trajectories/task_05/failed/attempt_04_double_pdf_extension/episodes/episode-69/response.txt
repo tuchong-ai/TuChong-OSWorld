@@ -1,0 +1,3 @@
+The extension ".pdf" is missing. Let me type it to append.
+
+{"analysis": "Field ends at '2025-10-04' with no .pdf extension. Need to append '.pdf'.", "plan": "Type .pdf to append extension.", "action": {"type": "type", "text": ".pdf"}}

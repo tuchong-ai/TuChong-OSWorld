@@ -1,0 +1,9 @@
+{
+  "analysis": "Find & Replace is open with {{DURATION}} in the Find field.",
+  "plan": "Fill the Replace field with the incident duration and click Replace All.",
+  "action": {
+    "type": "click",
+    "x": 665,
+    "y": 320
+  }
+}

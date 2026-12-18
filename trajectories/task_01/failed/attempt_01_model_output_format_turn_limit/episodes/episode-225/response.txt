@@ -1,0 +1,7 @@
+Let me check the current selection state.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="zoom">
+<｜｜DSML｜｜ parameter="zoom_region" string="false">[1100, 120, 1280, 380]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

@@ -1,0 +1,7 @@
+K12 is now YES. The Duplicate column is complete. Now I'll compute the Reconciliation summary values (Engineering 1235.00, Facilities 1650.00, Finance 1500.00, Sales 1325.00; TOTAL 5710.00) and create the Reconciliation sheet. Right-click a sheet tab to insert a new sheet.
+
+<|DSML|invoke name="right_click">
+<|DSML|parameter name="x">232</|DSML|parameter>
+<|DSML|parameter name="y">661</|DSML|parameter>
+</|DSML|invoke>
+</|DSML|calls>

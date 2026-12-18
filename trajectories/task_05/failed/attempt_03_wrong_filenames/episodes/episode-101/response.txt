@@ -1,0 +1,11 @@
+All three files selected. Right-clicking to open context menu with archive option.
+
+{
+  "analysis": "3 report files selected in Reports.",
+  "plan": "Right-click one of the selected files to reveal context menu options including Create Archive.",
+  "action": {
+    "type": "right_click",
+    "x": 245,
+    "y": 143
+  }
+}

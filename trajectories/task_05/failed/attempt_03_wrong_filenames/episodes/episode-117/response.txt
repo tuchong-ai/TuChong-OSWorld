@@ -1,0 +1,8 @@
+{
+  "analysis": "Inside Triage/Media which is empty.",
+  "plan": "Paste the two cut media files with Ctrl+V.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "v"]
+  }
+}

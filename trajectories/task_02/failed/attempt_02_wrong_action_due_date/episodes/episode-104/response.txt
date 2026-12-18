@@ -1,0 +1,9 @@
+{
+  "analysis": "The Save As dialog is open in Documents/Incident_Review. The filename is still Untitled 2 and the file type is ODF, so I need to set both correctly.",
+  "plan": "Enter Postmortem_INC-2291.docx as the filename, then select the Word 2007-365 (.docx) file type before saving.",
+  "action": {
+    "type": "click",
+    "x": 621,
+    "y": 483
+  }
+}

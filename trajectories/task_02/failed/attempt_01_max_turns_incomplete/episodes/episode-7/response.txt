@@ -1,0 +1,10 @@
+I can now read the raw notes clearly. Next, I need the policy excerpt for severity determination and timeline milestone rules.
+
+{
+  "analysis": "raw_notes.txt content is visible: incident times, root cause (cfg-4417 retry_timeout_ms 50), impact (1,840 failed checkouts, EUR 46,000 delayed), 3 agreed action items, and 1 unagreed suggestion (Samir Patel - replace payment provider) which must be excluded.",
+  "plan": "Open policy_excerpt.txt via Ctrl+O to read the severity policy and timeline milestone requirements.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "o"]
+  }
+}

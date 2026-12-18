@@ -1,0 +1,3 @@
+Name Box focused. Select A1:B5.
+
+{"analysis":"Name Box focused with B7.","plan":"Type A1:B5, Enter, then Insert Chart.","action":{"type":"type","text":"A1:B5"}}

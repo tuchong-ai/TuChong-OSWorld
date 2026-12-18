@@ -1,0 +1,8 @@
+The Basic IDE isn't opening via shortcut. Let me proceed manually by entering formulas. First, I'll navigate to cell I1 using the Name Box.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">82</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter name="y" string="false">172</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

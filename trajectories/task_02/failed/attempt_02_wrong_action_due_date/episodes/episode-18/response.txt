@@ -1,0 +1,9 @@
+{
+  "analysis": "The template placeholders are fully identified. Rather than risk mistakes with dozens of individual replacements, I will replace the document body with the complete finalized postmortem text, preserving all required sections and content.",
+  "plan": "Click in the document, select all, and replace it with the completed postmortem.",
+  "action": {
+    "type": "click",
+    "x": 699,
+    "y": 523
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "analysis": "The rename field content is selected. I'll retype the full desired filename to replace it entirely.",
+  "plan": "Type INVOICE_NORTHWIND_PAPER_2025-10-04.pdf.",
+  "action": {
+    "type": "type",
+    "text": "INVOICE_NORTHWIND_PAPER_2025-10-04.pdf"
+  }
+}

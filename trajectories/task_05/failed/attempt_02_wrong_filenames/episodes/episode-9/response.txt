@@ -1,0 +1,1 @@
+{"analysis":"scan_contract.pdf is a CONTRACT with counterparty Blue Harbor LLC and effective date 2025-11-01, so it will be renamed to CONTRACT_BLUE_HARBOR_LLC_2025-11-01.pdf in Contracts.","plan":"Close the PDF viewer, then inspect the report files for content-based duplicate checks before organizing.","action":{"type":"click","x":792,"y":11,"button":"left"}}

@@ -1,0 +1,7 @@
+Let me check whether the dates are stored as real dates or text — that affects the comparison. I'll click B2.
+
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">149</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">180</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

@@ -1,0 +1,8 @@
+{
+  "analysis": "Location bar active in Media folder. Navigating to Inbox to confirm it is empty.",
+  "plan": "Type /home/oai/Inbox and press Enter.",
+  "action": {
+    "type": "type",
+    "text": "/home/oai/Inbox"
+  }
+}

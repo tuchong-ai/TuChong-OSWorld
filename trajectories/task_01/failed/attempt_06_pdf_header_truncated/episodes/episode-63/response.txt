@@ -1,0 +1,1 @@
+{"analysis":"Sheet context menu is open with Insert Sheet option.","plan":"Click Insert Sheet to open the insert dialog.","action":{"type":"click","x":241,"y":538,"button":"left"}}

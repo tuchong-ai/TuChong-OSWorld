@@ -1,0 +1,1 @@
+{"analysis":"Name Box contains 'J1'. Need to confirm navigation.","plan":"Press Enter to jump to J1, then type headers and formulas.","action":{"type":"keypress","keys":["Return"]}}

@@ -1,0 +1,11 @@
+Find = EVENT_5. Updating the Replace field.
+
+{
+  "analysis": "Find = {{EVENT_5}}, Replace = Lena Fischer (needs update).",
+  "plan": "Triple-click Replace field to select content, Delete to clear.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 320
+  }
+}

@@ -1,0 +1,1 @@
+{"analysis":"B2 selected, enter the department sum formula.","plan":"Type SUMPRODUCT formula summing Amount for matching department, Paid/Approved status, non-duplicates.","action":{"type":"type","text":"=SUMPRODUCT((Transactions.$D$2:$D$13=$A2)*((Transactions.$H$2:$H$13=\"Paid\")+(Transactions.$H$2:$H$13=\"Approved\"))*(Transactions.$K$2:$K$13=\"NO\")*Transactions.$J$2:$J$13)"}}

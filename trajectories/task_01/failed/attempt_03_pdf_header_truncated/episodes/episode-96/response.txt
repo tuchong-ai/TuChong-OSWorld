@@ -1,0 +1,1 @@
+{"analysis":"A3 is selected in Reconciliation; need fill remaining departments and TOTAL row.","plan":"Type Facilities then proceed downward for Finance, Sales, TOTAL.","action":{"type":"type","text":"Facilities"}}

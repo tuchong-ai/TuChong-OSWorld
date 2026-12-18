@@ -1,0 +1,1 @@
+{"analysis":"PDF Options dialog is still open; typing/Enter can activate the default Export button.","plan":"Press Enter to confirm the PDF export.","action":{"type":"keypress","keys":["enter"]}}

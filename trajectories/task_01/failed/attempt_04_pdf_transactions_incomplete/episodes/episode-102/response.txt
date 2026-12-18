@@ -1,0 +1,10 @@
+The dialog is closed. I'll use keyboard navigation: Alt+I, then Down to Chart, then Enter.
+
+{
+  "analysis": "Sparkline dialog closed. A1:B5 still selected. Use keyboard to navigate Insert menu.",
+  "plan": "Open Insert (Alt+I); the first item Image is highlighted; press Down to move to Chart..., then Enter.",
+  "action": {
+    "type": "keypress",
+    "keys": ["alt", "i"]
+  }
+}

@@ -1,0 +1,1 @@
+{"analysis":"Name Box focused with G2 text selected.","plan":"Type K1 and Enter to move to K1, then enter the Duplicate? header.","action":{"type":"type","text":"K1"}}

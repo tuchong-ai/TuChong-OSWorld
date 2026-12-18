@@ -1,0 +1,8 @@
+{
+  "analysis": "Scan contract row is in place. Three rows remain.",
+  "plan": "Press Return and type the vendor_quote.txt row.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

@@ -1,0 +1,3 @@
+Rename dialog open with base name selected. Let me type the new base name.
+
+{"analysis": "Rename dialog for scan_contract.pdf with base name selected. Type new base name.", "plan": "Type CONTRACT_BLUEHARBORLLC_2025-11-01, then verify .pdf presence.", "action": {"type": "type", "text": "CONTRACT_BLUEHARBORLLC_2025-11-01"}}

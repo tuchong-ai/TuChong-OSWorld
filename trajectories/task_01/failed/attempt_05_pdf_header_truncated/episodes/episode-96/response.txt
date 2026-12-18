@@ -1,0 +1,1 @@
+{"analysis":"TOTAL in A6 edit mode; now select B6 for the sum.","plan":"Click B6, type =SUM(B2:B5), Enter.","action":{"type":"click","x":162,"y":241}}

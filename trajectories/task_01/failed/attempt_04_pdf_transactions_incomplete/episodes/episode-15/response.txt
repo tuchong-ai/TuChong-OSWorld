@@ -1,0 +1,8 @@
+{
+  "analysis": "J1 contains the Amount (USD) header. Need to fill K1 with Duplicate?.",
+  "plan": "Move right to K1, type Duplicate?, and press Enter.",
+  "action": {
+    "type": "keypress",
+    "keys": ["right"]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "analysis": "The direct replacement lost paragraph breaks and formatting. I will undo it to restore the template, then use a LibreOffice Basic macro to perform exact string replacements while preserving document structure.",
+  "plan": "Undo the bad replacement with Ctrl+Z, then open Tools > Macros to run a replacement script.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "z"]
+  }
+}

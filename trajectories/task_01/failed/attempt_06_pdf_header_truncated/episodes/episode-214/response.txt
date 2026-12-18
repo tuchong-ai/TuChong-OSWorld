@@ -1,0 +1,3 @@
+Export is highlighted; press Down once more to reach Export as PDF, then Enter.
+
+{"action":{"type":"keypress","keys":["Down"]},"analysis":"Export is highlighted, need Export as PDF below it.","plan":"Press Down to move to Export as PDF."}

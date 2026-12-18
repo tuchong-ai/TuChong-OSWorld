@@ -1,0 +1,8 @@
+{
+  "analysis": "The Name field text 'Sheet3' is selected in the Insert Sheet dialog.",
+  "plan": "Type the new sheet name and click OK.",
+  "action": {
+    "type": "type",
+    "text": "Reconciliation"
+  }
+}

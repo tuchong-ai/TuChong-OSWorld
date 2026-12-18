@@ -1,0 +1,1 @@
+{"analysis":"Reconciliation values are filled for all departments; B6 still needs the TOTAL amount.","plan":"Navigate to B6 via the Name Box and enter =SUM(B2:B5).","action":{"type":"click","x":94,"y":121,"button":"left"}}

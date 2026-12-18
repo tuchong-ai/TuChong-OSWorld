@@ -1,0 +1,7 @@
+The text appears to have been typed without newlines. Let me check the beginning of the document first.
+
+<|DSML|function_calls>
+<|DSML|invoke name="action">
+{"type": "keypress", "keys": ["ctrl", "Home"]}
+</|DSML|invoke>
+</|DSML|function_calls>

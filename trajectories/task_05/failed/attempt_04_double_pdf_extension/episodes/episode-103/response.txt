@@ -1,0 +1,1 @@
+{"analysis": "Let me use Ctrl+L to focus the location bar which typically selects all text.", "plan": "Ctrl+L then type the Contracts path.", "action": {"type": "keypress", "keys": ["ctrl", "l"]}}

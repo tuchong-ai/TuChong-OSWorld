@@ -1,0 +1,1 @@
+{"analysis":"Insert Sheet dialog is open. The 'After current sheet' radio is at approximately (400, 259). I need to select it, then set the name field to Reconciliation.","plan":"Click the 'After current sheet' radio button, then click the Name field and replace Sheet3 with Reconciliation, then OK.","action":{"type":"click","x":400,"y":259}}

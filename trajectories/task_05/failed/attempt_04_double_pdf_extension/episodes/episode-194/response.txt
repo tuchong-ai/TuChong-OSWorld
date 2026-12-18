@@ -1,0 +1,3 @@
+Now check Contracts.
+
+{"analysis": "Back in Triage. Check Contracts folder.", "plan": "Double-click Contracts.", "action": {"type": "double_click", "x": 211, "y": 133}}

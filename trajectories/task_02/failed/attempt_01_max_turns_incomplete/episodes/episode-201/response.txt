@@ -1,0 +1,8 @@
+{
+  "analysis": "Replace field is empty for ACTION_TYPE_3.",
+  "plan": "Type 'Improve response' and click Replace All.",
+  "action": {
+    "type": "type",
+    "text": "Improve response"
+  }
+}

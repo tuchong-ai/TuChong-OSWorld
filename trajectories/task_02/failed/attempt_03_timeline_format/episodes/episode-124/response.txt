@@ -1,0 +1,8 @@
+{
+  "analysis": "The title is entered in a new blank Writer document. The cursor is on a blank line after the title.",
+  "plan": "Enter the report section headings and content in clean paragraphs using Enter between each. Start with the Executive Summary heading.",
+  "action": {
+    "type": "type",
+    "text": "1. Executive Summary"
+  }
+}

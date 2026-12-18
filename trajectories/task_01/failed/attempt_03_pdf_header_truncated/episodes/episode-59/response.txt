@@ -1,0 +1,1 @@
+{"analysis":"Sheet menu is open. The 'Insert Sheet...' command is visible.","plan":"Choose Insert Sheet to add the Reconciliation sheet.","action":{"type":"click","x":315,"y":284,"button":"left"}}

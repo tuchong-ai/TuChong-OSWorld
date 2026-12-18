@@ -1,0 +1,3 @@
+Name Box shows "B2:C6" entered. Press Enter to select, then Delete.
+
+{"analysis":"Name Box has B2:C6 typed.","plan":"Press Enter to select range, then Delete to clear.","action":{"type":"keypress","keys":["Return"]}}

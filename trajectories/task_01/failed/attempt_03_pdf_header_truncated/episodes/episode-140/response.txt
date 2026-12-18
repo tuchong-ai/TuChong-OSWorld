@@ -1,0 +1,1 @@
+{"analysis":"Range is now set to All for the entire workbook.","plan":"Click Export and save as Documents/Vendor_Ledger_Reviewed.pdf.","action":{"type":"click","x":922,"y":534,"button":"left"}}

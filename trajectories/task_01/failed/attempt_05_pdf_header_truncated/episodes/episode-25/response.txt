@@ -1,0 +1,1 @@
+{"analysis":"The Sheet menu did not open. I'll right-click the Transactions tab to insert a new sheet.","plan":"Right-click sheet tab, choose Insert Sheet, name it Reconciliation.","action":{"type":"right_click","x":151,"y":746}}

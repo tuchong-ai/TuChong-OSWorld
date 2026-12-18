@@ -1,0 +1,8 @@
+{
+  "analysis": "The clean final report is complete in LibreOffice Writer with all required sections, five timeline milestones, root cause, and exactly three agreed action items. No placeholders remain.",
+  "plan": "Save the document as Documents/Incident_Review/Postmortem_INC-2291.docx using Save As, then export it as PDF.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "shift", "s"]
+  }
+}

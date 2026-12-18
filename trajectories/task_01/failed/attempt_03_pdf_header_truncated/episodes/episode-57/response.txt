@@ -1,0 +1,1 @@
+{"analysis":"Keyboard shortcut did not visibly create a sheet. Need use the Sheet menu to insert a new sheet.","plan":"Click the Sheet menu again and choose Insert Sheet from the dropdown.","action":{"type":"click","x":379,"y":70,"button":"left"}}

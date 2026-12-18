@@ -1,0 +1,1 @@
+{"analysis":"Name Box shows B2:B5 typed.","plan":"Press Return to select B2:B5, then Ctrl+D to fill down.","action":{"type":"keypress","keys":["Return"]}}

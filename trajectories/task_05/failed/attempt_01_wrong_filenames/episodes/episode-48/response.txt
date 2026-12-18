@@ -1,0 +1,8 @@
+{
+  "analysis": "a_invoice_scan.pdf is selected.",
+  "plan": "Press F2 to trigger rename mode.",
+  "action": {
+    "type": "keypress",
+    "keys": ["F2"]
+  }
+}

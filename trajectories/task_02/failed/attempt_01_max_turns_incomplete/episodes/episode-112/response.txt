@@ -1,0 +1,11 @@
+EVENT_1 filled. Next OWNER_1 = Priya Nair.
+
+{
+  "analysis": "EVENT_1 replaced. Next: {{OWNER_1}} = Priya Nair.",
+  "plan": "Select Find field and type the OWNER_1 placeholder.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 249
+  }
+}

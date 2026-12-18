@@ -1,0 +1,34 @@
+{
+  "id": "b7844d65-5251-5704-b035-392392c6a03a",
+  "snapshot": "osw_v2_task_04",
+  "instruction": "Please schedule the Q1 Launch Readiness Workshop in ScheduleHub for the four leads during the week of 9–13 February 2026. The workshop lasts 90 minutes and needs a room for 5 people with a whiteboard and video conferencing, plus the video link from the ops message. Use the calendars, working hours, rooms, and messages to find a time that works for everyone, and remove the temporary hold for this workshop first, then book the real event.",
+  "source": "Tuchong AI Lab (Tuchong-OSWorld v3.0.0)",
+  "config": [
+    {
+      "type": "sleep",
+      "parameters": {
+        "seconds": 0.5
+      }
+    }
+  ],
+  "trajectory": "trajectories/task_04",
+  "related_apps": [
+    "chrome"
+  ],
+  "evaluator": {
+    "func": "osw_task_verifier",
+    "result": {
+      "type": "osw_artifact_bundle",
+      "paths": [
+        "var/lib/schedulehub/state.json"
+      ]
+    },
+    "options": {
+      "task_id": "task_04",
+      "task_dir": "harbor/tasks/task_04_workshop_scheduling"
+    }
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

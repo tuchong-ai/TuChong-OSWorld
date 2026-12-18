@@ -1,0 +1,37 @@
+{
+  "task_id": "task_02",
+  "record_type": "failure",
+  "failure_class": "model_capability",
+  "failure_subtype": "wrong_document_content",
+  "failure_label": "attempt_02_wrong_action_due_date",
+  "failure_description": "The third action item due date did not match the expected value; PDF action/due-date/parity checks failed (3 checks); 67/70 checks passed.",
+  "model": "anthropic/deepseek-v4.1-flash",
+  "agent": "computer-1 v1.0.0",
+  "reward": 0.0,
+  "checks_passed": 67,
+  "checks_total": 70,
+  "goal_checks_passed": 67,
+  "goal_checks_total": 70,
+  "partial_score": 0.9571,
+  "early_termination_reason": "task_complete",
+  "trajectory_steps": 135,
+  "screenshot_count": 135,
+  "episode_log_count": 134,
+  "trajectory_sha256": "34e0a2b04eeed4ea5d7693395b4aa2072135b409f032ef95c1128529ec008817",
+  "failed_checks_preview": [
+    {
+      "name": "pdf_has_action_due_dates",
+      "detail": "action due dates"
+    },
+    {
+      "name": "pdf_actions_match",
+      "detail": "prevent recurrence: True (owner_ok=True due_ok=True missing_groups=[] forbidden=[] negated=None content='Add a change-freeze guard for payment-service config'); detect earlier: True (owner_ok=True due_ok=True missing_groups=[] forbidden=[] negated=None content='Add a webhook retry-rate alert at 800/min'); improve response: False (owner_ok=True due_ok=False missing_groups=[] forbidden=[] negated=No"
+    },
+    {
+      "name": "docx_pdf_parity_actions",
+      "detail": "prevent recurrence: ok=True docx_content='Add a change-freeze guard for payment-service config' pdf_content='Add a change-freeze guard for payment-service config' docx_due='2025-11-14' pdf_due='2025-11-14'; detect earlier: ok=True docx_content='Add a webhook retry-rate alert at 800/min' pdf_content='Add a webhook retry-rate alert at 800/min' docx_due='2025-11-12' pdf_due='2025-11-12'; improve resp"
+    }
+  ],
+  "started_at": "2026-12-18T06:52:11.976595Z",
+  "finished_at": "2026-12-18T07:07:52.529727Z"
+}

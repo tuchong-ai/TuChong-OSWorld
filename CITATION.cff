@@ -2,20 +2,23 @@ cff-version: 1.2.0
 message: >-
   If this dataset supports your research, please cite it using the
   following metadata.
-title: 'TuChong-OSWorld 3.0: Public Demo Release (v3.0.0)'
+title: 'TuChong-OSWorld v3.1.0: Public Release (All Five Tasks + Real-Model Trajectories)'
 authors:
   - name: Tuchong AI Lab
 type: dataset
 date-released: '2026-12-18'
-version: 'v3.0.0'
+version: 'v3.1.0'
 repository-code: 'https://github.com/tuchong-ai/TuChong-OSWorld'
 abstract: >-
   TuChong-OSWorld is an OSWorld-compatible GUI and computer-use benchmark
   with executable desktop tasks, guarded environments, and deterministic
-  fixed-checklist verifiers. This public demo release contains three tasks
+  fixed-checklist verifiers. This public release contains all five tasks
   from Tuchong-OSWorld 3.0 spanning LibreOffice Calc reconciliation,
-  browser-based ERP order resolution, and desktop inbox triage with archive
-  handling, provided in Harbor-native and OSWorld-compatible formats.
+  LibreOffice Writer postmortem authoring, browser-based ERP exception
+  handling and calendar scheduling, and desktop inbox triage with archive
+  handling, provided in Harbor-native and OSWorld-compatible formats. It also
+  includes a real-model trajectory dataset with 3 official success trajectories
+  and 13 curated model-failure trajectories.
   Difficulty labels are rubric-based; multi-model calibration has not been
   run. The guarded runtime is verified on linux/arm64.
 keywords:
@@ -26,5 +29,6 @@ keywords:
   - dataset
   - desktop-automation
   - llm-evaluation
+  - trajectories
 license: Other
 license-url: 'https://github.com/tuchong-ai/TuChong-OSWorld/blob/main/LICENSE'

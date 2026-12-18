@@ -1,0 +1,8 @@
+{
+  "analysis": "vendor_quote.txt row added. Two image rows remain.",
+  "plan": "Press Return and type the warehouse_door.jpg row.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

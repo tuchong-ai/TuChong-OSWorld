@@ -1,0 +1,8 @@
+{
+  "analysis": "The cursor is on a new paragraph below the Executive Summary heading.",
+  "plan": "Type the executive summary paragraph.",
+  "action": {
+    "type": "type",
+    "text": "On 2025-11-03, a payment-service configuration change caused checkout API errors and elevated webhook retries, resulting in failed checkouts across the EU and US. The release was rolled back, recovery was confirmed, and the incident was resolved."
+  }
+}

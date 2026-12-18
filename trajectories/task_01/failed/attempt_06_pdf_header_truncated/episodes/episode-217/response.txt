@@ -1,0 +1,3 @@
+The All radio button isn't selected yet. Click it precisely.
+
+{"action":{"type":"click","x":335,"y":281,"button":"left"},"analysis":"Range All radio at (335,281).","plan":"Click All radio to export entire workbook."}

@@ -1,0 +1,3 @@
+The text is selected but all on one line. Let me delete it and retype line-by-line using Enter keypresses.
+
+{"analysis": "Content selected but newlines lost. Delete it and retype line by line.", "plan": "Press Delete to clear, then type line 1, Enter, line 2, etc.", "action": {"type": "keypress", "keys": ["Delete"]}}

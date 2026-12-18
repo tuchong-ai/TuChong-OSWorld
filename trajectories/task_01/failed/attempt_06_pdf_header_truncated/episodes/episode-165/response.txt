@@ -1,0 +1,1 @@
+{"analysis":"B1 header set. Enter departments A2:A5 and TOTAL A6, then formulas B2:B5 and B6 sum.","plan":"Enter to B2, then use Name Box A2 to enter department names one by one.","action":{"type":"keypress","keys":["Return"]}}

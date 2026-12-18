@@ -1,0 +1,7 @@
+The fill may not have applied. Let me verify K4's formula directly.
+
+<｜｜DSML｜｜invoke name="click">
+<｜｜DSML｜｜parameter name="x">1038</｜｜DSML｜｜parameter>
+<｜｜DSML｜｜parameter name="y">221</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+</｜｜DSML｜｜calls>

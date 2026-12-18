@@ -1,0 +1,8 @@
+{
+  "analysis": "The FX Rates sheet shows CAD 0.75, EUR 1.10, GBP 1.25, USD 1.00 per unit. I will now return to Transactions and add the USD and duplicate columns.",
+  "plan": "Switch to Transactions, add headers in J1:K1, enter formulas in row 2, fill down to row 13, then save as the reviewed workbook.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "pageup"]
+  }
+}

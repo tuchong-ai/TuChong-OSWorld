@@ -1,0 +1,9 @@
+{
+  "analysis": "The file type dropdown is open again. The correct Word 2007-365 (.docx) option is visible at the appropriate row.",
+  "plan": "Click the 'Word 2007-365 (.docx)' item, verify the file type field, then save.",
+  "action": {
+    "type": "click",
+    "x": 440,
+    "y": 566
+  }
+}

@@ -1,0 +1,3 @@
+The name field is pre-filled with "New Folder". Let me type "Triage" to replace it.
+
+{"analysis": "Create New Folder dialog open with New Folder selected. Type Triage.", "plan": "Type Triage to name the folder and click Create.", "action": {"type": "type", "text": "Triage"}}

@@ -1,0 +1,7 @@
+K2 accepted the new formula but rows below still use the old COUNTIFS version. Let me verify K2 and fill the SUMPRODUCT formula down.
+
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">1038</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">180</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

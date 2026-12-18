@@ -1,0 +1,7 @@
+Menu/keyboard shortcuts aren't cooperating. Let me proceed manually with cell navigation. First, Ctrl+Home to go to A1.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter name="keys" string="false">["ctrl", "Home"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

@@ -1,0 +1,1 @@
+{"analysis":"Name Box is focused and current cell is B7.","plan":"Select the Name Box text, type A1:B5, and confirm to select the chart data range.","action":{"type":"keypress","keys":["ctrl","a"]}}

@@ -1,0 +1,10 @@
+The Find field text is selected. I'll type the TIME_1 placeholder.
+
+{
+  "analysis": "Find field containing the estimated impact placeholder is selected.",
+  "plan": "Type {{TIME_1}} to replace the selection.",
+  "action": {
+    "type": "type",
+    "text": "{{TIME_1}}"
+  }
+}

@@ -1,0 +1,1 @@
+{"analysis":"Formula entered correctly and evaluated to 1200 in J2.","plan":"Confirm, then fill J2 down through J13 using Name Box selection and Ctrl+D.","action":{"type":"keypress","keys":["Return"]}}

@@ -1,0 +1,9 @@
+{
+  "analysis": "The Inbox is open in Thunar and contains 8 files. I need to inspect the PDF and text contents to apply classification, renaming, duplicate, and archive rules.",
+  "plan": "Open the first PDF, a_invoice_scan.pdf, to inspect its contents and record the vendor/date.",
+  "action": {
+    "type": "double_click",
+    "x": 235,
+    "y": 140
+  }
+}

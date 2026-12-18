@@ -1,0 +1,1 @@
+{"analysis":"G2 restored to USD. The Name Box is at y~107. Need to navigate to K1 to enter the header.","plan":"Triple-click Name Box at (78,107), type K1, Enter, then type the Duplicate? header.","action":{"type":"triple_click","x":78,"y":107,"button":"left"}}

@@ -1,0 +1,9 @@
+Filename set to Vendor_Ledger_Reviewed with xlsx format. Save.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">922</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">497</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="button" string="true">left</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

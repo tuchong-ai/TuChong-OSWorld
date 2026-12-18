@@ -1,0 +1,10 @@
+All formulas are correct. Now I'll save the reviewed copy with a new filename to keep the original unchanged.
+
+{
+  "analysis": "Amount and Duplicate columns are complete and correct. Next, save a copy as Vendor_Ledger_Reviewed.xlsx.",
+  "plan": "Use File > Save As (Ctrl+Shift+S), set filename to Vendor_Ledger_Reviewed.xlsx in Documents, keep xlsx format.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "shift", "s"]
+  }
+}

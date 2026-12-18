@@ -1,0 +1,1 @@
+{"analysis":"B4 is selected; the header in B1 is missing.","plan":"Use the Name Box to go to B1 and enter Approved USD.","action":{"type":"click","x":89,"y":121,"button":"left"}}

@@ -1,0 +1,8 @@
+{
+  "analysis": "On empty line 3.",
+  "plan": "Type the duplicate row for invoice_draft.pdf.",
+  "action": {
+    "type": "type",
+    "text": "invoice_draft.pdf,Triage/Duplicates/invoice_draft.pdf,Duplicates,duplicate_moved"
+  }
+}

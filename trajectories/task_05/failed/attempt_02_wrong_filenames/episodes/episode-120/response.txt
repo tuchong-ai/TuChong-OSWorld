@@ -1,0 +1,1 @@
+{"analysis":"The malformed text has been cleared, leaving a blank document ready for a correctly line-delimited CSV.","plan":"Type the CSV header row, then press Return before entering the first data row.","action":{"type":"type","text":"source_filename,destination_relative_path,category,action"}}

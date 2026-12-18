@@ -1,0 +1,1 @@
+{"action":{"type":"keypress","keys":["escape"]},"analysis":"File picker opened again unexpectedly instead of setting the radio option. I'll close it and use keyboard navigation inside the Insert Sheet dialog.","plan":"Escape to close, reopen Insert Sheet via menu, then use arrow keys to select 'After current sheet' and Tab to name field."}

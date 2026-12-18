@@ -1,0 +1,8 @@
+{
+  "analysis": "A6 is selected below Sales. Enter TOTAL.",
+  "plan": "Type TOTAL, press Enter, then add the Approved USD header in B1.",
+  "action": {
+    "type": "type",
+    "text": "TOTAL"
+  }
+}

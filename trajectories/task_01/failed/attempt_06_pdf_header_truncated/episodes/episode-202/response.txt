@@ -1,0 +1,3 @@
+Save As dialog open with format xlsx. Set the filename to Vendor_Ledger_Reviewed.
+
+{"action":{"type":"click","x":581,"y":497,"button":"left"},"analysis":"Save As dialog in Documents, format xlsx, filename field reads Vendor_Ledger.","plan":"Clear filename, type Vendor_Ledger_Reviewed, Save."}

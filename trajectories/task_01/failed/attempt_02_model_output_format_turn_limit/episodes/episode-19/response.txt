@@ -1,0 +1,1 @@
+{"analysis":"I'm at J4. I need J2 to start the formula. Row 2 is at y≈180.","plan":"Click J2, type the conversion formula.","action":{"type":"click","x":975,"y":180}}

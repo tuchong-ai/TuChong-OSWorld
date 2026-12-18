@@ -1,0 +1,8 @@
+{
+  "analysis": "New Folder dialog is open for the last category.",
+  "plan": "Type 'Duplicates' and create it.",
+  "action": {
+    "type": "type",
+    "text": "Duplicates"
+  }
+}

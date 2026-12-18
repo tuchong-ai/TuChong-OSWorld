@@ -1,0 +1,1 @@
+{"analysis":"K2 is in edit mode with text selected after double-click and Ctrl+A. Now I'll type the SUMPRODUCT formula to replace the old COUNTIFS version.","plan":"Type the robust SUMPRODUCT-based Duplicate? formula into K2, then press Enter to commit.","action":{"type":"type","text":"=IF(SUMPRODUCT(($C$2:C2=C2)*($E$2:E2=E2)*($B$2:B2<B2))>0,\"YES\",\"NO\")"}}

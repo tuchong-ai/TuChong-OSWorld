@@ -1,0 +1,3 @@
+Export dialog opened instead. Cancel it; I'll create the chart first.
+
+{"analysis":"Export PDF dialog opened unexpectedly. Cancel it to continue with chart creation.","plan":"Click Cancel.","action":{"type":"click","x":920,"y":529,"button":"left"}}

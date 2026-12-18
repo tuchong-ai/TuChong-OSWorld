@@ -1,0 +1,1 @@
+{"analysis": "Back in Triage. Check Media folder.", "plan": "Double-click Media.", "action": {"type": "double_click", "x": 465, "y": 133}}

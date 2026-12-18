@@ -1,0 +1,9 @@
+{
+  "analysis": "Find = ACTION_TYPE_2 placeholder, Replace = Detect earlier.",
+  "plan": "Click Replace All to apply the second action type.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

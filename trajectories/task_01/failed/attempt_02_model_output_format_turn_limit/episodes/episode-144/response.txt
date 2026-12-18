@@ -1,0 +1,6 @@
+The K4 cell is still in edit mode. I'll press Enter to commit, then move to K6.
+
+<｜｜DSML｜｜invoke name="keypress">
+<｜｜DSML｜｜parameter name="keys" string="false">["Return"]</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+</｜｜DSML｜｜calls>

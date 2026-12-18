@@ -1,0 +1,8 @@
+{
+  "analysis": "The exec summary is complete. I will continue adding the remaining sections with proper paragraph breaks.",
+  "plan": "Type the Severity and Impact heading, then add individual lines for severity, duration, failed checkouts, and impact.",
+  "action": {
+    "type": "type",
+    "text": "2. Severity and Impact"
+  }
+}

@@ -1,0 +1,1 @@
+{"analysis":"Insert menu is open. Chart... is the second menu item, just below Image... at around y=78.","plan":"Click Chart... precisely to open the chart wizard.","action":{"type":"click","x":146,"y":79,"button":"left"}}

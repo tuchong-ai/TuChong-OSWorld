@@ -1,0 +1,1 @@
+{"analysis":"Right-click keeps hitting cells. I'll use Shift+F11 to insert a new sheet directly.","plan":"Escape, then Shift+F11 to insert a sheet, then rename it via Format > Sheet > Rename.","action":{"type":"keypress","keys":["Escape"]}}

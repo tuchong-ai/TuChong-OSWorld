@@ -1,0 +1,9 @@
+{
+  "analysis": "The Development Tools inspector is open, which may be interfering with shortcuts. I will toggle it off and try the Basic IDE shortcut.",
+  "plan": "Click Development Tools to close the inspector, then press Alt+F11.",
+  "action": {
+    "type": "click",
+    "x": 395,
+    "y": 465
+  }
+}

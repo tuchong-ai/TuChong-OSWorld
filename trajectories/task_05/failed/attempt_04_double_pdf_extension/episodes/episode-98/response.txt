@@ -1,0 +1,3 @@
+The field shows "...HARBORLLC_2025-11-01.pdf". Click Rename.
+
+{"analysis": "Name ends with .pdf and matches BLUEHARBORLLC_2025-11-01.pdf tail. Click Rename.", "plan": "Click Rename to apply.", "action": {"type": "click", "x": 747, "y": 483}}

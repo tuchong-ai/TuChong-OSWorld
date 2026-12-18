@@ -1,0 +1,8 @@
+The navigation went to A3. Let me click directly on cell I1 in the grid.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">1147</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">182</｜｜DSML｜｜>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

@@ -1,0 +1,3 @@
+Header line is in place. Now press Enter and type the first data row.
+
+{"analysis": "Header typed correctly on line 1. Add Enter then the first data row.", "plan": "Press Enter, type row for a_invoice_scan.pdf.", "action": {"type": "keypress", "keys": ["Return"]}}

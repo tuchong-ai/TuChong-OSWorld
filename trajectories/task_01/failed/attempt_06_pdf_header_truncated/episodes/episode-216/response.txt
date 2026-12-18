@@ -1,0 +1,3 @@
+PDF Options dialog opened. Range is set to "Selection/Selected sheet(s)" but I need the entire workbook. Select "All".
+
+{"action":{"type":"click","x":335,"y":280,"button":"left"},"analysis":"PDF Options dialog. Range currently Selection/Selected sheet(s); need All for entire workbook.","plan":"Click All radio, then Export."}

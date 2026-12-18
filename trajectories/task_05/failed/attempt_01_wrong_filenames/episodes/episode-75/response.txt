@@ -1,0 +1,8 @@
+{
+  "analysis": "The location bar is active.",
+  "plan": "Type the Duplicates path and press Enter.",
+  "action": {
+    "type": "type",
+    "text": "/home/oai/Documents/Triage/Duplicates"
+  }
+}

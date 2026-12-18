@@ -1,0 +1,3 @@
+The text is now selected. Let me retype "Duplicates" to replace it.
+
+{"analysis": "Text selected in field (showing Duplicatess). Type over with correct name.", "plan": "Type Duplicates to replace selection, then create.", "action": {"type": "type", "text": "Duplicates"}}

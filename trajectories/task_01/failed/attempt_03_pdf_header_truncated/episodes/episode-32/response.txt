@@ -1,0 +1,1 @@
+{"analysis":"Name Box is focused showing range J2:J13.","plan":"Type K1 and press Enter to go to the Duplicate? header cell.","action":{"type":"type","text":"K1"}}

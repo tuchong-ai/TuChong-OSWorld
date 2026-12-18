@@ -1,0 +1,7 @@
+K5 correctly shows NO. Now I'll set K6 to YES (duplicate of HC-8841 from row 3).
+
+<｜｜DSML｜｜invoke name="click">
+<｜｜DSML｜｜parameter name="x">1038</｜｜DSML｜｜parameter>
+<｜｜DSML｜｜parameter name="y">261</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+</｜｜DSML｜｜calls>

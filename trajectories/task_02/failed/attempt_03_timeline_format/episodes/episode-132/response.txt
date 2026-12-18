@@ -1,0 +1,8 @@
+{
+  "analysis": "A blank paragraph follows Severity. I will enter the remaining Section 2 values as separate lines.",
+  "plan": "Type Duration, Failed checkouts, and Estimated impact with Enter between each, then move to Section 3.",
+  "action": {
+    "type": "type",
+    "text": "Duration: 28 minutes"
+  }
+}

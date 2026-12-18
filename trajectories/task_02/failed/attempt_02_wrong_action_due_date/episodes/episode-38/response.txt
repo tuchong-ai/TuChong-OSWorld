@@ -1,0 +1,8 @@
+{
+  "analysis": "Macros is highlighted but the submenu is closed.",
+  "plan": "Use Right to open the submenu, then Down twice to reach Edit Macros, then Enter.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Right", "Down", "Down", "Return"]
+  }
+}

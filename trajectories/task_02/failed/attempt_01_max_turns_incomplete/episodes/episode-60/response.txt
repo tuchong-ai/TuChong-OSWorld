@@ -1,0 +1,8 @@
+{
+  "analysis": "Replace field should be focused after clicking at (450,320).",
+  "plan": "Type '28 minutes' into the Replace field.",
+  "action": {
+    "type": "type",
+    "text": "28 minutes"
+  }
+}

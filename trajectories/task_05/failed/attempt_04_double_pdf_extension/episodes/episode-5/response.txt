@@ -1,0 +1,3 @@
+I can see the four window controls. Let me click the minimize button (the "−") to reveal the desktop.
+
+{"analysis": "Zoomed view of top-right controls shows 4 buttons. The minimize is the minus sign at approximately desktop x=1222, y=14.", "plan": "Minimize Mousepad to reveal the desktop so I can open the file manager.", "action": {"type": "click", "x": 1222, "y": 14}}

@@ -1,0 +1,1 @@
+{"analysis":"J14:J16 cleared. Now enter the Duplicate? header in K1.","plan":"Click K1, type Duplicate?, then build the duplicate-detection formula in K2 and fill down.","action":{"type":"click","x":640,"y":171,"button":"left"}}

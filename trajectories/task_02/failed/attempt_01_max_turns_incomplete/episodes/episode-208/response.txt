@@ -1,0 +1,11 @@
+Replace field shows the correct action 1 text. Clicking Replace All.
+
+{
+  "analysis": "Find = {{ACTION_1}}, Replace field contains the action 1 description.",
+  "plan": "Click Replace All to apply the action 1 text.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

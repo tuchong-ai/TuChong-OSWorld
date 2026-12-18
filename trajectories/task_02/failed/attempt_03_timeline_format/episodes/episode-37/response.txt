@@ -1,0 +1,8 @@
+{
+  "analysis": "The original template.docx is open again with placeholders intact.",
+  "plan": "Use Find & Replace (Ctrl+H) to replace each placeholder with the finalized content, starting with the incident ID.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "h"]
+  }
+}

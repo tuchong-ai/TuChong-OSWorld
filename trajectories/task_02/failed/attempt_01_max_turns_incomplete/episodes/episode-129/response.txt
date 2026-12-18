@@ -1,0 +1,10 @@
+Content is selected. Pressing Delete to clear the Replace field.
+
+{
+  "analysis": "Replace field content is selected.",
+  "plan": "Press Delete to clear the Replace field entirely.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Delete"]
+  }
+}

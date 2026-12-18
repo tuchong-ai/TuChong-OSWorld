@@ -1,0 +1,9 @@
+{
+  "analysis": "Tools menu is open and shows the Macros item.",
+  "plan": "Click Macros to reveal its submenu, then choose Organize Macros.",
+  "action": {
+    "type": "click",
+    "x": 380,
+    "y": 475
+  }
+}

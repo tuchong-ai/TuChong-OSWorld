@@ -1,0 +1,3 @@
+B1 selected. Enter the Approved USD header.
+
+{"action":{"type":"type","text":"Approved USD"},"analysis":"B1 selected.","plan":"Type header, then rebuild A2:A5 departments and B formulas."}

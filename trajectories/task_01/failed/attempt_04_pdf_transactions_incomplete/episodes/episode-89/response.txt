@@ -1,0 +1,10 @@
+Values verified: Engineering 1235, Facilities 1650, Finance 1500, Sales 1325 (sum 5710). Now add the TOTAL formula in B6.
+
+{
+  "analysis": "B5 is selected; B6 needs the total formula.",
+  "plan": "Move down to B6 and enter =SUM(B2:B5).",
+  "action": {
+    "type": "keypress",
+    "keys": ["Down"]
+  }
+}

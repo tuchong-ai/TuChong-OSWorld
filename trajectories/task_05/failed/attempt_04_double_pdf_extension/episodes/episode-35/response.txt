@@ -1,0 +1,1 @@
+{"analysis": "Context menu open in Triage folder. Click Create Folder to make Invoices subfolder.", "plan": "Click Create Folder, type Invoices, create it.", "action": {"type": "click", "x": 521, "y": 317}}

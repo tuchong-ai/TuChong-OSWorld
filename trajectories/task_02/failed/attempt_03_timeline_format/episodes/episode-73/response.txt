@@ -1,0 +1,8 @@
+{
+  "analysis": "The Replace field is focused but empty.",
+  "plan": "Type the executive summary into the Replace field.",
+  "action": {
+    "type": "type",
+    "text": "A bad payment-service configuration change in release cfg-4417 caused elevated checkout API errors and failed checkouts across the EU and US. Rolling back the configuration restored checkout availability."
+  }
+}

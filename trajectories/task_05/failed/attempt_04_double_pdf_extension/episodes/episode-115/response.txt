@@ -1,0 +1,3 @@
+Location bar focused with path selected. Type Reports path.
+
+{"analysis": "Location bar focused. Type Reports path.", "plan": "Type Reports path and Enter.", "action": {"type": "type", "text": "/home/oai/Documents/Triage/Reports"}}

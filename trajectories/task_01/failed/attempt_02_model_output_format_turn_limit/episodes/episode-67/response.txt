@@ -1,0 +1,1 @@
+{"analysis":"K2 has the Duplicate? formula. Now select K3:K13 and use Fill Down.","plan":"Shift-click K13 to extend selection to K2:K13, then Ctrl+D.","action":{"type":"click","x":1038,"y":392,"modifier":"shift"}}

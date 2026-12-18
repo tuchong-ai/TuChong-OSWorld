@@ -1,0 +1,8 @@
+{
+  "analysis": "The three report files are cut to the clipboard.",
+  "plan": "Navigate to /home/oai/Documents/Triage/Reports and paste.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "l"]
+  }
+}

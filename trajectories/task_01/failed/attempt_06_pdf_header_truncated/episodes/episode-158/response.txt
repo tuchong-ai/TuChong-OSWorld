@@ -1,0 +1,3 @@
+Let me click the Insert menu precisely.
+
+{"analysis":"Need to insert a chart. The Insert menu is around x=165. I'll zoom the menu bar to get exact position.","plan":"Zoom into menu bar to locate Insert precisely.","action":{"type":"zoom","zoom_region":[60,30,420,60]}}

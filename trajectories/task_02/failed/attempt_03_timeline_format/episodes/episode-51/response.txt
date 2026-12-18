@@ -1,0 +1,8 @@
+{
+  "analysis": "Alt+Tab switched to the Mousepad text editor showing policy_excerpt.txt, not the Basic IDE. I'll switch back to LibreOffice Writer and try the Basic IDE shortcut directly.",
+  "plan": "Alt+Tab back to Writer, then press Alt+F11 to open the Basic IDE.",
+  "action": {
+    "type": "keypress",
+    "keys": ["alt", "tab"]
+  }
+}

@@ -1,0 +1,1 @@
+{"analysis":"Engineering approved total is 1235 in B2. Need fill this formula down through B5 for the other departments.","plan":"Select B2:B5 using Ctrl+Home, arrows, and Shift+Down, then Ctrl+D.","action":{"type":"keypress","keys":["ctrl","home","right","down"]}}

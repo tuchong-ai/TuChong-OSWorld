@@ -1,0 +1,1 @@
+{"analysis":"Insert menu did not open from that click. I'll click the Insert menu again.","plan":"Click Insert menu, then Chart.","action":{"type":"click","x":214,"y":71}}

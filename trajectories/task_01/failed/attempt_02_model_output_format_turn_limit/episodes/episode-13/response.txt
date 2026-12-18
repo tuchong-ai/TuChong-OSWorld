@@ -1,0 +1,1 @@
+{"analysis":"I selected J2 instead of J1. Row heights: row1 center ~y=147.","plan":"Click J1, then enter both headers with Tab.","action":{"type":"click","x":975,"y":147}}

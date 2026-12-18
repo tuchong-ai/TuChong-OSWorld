@@ -1,0 +1,1 @@
+{"analysis": "The whole sheet got selected from the Name Box navigation. I need to reset by clicking a single cell.", "plan": "Click on cell A1 to reset the selection.", "action": {"type": "click", "x": 84, "y": 216}}

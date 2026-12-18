@@ -1,0 +1,8 @@
+{
+  "analysis": "LibreOffice Writer is focused with a template open. To inspect the supporting files, I need a terminal or file manager.",
+  "plan": "Open the desktop application launcher and search for a terminal.",
+  "action": {
+    "type": "keypress",
+    "keys": ["super"]
+  }
+}

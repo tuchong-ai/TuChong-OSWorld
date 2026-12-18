@@ -1,0 +1,8 @@
+The COUNTIFS date criterion may fail with real date values. I'll replace K2 with a SUMPRODUCT formula.
+
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">1038</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">180</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

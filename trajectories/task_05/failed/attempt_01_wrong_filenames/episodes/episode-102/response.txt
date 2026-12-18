@@ -1,0 +1,8 @@
+{
+  "analysis": "Both images are cut to the clipboard.",
+  "plan": "Navigate to /home/oai/Documents/Triage/Media and paste.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "l"]
+  }
+}

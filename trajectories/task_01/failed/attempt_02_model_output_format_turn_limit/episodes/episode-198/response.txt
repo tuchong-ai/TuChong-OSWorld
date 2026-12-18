@@ -1,0 +1,7 @@
+K11 and K12 still show NO but should be YES. Let me fix K11 now that K13 is selected and the state is clean.
+
+<｜｜DSML｜｜invoke name="click">
+<｜｜DSML｜｜parameter name="x">1038</｜｜DSML｜｜parameter>
+<｜｜DSML｜｜parameter name="y">342</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+<｜｜DSML｜｜calls>

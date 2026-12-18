@@ -1,0 +1,1 @@
+{"analysis":"Range A1:B5 is selected for the chart. Need insert a column chart through the Insert menu.","plan":"Open Insert menu with Alt+I, then choose Chart from the menu.","action":{"type":"keypress","keys":["alt","i"]}}

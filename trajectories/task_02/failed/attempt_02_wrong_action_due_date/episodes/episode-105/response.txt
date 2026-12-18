@@ -1,0 +1,8 @@
+{
+  "analysis": "The Save As dialog is open in the correct folder. The current filename is selected, so I can type the required name.",
+  "plan": "Replace the filename with Postmortem_INC-2291.docx, then change the file type to Word 2007-365 (.docx).",
+  "action": {
+    "type": "type",
+    "text": "Postmortem_INC-2291.docx"
+  }
+}

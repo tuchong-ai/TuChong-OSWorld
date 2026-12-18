@@ -1,0 +1,8 @@
+{
+  "analysis": "The rename dialog shows the base name 'a_invoice_scan' selected with .pdf extension outside the selection. I'll type the new base name.",
+  "plan": "Type INVOICE_NORTHWIND_PAPER_2025-10-04 as the base name, then click Rename.",
+  "action": {
+    "type": "type",
+    "text": "INVOICE_NORTHWIND_PAPER_2025-10-04"
+  }
+}

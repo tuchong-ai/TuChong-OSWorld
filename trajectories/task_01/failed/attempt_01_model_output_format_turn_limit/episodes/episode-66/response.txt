@@ -1,0 +1,7 @@
+Menu interactions are unreliable. Let me close the menu with Escape, then use Alt+F11 for the Basic IDE.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter name="keys" string="false">["Escape"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

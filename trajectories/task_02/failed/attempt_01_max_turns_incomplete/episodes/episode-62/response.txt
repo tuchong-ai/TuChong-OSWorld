@@ -1,0 +1,8 @@
+{
+  "analysis": "Find field content '28 minutes' is selected after Ctrl+A.",
+  "plan": "Type {{DURATION}} to restore Find, then use Tab to navigate to Replace field.",
+  "action": {
+    "type": "type",
+    "text": "{{DURATION}}"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "analysis": "Four of the five required timeline milestones are entered. The incident-resolved milestone remains.",
+  "plan": "Start a new line, type the incident-resolved milestone, then proceed to Root Cause.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

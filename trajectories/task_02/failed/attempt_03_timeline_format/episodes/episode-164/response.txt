@@ -1,0 +1,9 @@
+{
+  "analysis": "The Save As dialog is open in the correct folder, but the filename is Untitled 2 and file type is ODF Text Document.",
+  "plan": "Set the filename to Postmortem_INC-2291, change file type to Word 2007-365 (.docx), and save.",
+  "action": {
+    "type": "click",
+    "x": 472,
+    "y": 483
+  }
+}

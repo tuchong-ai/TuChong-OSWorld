@@ -1,0 +1,1 @@
+{"analysis":"The CSV currently has the header plus four sorted data rows. The cursor is on a blank line ready for the contract row.","plan":"Enter the scan_contract.pdf row with its renamed destination in Contracts, then add a newline for the next row.","action":{"type":"type","text":"scan_contract.pdf,Triage/Contracts/CONTRACT_BLUE_HARBOR_LLC_2025-11-01.pdf,Contracts,moved"}}

@@ -1,0 +1,9 @@
+{
+  "analysis": "ACTION_TYPE_1 replaced with Prevent recurrence. Next: {{ACTION_TYPE_2}} = Detect earlier (webhook retry-rate alert is monitoring/alerting).",
+  "plan": "Select Find field and type the ACTION_TYPE_2 placeholder.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 249
+  }
+}

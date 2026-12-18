@@ -1,0 +1,9 @@
+{
+  "analysis": "The Open dialog is showing the Incident_Review folder contents.",
+  "plan": "Open raw_notes.txt.",
+  "action": {
+    "type": "double_click",
+    "x": 489,
+    "y": 291
+  }
+}

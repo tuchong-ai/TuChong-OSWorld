@@ -1,0 +1,1 @@
+{"analysis":"Triple-click entered edit mode in A2 instead of focusing the name box. I'll cancel and navigate with keyboard: Ctrl+Home then Right arrows to reach J1.","plan":"Escape to cancel, Ctrl+Home to A1, Right x9 to J1, then type the two headers.","action":{"type":"keypress","keys":["escape"]}}

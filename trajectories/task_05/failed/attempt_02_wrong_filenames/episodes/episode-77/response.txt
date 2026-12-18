@@ -1,0 +1,1 @@
+{"analysis":"The contract has been renamed to CONTRACT_BLUE_HARBOR_LLC_2025-11-01.pdf and is selected.","plan":"Cut the renamed contract, navigate to Triage/Contracts, and paste it there.","action":{"type":"keypress","keys":["ctrl","x"]}}

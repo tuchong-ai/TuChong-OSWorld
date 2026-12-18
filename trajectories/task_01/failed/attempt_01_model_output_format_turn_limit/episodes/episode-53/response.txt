@@ -1,0 +1,1 @@
+{"analysis": "Tools menu interactions aren't expanding submenus reliably. I'll reopen Tools and navigate with arrow keys to Macros.", "plan": "Open Tools menu with Alt+T, then use arrow keys to reach Macros and expand with Right arrow.", "action": {"type": "keypress", "keys": ["alt", "t"]}}

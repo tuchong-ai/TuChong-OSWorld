@@ -1,0 +1,3 @@
+B2:B5 is selected and B2 has the formula. Fill down with Ctrl+D.
+
+{"analysis":"B2:B5 selected with B2 formula present.","plan":"Ctrl+D to fill the SUMIFS formula into B3:B5.","action":{"type":"keypress","keys":["ctrl","d"]}}

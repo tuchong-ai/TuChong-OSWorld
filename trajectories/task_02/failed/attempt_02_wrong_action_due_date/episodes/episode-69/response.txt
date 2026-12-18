@@ -1,0 +1,8 @@
+{
+  "analysis": "The severity line is in place. I will continue adding each impact detail as its own line.",
+  "plan": "Press Return, then type the duration line.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

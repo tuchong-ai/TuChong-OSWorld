@@ -1,0 +1,8 @@
+{
+  "analysis": "The clean report is progressing well and contains the title, Executive Summary, Severity and Impact, and four timeline milestones. The cursor is at the end of the customer impact milestone.",
+  "plan": "Add the fifth audit milestone, then add Root Cause and Action Items sections.",
+  "action": {
+    "type": "keypress",
+    "keys": ["enter"]
+  }
+}

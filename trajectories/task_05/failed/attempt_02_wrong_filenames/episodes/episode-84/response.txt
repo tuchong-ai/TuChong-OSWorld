@@ -1,0 +1,1 @@
+{"analysis":"The Inbox path has been entered in the location bar while viewing Contracts.","plan":"Press Enter to open the Inbox so the remaining report and media files can be moved.","action":{"type":"keypress","keys":["Return"]}}

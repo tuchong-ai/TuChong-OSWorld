@@ -1,0 +1,10 @@
+Line 2 ready. Typing the first data row.
+
+{
+  "analysis": "On empty line 2. Typing row for a_invoice_scan.pdf.",
+  "plan": "Type the first data row, then press Return.",
+  "action": {
+    "type": "type",
+    "text": "a_invoice_scan.pdf,Triage/Invoices/INVOICE_NORTHWIND_PAPER_2025-10-04.pdf,Invoices,moved"
+  }
+}

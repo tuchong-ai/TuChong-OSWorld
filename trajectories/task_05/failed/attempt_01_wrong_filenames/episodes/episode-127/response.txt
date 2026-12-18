@@ -1,0 +1,8 @@
+{
+  "analysis": "Header and first data row are on separate lines correctly.",
+  "plan": "Press Return to start the next line.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

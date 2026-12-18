@@ -1,0 +1,1 @@
+{"analysis":"A2 selected.","plan":"Type department names one by one down column A, then TOTAL row, then formulas.","action":{"type":"type","text":"Engineering"}}

@@ -1,0 +1,1 @@
+{"analysis":"The Compress dialog is open with the default filename Reports and .tar.gz format. The required archive must be named 2025-Q4-reports.zip in the current Reports folder.","plan":"Replace the filename, then change the archive format dropdown from .tar.gz to .zip.","action":{"type":"type","text":"2025-Q4-reports"}}

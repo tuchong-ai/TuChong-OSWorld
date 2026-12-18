@@ -1,0 +1,8 @@
+{
+  "analysis": "raw_notes.txt opened in Writer but the page appears blank despite showing 189 words. The text may be off-screen or not rendered in this view.",
+  "plan": "Select all text and copy it, then open a new blank document to paste and read it clearly.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "a"]
+  }
+}

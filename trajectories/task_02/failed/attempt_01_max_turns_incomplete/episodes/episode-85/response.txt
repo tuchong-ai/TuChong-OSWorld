@@ -1,0 +1,11 @@
+Find shows {{TIME_1}} with Replace 08:42, but the document still displays {{TIME_1}} — the previous Replace All didn't execute. Clicking it now.
+
+{
+  "analysis": "Timeline still shows {{TIME_1}}, so the earlier Replace All didn't apply. Now clicking Replace All with Find={{TIME_1}}, Replace=08:42.",
+  "plan": "Click Replace All.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

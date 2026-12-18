@@ -1,0 +1,1 @@
+{"analysis":"A2 selected. I'll select B1:F1 and clear it.","plan":"Click B1, shift-click F1, press Delete.","action":{"type":"click","x":162,"y":151}}

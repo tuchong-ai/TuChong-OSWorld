@@ -1,0 +1,7 @@
+Dialog closed. Now I'll use the Sheet menu to insert a new sheet.
+
+<|DSML|invoke name="click">
+<|DSML|parameter name="x">373</|DSML|parameter>
+<|DSML|parameter name="y">70</|DSML|parameter>
+</|DSML|invoke>
+</|DSML|calls>

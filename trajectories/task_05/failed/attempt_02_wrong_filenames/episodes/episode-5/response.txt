@@ -1,0 +1,1 @@
+{"analysis":"a_invoice_scan.pdf is an INVOICE from NORTHWIND PAPER dated 2025-10-04. I need to inspect invoice_draft.pdf next to see if it duplicates this content or is separate.","plan":"Close the PDF viewer, then open invoice_draft.pdf from the Inbox.","action":{"type":"click","x":792,"y":11,"button":"left"}}

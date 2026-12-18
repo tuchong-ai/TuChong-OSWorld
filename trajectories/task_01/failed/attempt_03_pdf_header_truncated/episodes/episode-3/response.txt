@@ -1,0 +1,1 @@
+{"analysis":"Save As dialog remains open with original filename in the name field and Excel format selected.","plan":"Replace the filename with Vendor_Ledger_Reviewed and save.","action":{"type":"click","x":522,"y":441,"button":"left"}}

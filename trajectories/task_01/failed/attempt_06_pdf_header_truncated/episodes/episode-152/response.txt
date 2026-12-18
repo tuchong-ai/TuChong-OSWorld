@@ -1,0 +1,3 @@
+Table complete with TOTAL. Now create a column chart of approved USD by department. Select A1:B5 (excluding TOTAL).
+
+{"analysis":"Reconciliation table done: Eng 1235, Fac 1650, Fin 1500, Sales 1325, Total 5710. Need column chart.","plan":"Select A1:B5 via Name Box, then Insert > Chart.","action":{"type":"click","x":78,"y":107,"button":"left"}}

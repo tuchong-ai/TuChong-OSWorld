@@ -1,0 +1,10 @@
+The Replace field text is selected. Clearing it first.
+
+{
+  "analysis": "Replace field 'Daniel Okafor' is selected.",
+  "plan": "Press Delete to clear the field, then type 2025-11-14.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Delete"]
+  }
+}

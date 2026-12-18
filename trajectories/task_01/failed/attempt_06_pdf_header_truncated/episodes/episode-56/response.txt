@@ -1,0 +1,1 @@
+{"analysis":"Save As Template dialog still open. Cancel button is at (651,488).","plan":"Click Cancel to close the dialog.","action":{"type":"click","x":650,"y":488,"button":"left"}}

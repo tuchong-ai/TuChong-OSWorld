@@ -1,0 +1,1 @@
+{"analysis":"K1 is selected for the Duplicate? header.","plan":"Enter Duplicate? in K1, then fill K2:K13 with duplicate flags based on prior same vendor/invoice and earlier date.","action":{"type":"type","text":"Duplicate?"}}

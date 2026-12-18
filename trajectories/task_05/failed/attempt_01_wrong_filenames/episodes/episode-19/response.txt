@@ -1,0 +1,8 @@
+{
+  "analysis": "Contracts and Invoices folders now exist. Need Reports folder next.",
+  "plan": "Create Reports folder and then Media and Duplicates similarly.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "shift", "n"]
+  }
+}

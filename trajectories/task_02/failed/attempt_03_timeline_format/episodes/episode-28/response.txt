@@ -1,0 +1,8 @@
+{
+  "analysis": "The title is entered and formatted. The cursor is at the end of the title.",
+  "plan": "Start a new paragraph and switch to Text Body style for the report body.",
+  "action": {
+    "type": "keypress",
+    "keys": ["enter", "ctrl+0"]
+  }
+}

@@ -1,0 +1,1 @@
+{"analysis":"The type action inserted the CSV as one continuous line because line breaks were not interpreted. I need to clear the document and enter each CSV row separately using Return keypresses.","plan":"Select all text in the new document and delete it, then type the header row and add a real newline.","action":{"type":"keypress","keys":["ctrl","a"]}}

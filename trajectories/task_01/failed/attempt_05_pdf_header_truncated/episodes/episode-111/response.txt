@@ -1,0 +1,1 @@
+{"analysis":"Insert menu is open with Image highlighted. Chart is the next item.","plan":"Press Down to move to Chart..., then Enter to open the chart wizard.","action":{"type":"keypress","keys":["Down","Return"]}}

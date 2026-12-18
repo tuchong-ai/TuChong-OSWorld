@@ -1,0 +1,8 @@
+{
+  "analysis": "The Action Items heading is in place and the cursor is on the next paragraph.",
+  "plan": "Enter the first agreed action item with its type, description, owner, and due date.",
+  "action": {
+    "type": "type",
+    "text": "- Prevent recurrence - Add a change-freeze guard for payment-service config - Owner: Daniel Okafor - Due: 2025-11-14"
+  }
+}

@@ -1,0 +1,3 @@
+Still in chart editing mode. Press Escape to exit.
+
+{"action":{"type":"keypress","keys":["Escape"]},"analysis":"Chart created and visible. Still in chart edit mode with drawing toolbar.","plan":"Escape to exit chart edit mode, then save the file."}

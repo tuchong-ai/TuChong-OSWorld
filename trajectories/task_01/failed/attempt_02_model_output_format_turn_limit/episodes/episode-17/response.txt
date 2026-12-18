@@ -1,0 +1,1 @@
+{"analysis":"K1 is active. Enter the Duplicate? header.","plan":"Type 'Duplicate?', press Enter to go to K2.","action":{"type":"type","text":"Duplicate?"}}

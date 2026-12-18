@@ -1,0 +1,10 @@
+{
+  "analysis": "J2 is selected. I need to extend the selection to J13 to fill the formula down.",
+  "plan": "Shift-click J13 to select J2:J13, then press Ctrl+D to fill down.",
+  "action": {
+    "type": "click",
+    "x": 953,
+    "y": 360,
+    "modifier": "shift"
+  }
+}

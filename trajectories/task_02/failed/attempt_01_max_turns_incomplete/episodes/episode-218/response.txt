@@ -1,0 +1,11 @@
+Find is DUE_DATE_1. Updating the Replace field.
+
+{
+  "analysis": "Find = {{DUE_DATE_1}}, Replace = Daniel Okafor (needs update to 2025-11-14).",
+  "plan": "Triple-click Replace field, Delete to clear, type '2025-11-14', Replace All.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 320
+  }
+}

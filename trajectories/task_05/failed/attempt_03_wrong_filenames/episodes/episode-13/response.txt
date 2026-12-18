@@ -1,0 +1,9 @@
+{
+  "analysis": "invoice_draft.pdf has identical content to a_invoice_scan.pdf (same invoice number, date, vendor). Under the duplicate rule, a_invoice_scan.pdf sorts first alphabetically and stays in Invoices; invoice_draft.pdf will be moved unchanged to Duplicates.",
+  "plan": "Close this PDF and inspect scan_contract.pdf next.",
+  "action": {
+    "type": "click",
+    "x": 752,
+    "y": 10
+  }
+}

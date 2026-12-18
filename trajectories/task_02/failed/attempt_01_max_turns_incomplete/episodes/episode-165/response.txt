@@ -1,0 +1,11 @@
+The tail visible matches the intended text. Clicking Replace All.
+
+{
+  "analysis": "Find = {{EVENT_5}}, Replace = resolution event text (tail visible matches intended wording).",
+  "plan": "Click Replace All to apply.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

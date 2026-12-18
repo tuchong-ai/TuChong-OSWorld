@@ -1,0 +1,8 @@
+{
+  "analysis": "Macro dialogs and some shortcuts are not opening reliably in this environment. I will reload the pristine template and fill it using Find & Replace, which preserves the original layout.",
+  "plan": "Close the current unsaved document, reopen template.docx from Incident_Review, and use Find & Replace for each placeholder.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "w"]
+  }
+}

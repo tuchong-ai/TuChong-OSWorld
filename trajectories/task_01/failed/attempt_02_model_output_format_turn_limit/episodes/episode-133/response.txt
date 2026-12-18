@@ -1,0 +1,7 @@
+The fill-down isn't applying and all rows show NO incorrectly. Given only 12 rows, I'll clear column K and enter the Duplicate? values manually. Based on the data, duplicates (YES) are rows 4,6,8,11,12; rest NO. First click K2.
+
+<｜｜DSML｜｜invoke name="click">
+<｜｜DSML｜｜parameter name="x" string="false">1038</｜｜DSML｜｜parameter>
+<｜｜DSML｜｜parameter name="y" string="false">180</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+</｜｜DSML｜｜calls>

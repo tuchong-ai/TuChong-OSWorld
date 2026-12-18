@@ -1,0 +1,3 @@
+C2 = 2170 confirms department matching works. Now test the status criterion.
+
+{"analysis":"Department-only SUMIFS works (2170). The failure is in status or duplicate criteria. Test with status criterion added.","plan":"In C3, test SUMIFS with dept + Paid status to isolate.","action":{"type":"type","text":"=SUMIFS(Transactions.J2:J13,Transactions.D2:D13,A2,Transactions.H2:H13,\"Paid\")"}}

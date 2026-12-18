@@ -1,0 +1,10 @@
+{
+  "analysis": "The lower half of the template shows five timeline rows and action items. I need to confirm the rest of the action item placeholders.",
+  "plan": "Scroll down slightly to view the complete action items section.",
+  "action": {
+    "type": "scroll",
+    "x": 913,
+    "y": 691,
+    "scroll_y": 399
+  }
+}

@@ -1,0 +1,11 @@
+Duration filled. Now I'll replace FAILED_CHECKOUTS by double-clicking it.
+
+{
+  "analysis": "Duration now reads '28 minutes'. Next placeholder {{FAILED_CHECKOUTS}} to replace with 1,840.",
+  "plan": "Double-click the {{FAILED_CHECKOUTS}} placeholder to select it, then type the value.",
+  "action": {
+    "type": "double_click",
+    "x": 604,
+    "y": 576
+  }
+}

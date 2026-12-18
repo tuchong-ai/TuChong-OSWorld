@@ -1,0 +1,3 @@
+Let me diagnose the formula issue on Reconciliation sheet.
+
+{"analysis":"SUMIFS and SUMPRODUCT both returned 0 despite matching data. Need to isolate with a simple cross-sheet SUM test.","plan":"Go to Reconciliation, test =SUM with cross-sheet reference in an empty cell.","action":{"type":"keypress","keys":["ctrl","PageDown"]}}

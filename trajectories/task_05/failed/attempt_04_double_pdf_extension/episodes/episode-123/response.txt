@@ -1,0 +1,3 @@
+The filename text "Reports" is selected. Let me type the new name.
+
+{"analysis": "Filename 'Reports' selected, format .zip. Type new filename.", "plan": "Type 2025-Q4-reports to replace selection.", "action": {"type": "type", "text": "2025-Q4-reports"}}

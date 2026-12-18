@@ -1,0 +1,10 @@
+The Replace field content is selected. Clearing it.
+
+{
+  "analysis": "Replace field 'Priya Nair' is selected.",
+  "plan": "Press Delete to clear, then type the due date.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Delete"]
+  }
+}

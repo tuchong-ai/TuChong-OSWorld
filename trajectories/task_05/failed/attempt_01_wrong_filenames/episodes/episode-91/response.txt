@@ -1,0 +1,9 @@
+{
+  "analysis": "The Compress dialog is open with filename 'Reports' and archive type '.tar.gz'. I need the archive named 2025-Q4-reports.zip, located in the Reports folder.",
+  "plan": "Clear the filename field and type '2025-Q4-reports', then change the archive type dropdown to '.zip'.",
+  "action": {
+    "type": "triple_click",
+    "x": 589,
+    "y": 337
+  }
+}

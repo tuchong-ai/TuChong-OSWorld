@@ -1,0 +1,7 @@
+The policy confirms the report format. I'll create a new document in Mousepad with Ctrl+N and type the CSV content.
+
+<|DSML|function_calls>
+<|DSML|invoke name="action">
+{"type": "keypress", "keys": ["ctrl", "n"]}
+</|DSML|invoke>
+</|DSML|function_calls>

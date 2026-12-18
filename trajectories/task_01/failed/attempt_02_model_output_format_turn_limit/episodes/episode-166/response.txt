@@ -1,0 +1,6 @@
+The K column state: K4=YES, K6=YES are correct; K8, K11, K12 still need YES. Current cell is K10. I'll use arrow keys from known position.
+
+<｜｜DSML｜｜invoke name="keypress">
+<｜｜DSML｜｜parameter name="keys">["Up", "Up"]</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+</｜｜DSML｜｜calls>

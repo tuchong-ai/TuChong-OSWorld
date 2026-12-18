@@ -1,0 +1,8 @@
+{
+  "analysis": "The inserted text appears to have replaced placeholders but formatting/newlines may not be preserved correctly. I will inspect the beginning of the document before saving.",
+  "plan": "Press Ctrl+Home and take stock of the document layout.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "home"]
+  }
+}

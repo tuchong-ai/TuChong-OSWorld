@@ -1,0 +1,8 @@
+{
+  "analysis": "The Tools menu is still open. I will close it and proceed with Find & Replace for the remaining placeholders.",
+  "plan": "Press Escape to close the menu, then Ctrl+H to open Find & Replace.",
+  "action": {
+    "type": "keypress",
+    "keys": ["escape"]
+  }
+}

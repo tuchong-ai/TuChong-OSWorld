@@ -1,0 +1,10 @@
+Row 4 correct. Continuing.
+
+{
+  "analysis": "Rows 1-4 complete.",
+  "plan": "Press Return, then type the q4_metrics.md row.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

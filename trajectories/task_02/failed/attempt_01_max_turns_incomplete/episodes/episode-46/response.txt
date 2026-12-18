@@ -1,0 +1,11 @@
+Find field corrected. Now triple-click the Replace field at x=600 to focus it properly.
+
+{
+  "analysis": "Find field has {{SEVERITY}}. Replace field still holds old summary text. Clicking at x=668 seems to hit Find; using x=600 worked before.",
+  "plan": "Triple-click Replace field at (600,322) to select its content.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 322
+  }
+}

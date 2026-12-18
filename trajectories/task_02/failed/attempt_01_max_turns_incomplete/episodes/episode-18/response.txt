@@ -1,0 +1,8 @@
+{
+  "analysis": "Replace field is now focused (cursor visible).",
+  "plan": "Type INC-2291 into the Replace field.",
+  "action": {
+    "type": "type",
+    "text": "INC-2291"
+  }
+}

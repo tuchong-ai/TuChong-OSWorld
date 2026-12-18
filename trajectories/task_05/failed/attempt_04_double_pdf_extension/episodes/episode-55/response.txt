@@ -1,0 +1,3 @@
+The field now shows "Duplicates" correctly. Click Create.
+
+{"analysis": "Name field shows Duplicates correctly. Click Create.", "plan": "Click Create to make Duplicates folder.", "action": {"type": "click", "x": 747, "y": 483}}

@@ -1,0 +1,8 @@
+{
+  "analysis": "K1 is selected. I will enter the Duplicate? header, then fill in formulas for the data rows.",
+  "plan": "Type Duplicate? in K1, press Enter. Then navigate to J2 and enter the ROUND/VLOOKUP conversion formula, followed by the duplicate formula in K2, and fill down.",
+  "action": {
+    "type": "type",
+    "text": "Duplicate?"
+  }
+}

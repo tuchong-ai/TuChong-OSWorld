@@ -1,0 +1,1 @@
+{"analysis":"The Name Box now contains a concatenated invalid range K2:K13K2. Need clear and enter K2 only.","plan":"Select all text in the focused Name Box and retype K2, then Enter.","action":{"type":"keypress","keys":["ctrl","a"]}}

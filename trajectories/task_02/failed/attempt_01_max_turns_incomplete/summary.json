@@ -1,0 +1,57 @@
+{
+  "task_id": "task_02",
+  "record_type": "failure",
+  "failure_class": "model_capability",
+  "failure_subtype": "incomplete_within_turn_limit",
+  "failure_label": "attempt_01_max_turns_incomplete",
+  "failure_description": "The model did not complete the DOCX/PDF placeholder replacements and export within the turn budget; 0/70 checks passed.",
+  "model": "anthropic/deepseek-v4.1-flash",
+  "agent": "computer-1 v1.0.0",
+  "reward": 0.0,
+  "checks_passed": 0,
+  "checks_total": 70,
+  "goal_checks_passed": 0,
+  "goal_checks_total": 70,
+  "partial_score": 0.0,
+  "early_termination_reason": "max_turns_reached",
+  "trajectory_steps": 241,
+  "screenshot_count": 231,
+  "episode_log_count": 240,
+  "trajectory_sha256": "70d57eec2ff988aec4832b57ede53f10afd1718158cb45d6228585662a7714e0",
+  "failed_checks_preview": [
+    {
+      "name": "final_docx_valid",
+      "detail": "missing /home/oai/Documents/Incident_Review/Postmortem_INC-2291.docx"
+    },
+    {
+      "name": "title_present",
+      "detail": "DOCX missing or invalid"
+    },
+    {
+      "name": "short_title_descriptive",
+      "detail": "DOCX missing or invalid"
+    },
+    {
+      "name": "no_placeholders",
+      "detail": "DOCX missing or invalid"
+    },
+    {
+      "name": "headings_in_order",
+      "detail": "DOCX missing or invalid"
+    },
+    {
+      "name": "heading_1",
+      "detail": "not evaluated (missing artifact or section)"
+    },
+    {
+      "name": "heading_2",
+      "detail": "not evaluated (missing artifact or section)"
+    },
+    {
+      "name": "heading_3",
+      "detail": "not evaluated (missing artifact or section)"
+    }
+  ],
+  "started_at": "2026-12-18T04:33:58.864515Z",
+  "finished_at": "2026-12-18T05:05:16.138685Z"
+}

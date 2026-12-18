@@ -1,0 +1,1 @@
+{"analysis":"Name Box now contains J2:J13.","plan":"Press Enter to select that range, then fill down with Ctrl+D.","action":{"type":"keypress","keys":["enter"]}}

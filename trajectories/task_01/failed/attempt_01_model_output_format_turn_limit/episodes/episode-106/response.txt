@@ -1,0 +1,3 @@
+Let me open Tools and use the mnemonic 'm' to jump to Macros.
+
+{"analysis": "Attempting Tools menu with mnemonic navigation to Macros.", "plan": "Open Tools with Alt+T, then press 'm' to jump to Macros, then Enter.", "action": {"type": "keypress", "keys": ["alt", "t"]}}

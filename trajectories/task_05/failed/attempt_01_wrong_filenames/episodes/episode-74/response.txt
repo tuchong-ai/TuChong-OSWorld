@@ -1,0 +1,8 @@
+{
+  "analysis": "The duplicate invoice is cut to the clipboard.",
+  "plan": "Navigate to /home/oai/Documents/Triage/Duplicates and paste the duplicate invoice.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "l"]
+  }
+}

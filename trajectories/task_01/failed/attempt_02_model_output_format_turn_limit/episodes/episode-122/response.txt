@@ -1,0 +1,1 @@
+{"analysis":"The text 'K2:K13' was typed into cell K2 instead of the Name Box. It's still in edit mode, so Escape should cancel it.","plan":"Press Escape to cancel the cell edit and restore K2's formula.","action":{"type":"keypress","keys":["Escape"]}}

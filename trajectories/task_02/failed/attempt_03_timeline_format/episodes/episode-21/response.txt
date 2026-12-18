@@ -1,0 +1,8 @@
+{
+  "analysis": "The document currently shows the template placeholders. I need to replace the whole document content with the finalized postmortem.",
+  "plan": "Select all template text, then type the completed report.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "a"]
+  }
+}

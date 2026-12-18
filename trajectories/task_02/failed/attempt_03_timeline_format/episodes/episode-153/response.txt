@@ -1,0 +1,8 @@
+{
+  "analysis": "The root cause category line is entered, and a word-completion popup is showing.",
+  "plan": "Dismiss the popup, create a new paragraph, and enter the root cause explanation.",
+  "action": {
+    "type": "keypress",
+    "keys": ["escape", "enter"]
+  }
+}

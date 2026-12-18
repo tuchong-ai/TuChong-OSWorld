@@ -1,0 +1,8 @@
+{
+  "analysis": "The Find & Replace dialog is open. Replacing dozens of placeholders one by one is slow; I will instead launch a terminal and use a script for reliable bulk replacement.",
+  "plan": "Close the dialog with Escape, open the Activities overview by clicking the top-left system icon, and search for Terminal.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Escape"]
+  }
+}

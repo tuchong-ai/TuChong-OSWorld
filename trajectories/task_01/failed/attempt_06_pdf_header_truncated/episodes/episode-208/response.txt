@@ -1,0 +1,1 @@
+{"action":{"type":"click","x":778,"y":470,"button":"left"},"analysis":"Confirm File Format dialog asking to keep xlsx.","plan":"Click 'Use Excel 2007-365 Format' to save as xlsx."}

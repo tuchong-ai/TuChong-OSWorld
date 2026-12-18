@@ -1,0 +1,8 @@
+{
+  "analysis": "The menu is closed. The screen is back in LibreOffice Writer with the template open.",
+  "plan": "Open the application search using the Super key, then launch a terminal.",
+  "action": {
+    "type": "keypress",
+    "keys": ["super"]
+  }
+}

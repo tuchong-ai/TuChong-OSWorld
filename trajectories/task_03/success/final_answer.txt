@@ -1,0 +1,1 @@
+Cleared all three exception orders and sent the handoff email to ops@harborops.test: ORD-2041 Ready to ship $260.00; ORD-2042 Ready to ship $230.00; ORD-2043 Cancelled $318.00 with duplicate charge CHG-9002 credited $318.00 (credit CRD-2001).

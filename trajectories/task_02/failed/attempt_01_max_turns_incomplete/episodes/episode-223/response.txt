@@ -1,0 +1,8 @@
+{
+  "analysis": "Find field has the DUE_DATE_1 placeholder selected.",
+  "plan": "Type the ACTION_2 placeholder to replace the Find selection.",
+  "action": {
+    "type": "type",
+    "text": "{{ACTION_2}}"
+  }
+}

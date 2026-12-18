@@ -1,0 +1,1 @@
+{"analysis":"Sparkline dialog was canceled. Need reopen Insert menu and target the actual Chart... entry precisely.","plan":"Open Insert menu, zoom into the top items, then click Chart.","action":{"type":"keypress","keys":["alt","i"]}}

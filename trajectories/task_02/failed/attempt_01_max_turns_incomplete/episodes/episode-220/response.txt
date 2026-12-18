@@ -1,0 +1,10 @@
+The Replace field is empty for DUE_DATE_1.
+
+{
+  "analysis": "Replace field is clear for the due date.",
+  "plan": "Type 2025-11-14, press Delete in case of autocomplete remainder, then Replace All.",
+  "action": {
+    "type": "type",
+    "text": "2025-11-14"
+  }
+}

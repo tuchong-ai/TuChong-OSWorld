@@ -1,0 +1,8 @@
+The formula in K2 is confirmed. Now I'll select K2:K13 and fill down with Ctrl+D.
+
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">1038</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">180</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

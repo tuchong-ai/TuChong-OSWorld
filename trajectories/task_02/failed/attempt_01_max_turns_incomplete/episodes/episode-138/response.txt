@@ -1,0 +1,11 @@
+The rollback text is entered. Clicking Replace All.
+
+{
+  "analysis": "Find = EVENT_3 placeholder; Replace = rollback description.",
+  "plan": "Click Replace All to apply.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

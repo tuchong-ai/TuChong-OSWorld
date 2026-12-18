@@ -1,0 +1,1 @@
+{"analysis":"invoice_draft.pdf is identical to a_invoice_scan.pdf. Since a_invoice_scan.pdf sorts first alphabetically, it should be kept and renamed in Invoices, while invoice_draft.pdf should move unchanged to Duplicates.","plan":"Close the PDF viewer and inspect scan_contract.pdf next.","action":{"type":"click","x":792,"y":11,"button":"left"}}

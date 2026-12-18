@@ -1,0 +1,1 @@
+{"analysis":"A1 selected. Now move right to J1.","plan":"Press Right nine times to reach J1, then type header and tab to K1.","action":{"type":"keypress","keys":["right","right","right","right","right","right","right","right","right"]}}

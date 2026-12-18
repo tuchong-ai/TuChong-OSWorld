@@ -1,0 +1,9 @@
+{
+  "analysis": "The Tools menu is open with the Macros submenu visible.",
+  "plan": "Hover or click Macros to open its submenu.",
+  "action": {
+    "type": "click",
+    "x": 395,
+    "y": 445
+  }
+}

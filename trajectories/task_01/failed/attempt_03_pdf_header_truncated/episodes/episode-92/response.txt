@@ -1,0 +1,1 @@
+{"analysis":"A1 is selected in Reconciliation. Need enter B1 header and department/TOTAL list, then fill SUMIFS formulas.","plan":"Move to B1, enter Approved USD, then populate A2:A6 with alphabetized departments and TOTAL.","action":{"type":"keypress","keys":["right"]}}

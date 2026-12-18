@@ -1,0 +1,1 @@
+{"analysis":"Name Box appears focused but still shows B4.","plan":"Select its contents, type B1, and press Enter to move to B1.","action":{"type":"keypress","keys":["ctrl","a"]}}

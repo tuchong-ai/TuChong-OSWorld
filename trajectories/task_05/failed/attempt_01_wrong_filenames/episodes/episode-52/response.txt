@@ -1,0 +1,8 @@
+{
+  "analysis": "The renamed invoice PDF is cut to the clipboard. I will navigate to the Invoices folder and paste it.",
+  "plan": "Use Ctrl+L to focus the location bar, type the Invoices path, press Enter, then Ctrl+V to paste.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "l"]
+  }
+}

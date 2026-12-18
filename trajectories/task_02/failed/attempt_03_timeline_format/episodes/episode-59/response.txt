@@ -1,0 +1,8 @@
+{
+  "analysis": "Find and Replace is ready with the previous find text selected.",
+  "plan": "Replace the executive summary placeholder with a concise summary.",
+  "action": {
+    "type": "type",
+    "text": "{{EXECUTIVE_SUMMARY}}"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "analysis": "The filename field contains an unwanted 'Untitled 2' prefix. I need to replace the entire field with the correct filename.",
+  "plan": "Focus the filename field, select all of its contents, and type the exact filename.",
+  "action": {
+    "type": "click",
+    "x": 600,
+    "y": 484
+  }
+}

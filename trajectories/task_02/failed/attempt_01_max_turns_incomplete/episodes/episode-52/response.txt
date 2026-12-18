@@ -1,0 +1,8 @@
+{
+  "analysis": "Replace field should be selected after triple-click.",
+  "plan": "Type '28 minutes' into the selected Replace field.",
+  "action": {
+    "type": "type",
+    "text": "28 minutes"
+  }
+}

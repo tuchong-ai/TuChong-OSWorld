@@ -1,0 +1,9 @@
+{
+  "analysis": "The file type dropdown is open with Word 2007-365 (.docx) visible.",
+  "plan": "Select Word 2007-365 (.docx), then save the document.",
+  "action": {
+    "type": "click",
+    "x": 437,
+    "y": 580
+  }
+}

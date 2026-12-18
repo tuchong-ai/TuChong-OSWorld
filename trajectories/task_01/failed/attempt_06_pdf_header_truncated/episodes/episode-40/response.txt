@@ -1,0 +1,1 @@
+{"analysis":"Duplicate formula entered in K2 edit mode.","plan":"Confirm with Enter, then fill K2:K13 down.","action":{"type":"keypress","keys":["Return"]}}

@@ -1,0 +1,8 @@
+{
+  "analysis": "All text in the Untitled 1 document is selected.",
+  "plan": "Delete the selected text, then type the CSV line by line with Return keypresses.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Delete"]
+  }
+}

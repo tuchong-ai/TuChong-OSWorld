@@ -1,0 +1,8 @@
+{
+  "analysis": "The Find field contains {{INCIDENT_ID}} and the cursor should now be in the Replace field.",
+  "plan": "Type the replacement incident ID and click Replace All.",
+  "action": {
+    "type": "type",
+    "text": "INC-2291"
+  }
+}

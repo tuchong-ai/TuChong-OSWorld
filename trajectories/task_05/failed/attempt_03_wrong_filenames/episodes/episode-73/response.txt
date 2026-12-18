@@ -1,0 +1,8 @@
+{
+  "analysis": "The contract is cut to clipboard.",
+  "plan": "Navigate to Triage/Contracts via Ctrl+L.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "l"]
+  }
+}

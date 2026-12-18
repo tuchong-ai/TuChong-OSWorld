@@ -1,0 +1,11 @@
+Find is set to TIME_1. Now updating the Replace field.
+
+{
+  "analysis": "Find field shows {{TIME_1}}; Replace still holds impact text.",
+  "plan": "Triple-click the Replace field, verify selection, then type 08:42.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 320
+  }
+}

@@ -1,0 +1,3 @@
+invoice_draft.pdf filed in Duplicates. Now process scan_contract.pdf (rename → Contracts). Back to Inbox.
+
+{"analysis": "Duplicate invoice filed. Now process scan_contract.pdf: rename to CONTRACT_BLUEHARBORLLC_2025-11-01.pdf then move to Contracts.", "plan": "Navigate to Inbox.", "action": {"type": "click", "x": 458, "y": 70}}

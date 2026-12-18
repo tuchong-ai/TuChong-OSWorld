@@ -1,0 +1,1 @@
+{"analysis":"K2 selected, need K1 for the header.","plan":"Click K1, type Duplicate? header, then build formula in K2.","action":{"type":"click","x":648,"y":171,"button":"left"}}

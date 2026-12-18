@@ -1,0 +1,9 @@
+{
+  "analysis": "LibreOffice Calc is open on the Transactions sheet. The ledger has 12 data rows and the FX Rates tab is visible.",
+  "plan": "Inspect the FX Rates sheet to determine currency conversion rates, then return to Transactions and add the requested calculated columns.",
+  "action": {
+    "type": "click",
+    "x": 251,
+    "y": 776
+  }
+}

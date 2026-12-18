@@ -1,0 +1,3 @@
+Reports created. Now create Media.
+
+{"analysis": "Contracts, Invoices, Reports folders exist. Create Media.", "plan": "Right-click empty area, Create Folder, name Media.", "action": {"type": "right_click", "x": 459, "y": 300}}

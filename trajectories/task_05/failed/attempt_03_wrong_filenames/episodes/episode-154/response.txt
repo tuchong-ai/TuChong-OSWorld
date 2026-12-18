@@ -1,0 +1,10 @@
+The CSV is saved (no unsaved-changes indicator). All steps are complete: folders created, files classified/renamed/filed, duplicate moved, archive created, report written, Inbox empty.
+
+{
+  "analysis": "All tasks complete: Triage subfolders created; invoice and contract renamed and filed; duplicate invoice_draft.pdf moved to Duplicates; three report files filed in Reports with 2025-Q4-reports.zip created at the archive root; two media files filed; Inbox is empty; triage_report.csv saved on Desktop with header and 8 rows sorted by source_filename.",
+  "plan": "Finalize the task.",
+  "action": {
+    "type": "done",
+    "result": "Completed Inbox triage per policy: created ~/Documents/Triage with Invoices, Contracts, Reports, Media, Duplicates; renamed a_invoice_scan.pdf to INVOICE_NORTHWIND_PAPER_2025-10-04.pdf and filed in Invoices; renamed scan_contract.pdf to CONTRACT_BLUE_HARBOR_LLC_2025-11-01.pdf and filed in Contracts; moved duplicate invoice_draft.pdf to Duplicates; moved notes_client_call.txt, q4_metrics.md, vendor_quote.txt to Reports and created Reports/2025-Q4-reports.zip containing them at root; moved warehouse_door.jpg and whiteboard_photo.png to Media; Inbox emptied; wrote ~/Desktop/triage_report.csv with header and 8 sorted rows."
+  }
+}

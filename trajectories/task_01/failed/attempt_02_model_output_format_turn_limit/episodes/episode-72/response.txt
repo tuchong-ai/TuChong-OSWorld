@@ -1,0 +1,8 @@
+K2 is active with formula. Now shift-click K13 to extend the selection to K2:K13.
+
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">1038</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">392</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="modifier" string="true">shift</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

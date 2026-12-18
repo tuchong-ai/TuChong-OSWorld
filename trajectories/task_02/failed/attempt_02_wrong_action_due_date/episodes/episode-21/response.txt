@@ -1,0 +1,8 @@
+{
+  "analysis": "The replacement text was entered, but it appears formatted very large and at the document's lower section. I need to inspect the full document from the top and verify formatting/content.",
+  "plan": "Move to the beginning of the document and zoom out to review the full text.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "Home"]
+  }
+}

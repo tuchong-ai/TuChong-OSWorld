@@ -1,0 +1,1 @@
+{"analysis": "Create New Folder dialog open. Type Contracts.", "plan": "Type Contracts and create.", "action": {"type": "type", "text": "Contracts"}}

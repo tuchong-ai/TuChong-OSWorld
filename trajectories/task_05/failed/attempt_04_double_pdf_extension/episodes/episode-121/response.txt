@@ -1,0 +1,3 @@
+The format dropdown is open. I need to select .zip at the bottom.
+
+{"analysis": "Format dropdown open showing formats. .zip is at bottom.", "plan": "Click .zip.", "action": {"type": "click", "x": 763, "y": 546}}

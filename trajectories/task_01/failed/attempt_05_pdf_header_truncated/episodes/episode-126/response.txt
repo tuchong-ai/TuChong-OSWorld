@@ -1,0 +1,1 @@
+{"analysis":"File menu is open with 'Export as PDF...' option visible.","plan":"Click 'Export as PDF...' to open the PDF export dialog.","action":{"type":"click","x":74,"y":350}}

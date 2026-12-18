@@ -1,0 +1,1 @@
+{"analysis":"The Save As dialog is set to the Desktop and the filename triage_report.csv is entered.","plan":"Press Return to save the CSV report.","action":{"type":"keypress","keys":["Return"]}}

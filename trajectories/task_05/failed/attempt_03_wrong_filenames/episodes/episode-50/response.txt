@@ -1,0 +1,11 @@
+I'm back in the Inbox. Now I'll process each file. Starting with renaming a_invoice_scan.pdf to the invoice naming convention.
+
+{
+  "analysis": "Inbox visible with 8 files. I'll rename a_invoice_scan.pdf to INVOICE_NORTHWIND_PAPER_2025-10-04.pdf first.",
+  "plan": "Click a_invoice_scan.pdf to select it, then press F2 to rename.",
+  "action": {
+    "type": "click",
+    "x": 235,
+    "y": 143
+  }
+}

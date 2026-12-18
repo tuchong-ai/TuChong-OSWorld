@@ -1,0 +1,1 @@
+{"analysis":"Radio click did not change selection. Need inspect the dialog's radio buttons at native resolution to click precisely.","plan":"Zoom into the Position section of the Insert Sheet dialog.","action":{"type":"zoom","zoom_region":[375,205,545,250]}}

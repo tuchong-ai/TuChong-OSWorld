@@ -1,0 +1,7 @@
+Let me check the Name Box to see the current cell.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="zoom">
+<｜｜DSML｜｜ parameter="zoom_region" string="false">[30, 160, 170, 190]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

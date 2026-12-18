@@ -1,0 +1,9 @@
+{
+  "analysis": "The Save As dialog is in the correct folder with the required filename and Word 2007-365 (.docx) selected.",
+  "plan": "Click Save, confirm any format dialog if prompted, then export the document as PDF.",
+  "action": {
+    "type": "click",
+    "x": 924,
+    "y": 483
+  }
+}

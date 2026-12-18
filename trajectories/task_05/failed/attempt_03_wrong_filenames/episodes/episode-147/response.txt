@@ -1,0 +1,10 @@
+Row 6 correct. Continuing with the last three rows.
+
+{
+  "analysis": "Rows 1-6 complete (through scan_contract).",
+  "plan": "Press Return, then type the vendor_quote.txt row.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

@@ -1,0 +1,3 @@
+The formula bar showed "=K2:K13" in K2, meaning my text entry corrupted it. Let me click K2 to select it fresh and check.
+
+{"analysis":"K2 appears to contain text '=K2:K13' from the failed Name Box entry. I need to click K2 to select it (not edit), verify state, then retype the formula.","plan":"Click K2 once to select it, inspect the formula bar.","action":{"type":"click","x":1038,"y":180}}

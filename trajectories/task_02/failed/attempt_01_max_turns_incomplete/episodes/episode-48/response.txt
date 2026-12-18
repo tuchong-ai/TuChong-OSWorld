@@ -1,0 +1,11 @@
+Replace field now correctly shows "Severity 1". Clicking Replace All.
+
+{
+  "analysis": "Find = {{SEVERITY}}, Replace = Severity 1.",
+  "plan": "Click Replace All.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

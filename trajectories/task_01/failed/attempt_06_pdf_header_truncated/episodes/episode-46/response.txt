@@ -1,0 +1,1 @@
+{"analysis":"Duplicate and Amount columns filled. Now need to create Reconciliation sheet.","plan":"Open Sheet menu to insert a new sheet.","action":{"type":"click","x":211,"y":45,"button":"left"}}

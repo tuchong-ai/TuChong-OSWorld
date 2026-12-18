@@ -1,0 +1,1 @@
+{"analysis":"The new SUMPRODUCT formula was typed into K2. Need to commit it and verify results differ (row 4 should now be YES).","plan":"Press Enter to commit, then check the visible values in column K.","action":{"type":"keypress","keys":["Return"]}}

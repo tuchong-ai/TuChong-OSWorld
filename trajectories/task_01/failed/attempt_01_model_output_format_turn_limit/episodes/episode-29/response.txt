@@ -1,0 +1,9 @@
+The Tools menu is open. I'll hover over Macros to expand the submenu.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">291</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">492</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜>

@@ -1,0 +1,3 @@
+A4 selected. Enter Finance.
+
+{"action":{"type":"type","text":"Finance"},"analysis":"A4 selected.","plan":"Enter Finance then Sales."}

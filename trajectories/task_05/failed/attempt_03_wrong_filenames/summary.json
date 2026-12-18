@@ -1,0 +1,45 @@
+{
+  "task_id": "task_05",
+  "record_type": "failure",
+  "failure_class": "model_capability",
+  "failure_subtype": "wrong_filename_or_extension",
+  "failure_label": "attempt_03_wrong_filenames",
+  "failure_description": "The model inserted extra underscores in invoice/contract filenames instead of removing spaces as required by the policy; 16/21 checks passed.",
+  "model": "anthropic/deepseek-v4.1-flash",
+  "agent": "computer-1 v1.0.0",
+  "reward": 0.0,
+  "checks_passed": 16,
+  "checks_total": 21,
+  "goal_checks_passed": 15,
+  "goal_checks_total": 20,
+  "partial_score": 0.75,
+  "early_termination_reason": "task_complete",
+  "trajectory_steps": 157,
+  "screenshot_count": 147,
+  "episode_log_count": 156,
+  "trajectory_sha256": "85d560e0c441e58c1e0fbd25fa35501ffaff1b12b997c160bbc432b6d386020a",
+  "failed_checks_preview": [
+    {
+      "name": "triage_exact_file_set",
+      "detail": "missing=['Contracts/CONTRACT_BLUEHARBORLLC_2025-11-01.pdf', 'Invoices/INVOICE_NORTHWINDPAPER_2025-10-04.pdf'] extra=['Contracts/CONTRACT_BLUE_HARBOR_LLC_2025-11-01.pdf', 'Invoices/INVOICE_NORTHWIND_PAPER_2025-10-04.pdf']"
+    },
+    {
+      "name": "invoice_pdf_valid_content",
+      "detail": "cannot parse invoice PDF: [Errno 2] No such file or directory: '/home/oai/Documents/Triage/Invoices/INVOICE_NORTHWINDPAPER_2025-10-04.pdf'"
+    },
+    {
+      "name": "contract_pdf_valid_content",
+      "detail": "cannot parse contract PDF: [Errno 2] No such file or directory: '/home/oai/Documents/Triage/Contracts/CONTRACT_BLUEHARBORLLC_2025-11-01.pdf'"
+    },
+    {
+      "name": "duplicate_bytes_equal_invoice",
+      "detail": "Duplicates/invoice_draft.pdf must equal the kept invoice bytes"
+    },
+    {
+      "name": "csv_rows_exact_sorted",
+      "detail": "actual=[['a_invoice_scan.pdf', 'Triage/Invoices/INVOICE_NORTHWIND_PAPER_2025-10-04.pdf', 'Invoices', 'moved'], ['invoice_draft.pdf', 'Triage/Duplicates/invoice_draft.pdf', 'Duplicates', 'duplicate_moved'], ['notes_client_call.txt', 'Triage/Reports/notes_client_call.txt', 'Reports', 'moved'], ['q4_metrics.md', 'Triage/Reports/q4_metrics.md', 'Reports', 'moved'], ['scan_contract.pdf', 'Triage/Contra"
+    }
+  ],
+  "started_at": "2026-12-18T06:42:31.113926Z",
+  "finished_at": "2026-12-18T06:52:38.525394Z"
+}

@@ -1,0 +1,8 @@
+The menu is still open. Let me hover precisely over the Macros item to trigger its submenu.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="mouse_move">
+<｜｜DSML｜｜ parameter name="x" string="false">300</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter name="y" string="false">483</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

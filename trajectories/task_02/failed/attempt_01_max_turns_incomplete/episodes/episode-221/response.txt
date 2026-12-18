@@ -1,0 +1,9 @@
+{
+  "analysis": "Find = {{DUE_DATE_1}}, Replace = 2025-11-14.",
+  "plan": "Click Replace All to apply the first due date.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

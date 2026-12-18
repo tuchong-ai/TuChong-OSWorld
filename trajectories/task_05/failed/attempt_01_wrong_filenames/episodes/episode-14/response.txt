@@ -1,0 +1,8 @@
+{
+  "analysis": "The New Folder dialog is open in Triage.",
+  "plan": "Type 'Invoices' and create the folder.",
+  "action": {
+    "type": "type",
+    "text": "Invoices"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "analysis": "The Window menu opened accidentally. I'll close it and continue with Find & Replace, which is reliable.",
+  "plan": "Press Escape, then use Ctrl+H to continue replacing placeholders one by one.",
+  "action": {
+    "type": "keypress",
+    "keys": ["escape"]
+  }
+}

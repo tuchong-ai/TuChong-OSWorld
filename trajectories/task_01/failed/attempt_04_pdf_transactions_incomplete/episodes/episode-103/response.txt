@@ -1,0 +1,10 @@
+The Insert menu is open with Image highlighted. I'll move down to Chart and press Enter.
+
+{
+  "analysis": "Insert menu open, Image is first item highlighted. Chart... is directly below.",
+  "plan": "Press Down once to highlight Chart..., then Enter to open it.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Down", "Return"]
+  }
+}

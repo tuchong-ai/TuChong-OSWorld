@@ -1,0 +1,8 @@
+{
+  "analysis": "A2 is selected. I will use keyboard navigation to reach J1 without relying on the Name Box.",
+  "plan": "Press Ctrl+Home to go to A1, then move right to J1 and enter the Amount (USD) header.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "home"]
+  }
+}

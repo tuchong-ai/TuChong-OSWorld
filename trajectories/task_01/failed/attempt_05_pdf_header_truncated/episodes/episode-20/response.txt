@@ -1,0 +1,1 @@
+{"analysis":"K2 formula shown correct in formula bar; committing it now.","plan":"Press Enter, then select J2:K13 and fill down with Ctrl+D.","action":{"type":"keypress","keys":["Return"]}}

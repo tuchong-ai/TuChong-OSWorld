@@ -1,0 +1,1 @@
+{"analysis":"The Reports folder path is entered in the location bar with the three report files still cut.","plan":"Open Reports, paste the three reports, then handle the two media images.","action":{"type":"keypress","keys":["Return"]}}

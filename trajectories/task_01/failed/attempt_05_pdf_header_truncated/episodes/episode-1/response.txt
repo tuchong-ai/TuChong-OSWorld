@@ -1,0 +1,1 @@
+{"analysis":"Still on Transactions sheet; the sheet tab click may not have registered. I'll click directly on the FX Rates tab at the bottom.","plan":"Click the FX Rates tab to view exchange rates.","action":{"type":"click","x":257,"y":747}}

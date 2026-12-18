@@ -1,0 +1,8 @@
+{
+  "analysis": "A1 is selected. I'll enter column A vertically using newline characters, which should act as Enter.",
+  "plan": "Type headers and department names separated by newlines starting at A1.",
+  "action": {
+    "type": "type",
+    "text": "Department\nEngineering\nFacilities\nFinance\nSales\nTOTAL"
+  }
+}

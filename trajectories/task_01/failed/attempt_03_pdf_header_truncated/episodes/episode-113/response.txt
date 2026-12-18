@@ -1,0 +1,1 @@
+{"analysis":"Name Box contains B2:B5, the range to fill from the B2 formula.","plan":"Press Enter to select the range, then Ctrl+D to fill the formula down.","action":{"type":"keypress","keys":["enter"]}}

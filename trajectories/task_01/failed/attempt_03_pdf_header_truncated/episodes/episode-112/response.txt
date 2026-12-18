@@ -1,0 +1,1 @@
+{"analysis":"Name Box is focused with B4, and Ctrl+A may not have selected its text.","plan":"Type B2:B5 and press Enter to select the fill range.","action":{"type":"type","text":"B2:B5"}}

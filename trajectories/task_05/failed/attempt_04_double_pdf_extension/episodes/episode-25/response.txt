@@ -1,0 +1,3 @@
+Ctrl+A didn't visibly select. Let me triple-click to select all text in the field.
+
+{"analysis": "Field still shows concatenated text. Try triple-click to select all text.", "plan": "Triple-click the location bar to select all, then type correct path.", "action": {"type": "triple_click", "x": 458, "y": 70}}

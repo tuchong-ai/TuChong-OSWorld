@@ -1,0 +1,3 @@
+Data got cleared. I'll rebuild the table from A1.
+
+{"analysis":"Reconciliation data wiped. Rebuild headers and departments starting at A1.","plan":"Type Department in A1, Approved USD in B1, then departments A2:A5, TOTAL A6, and SUMIFS formulas.","action":{"type":"type","text":"Department"}}

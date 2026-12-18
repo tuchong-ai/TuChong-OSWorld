@@ -1,0 +1,1 @@
+{"analysis": "The Tools menu is open. The Macros item with a submenu arrow is at y=492. I'll hover to expand it.", "plan": "Click/hover on Macros to open its submenu, then select Basic Macros.", "action": {"type": "click", "x": 291, "y": 492}}

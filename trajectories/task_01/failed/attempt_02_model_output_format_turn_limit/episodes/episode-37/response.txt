@@ -1,0 +1,1 @@
+{"analysis":"All Amount (USD) values are filled. K2 is selected for the Duplicate? formula.","plan":"Enter a COUNTIFS formula checking for same Vendor and Invoice on an earlier date, then fill down to K13.","action":{"type":"type","text":"=IF(COUNTIFS($C$2:C2,C2,$E$2:E2,E2,$B$2:B2,\"<\"&B2)>0,\"YES\",\"NO\")"}}

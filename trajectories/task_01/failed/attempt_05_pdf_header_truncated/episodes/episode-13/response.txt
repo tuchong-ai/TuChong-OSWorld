@@ -1,0 +1,1 @@
+{"analysis":"J1 is selected. I'll type the two headers and the row-2 formulas.","plan":"Type Amount (USD), Tab, Duplicate?, then Enter; then use Name Box navigation via keyboard to J2 using Ctrl+Home and right arrows, or type formulas into J2 and K2 directly.","action":{"type":"type","text":"Amount (USD)\tDuplicate?"}}

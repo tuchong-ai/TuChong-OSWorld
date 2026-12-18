@@ -1,0 +1,3 @@
+In Contracts folder now. Paste the contract.
+
+{"analysis": "In Contracts folder (empty). Paste the cut contract.", "plan": "Ctrl+V to paste.", "action": {"type": "keypress", "keys": ["ctrl", "v"]}}

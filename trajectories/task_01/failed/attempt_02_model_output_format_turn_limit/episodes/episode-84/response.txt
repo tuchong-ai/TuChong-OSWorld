@@ -1,0 +1,8 @@
+The date comparison likely fails because dates are real date values. I'll replace with a SUMPRODUCT formula that handles both text and dates. Select K2:K13 first.
+
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">1038</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">180</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

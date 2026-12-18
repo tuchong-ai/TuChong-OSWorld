@@ -1,0 +1,1 @@
+{"analysis":"B4 is selected; use keyboard navigation to reach A1 then B1 reliably.","plan":"Press Ctrl+Home to go to A1, then Right to B1 and enter the header.","action":{"type":"keypress","keys":["ctrl","home"]}}

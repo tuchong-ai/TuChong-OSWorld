@@ -1,0 +1,11 @@
+Find = OWNER_2. Updating Replace field with Daniel Okafor.
+
+{
+  "analysis": "Find = {{OWNER_2}}, Replace = old EVENT_2 text.",
+  "plan": "Triple-click Replace field to select its content.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 320
+  }
+}

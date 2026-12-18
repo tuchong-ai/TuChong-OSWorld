@@ -1,0 +1,3 @@
+Format is now .zip. Now change the filename to "2025-Q4-reports". The base name "Reports" is selected. Let me select all and retype.
+
+{"analysis": "Format now .zip. Filename field has 'Reports' selected. Set to 2025-Q4-reports.", "plan": "Select all in filename field and type 2025-Q4-reports.", "action": {"type": "keypress", "keys": ["ctrl", "a"]}}

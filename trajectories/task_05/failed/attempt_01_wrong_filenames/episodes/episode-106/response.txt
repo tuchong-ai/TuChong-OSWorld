@@ -1,0 +1,8 @@
+{
+  "analysis": "Both images are now filed in Triage/Media. The Inbox should be empty. Let me verify.",
+  "plan": "Navigate to the Inbox to confirm it is empty.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "l"]
+  }
+}

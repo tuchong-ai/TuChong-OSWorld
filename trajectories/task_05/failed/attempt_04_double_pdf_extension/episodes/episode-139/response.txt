@@ -1,0 +1,3 @@
+Files cut. Navigate to Media folder.
+
+{"analysis": "Media files cut. Navigate to Media folder to paste.", "plan": "Ctrl+L, type Media path, Enter, paste.", "action": {"type": "keypress", "keys": ["ctrl", "l"]}}

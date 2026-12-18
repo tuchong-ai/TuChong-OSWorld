@@ -1,0 +1,8 @@
+{
+  "analysis": "Contracts, Invoices, and Reports folders exist. Need to create Media and Duplicates.",
+  "plan": "Create the Media folder with Ctrl+Shift+N.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "shift", "n"]
+  }
+}

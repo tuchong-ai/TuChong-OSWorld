@@ -1,0 +1,8 @@
+{
+  "analysis": "Inbox path typed.",
+  "plan": "Press Enter to navigate to the Inbox and verify it's empty.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

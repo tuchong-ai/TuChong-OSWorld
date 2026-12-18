@@ -1,0 +1,9 @@
+{
+  "analysis": "'After current sheet' is selected. Now set the sheet name to Reconciliation.",
+  "plan": "Triple-click the Name field to select Sheet3, type Reconciliation, then click OK.",
+  "action": {
+    "type": "triple_click",
+    "x": 553,
+    "y": 366
+  }
+}

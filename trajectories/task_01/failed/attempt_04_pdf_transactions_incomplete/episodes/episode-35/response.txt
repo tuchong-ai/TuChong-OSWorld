@@ -1,0 +1,9 @@
+{
+  "analysis": "Filename is set to Vendor_Ledger_Reviewed with xlsx file type in Documents.",
+  "plan": "Click Save and confirm the format dialog if prompted.",
+  "action": {
+    "type": "click",
+    "x": 926,
+    "y": 442
+  }
+}

@@ -1,0 +1,1 @@
+{"analysis":"K2 selected. Extending selection to K13.","plan":"Shift-click K13 then Ctrl+D to fill down.","action":{"type":"click","x":654,"y":383,"button":"left","modifier":"shift"}}

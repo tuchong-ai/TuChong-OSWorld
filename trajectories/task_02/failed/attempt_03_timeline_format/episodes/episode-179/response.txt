@@ -1,0 +1,9 @@
+{
+  "analysis": "The Export As submenu is open with Export Directly as PDF available.",
+  "plan": "Click Export Directly as PDF and save it with the required filename.",
+  "action": {
+    "type": "click",
+    "x": 255,
+    "y": 369
+  }
+}

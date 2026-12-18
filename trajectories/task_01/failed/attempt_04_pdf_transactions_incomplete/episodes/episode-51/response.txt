@@ -1,0 +1,11 @@
+The Save As dialog is closed and we're back in Vendor_Ledger_Reviewed.xlsx. Now I'll create the Reconciliation sheet.
+
+{
+  "analysis": "Transactions sheet is complete and saved as Vendor_Ledger_Reviewed.xlsx. Next, create the Reconciliation sheet with department totals.",
+  "plan": "Right-click a sheet tab to insert a new sheet named Reconciliation.",
+  "action": {
+    "type": "right_click",
+    "x": 253,
+    "y": 776
+  }
+}

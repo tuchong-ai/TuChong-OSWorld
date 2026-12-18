@@ -1,0 +1,8 @@
+{
+  "analysis": "The policy excerpt confirms Severity 1 due to 1,840 failed checkouts and ~EUR 46,000 impact. I now need to inspect and fill the template. A terminal-based document edit will be more reliable than editing many placeholders manually.",
+  "plan": "Open a terminal using the run-command dialog and use python-docx/LibreOffice to complete and export the postmortem.",
+  "action": {
+    "type": "keypress",
+    "keys": ["alt", "f2"]
+  }
+}

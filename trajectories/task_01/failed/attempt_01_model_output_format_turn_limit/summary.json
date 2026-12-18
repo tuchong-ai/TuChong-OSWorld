@@ -1,0 +1,57 @@
+{
+  "task_id": "task_01",
+  "record_type": "failure",
+  "failure_class": "model_capability",
+  "failure_subtype": "model_output_format",
+  "failure_label": "attempt_01_model_output_format_turn_limit",
+  "failure_description": "The model repeatedly returned non-JSON tool markup and did not finish the workbook/PDF within the turn budget; 3/87 checks passed.",
+  "model": "anthropic/deepseek-v4.1-flash",
+  "agent": "computer-1 v1.0.0",
+  "reward": 0.0,
+  "checks_passed": 3,
+  "checks_total": 87,
+  "goal_checks_passed": 0,
+  "goal_checks_total": 84,
+  "partial_score": 0.0,
+  "early_termination_reason": "max_turns_reached",
+  "trajectory_steps": 241,
+  "screenshot_count": 76,
+  "episode_log_count": 240,
+  "trajectory_sha256": "cfa8c55fbe1f75b0c445b8fde842b9e6999f510c764116d26db752411005c7fb",
+  "failed_checks_preview": [
+    {
+      "name": "reviewed_xlsx_exists",
+      "detail": "missing /home/oai/Documents/Vendor_Ledger_Reviewed.xlsx"
+    },
+    {
+      "name": "reviewed_xlsx_valid",
+      "detail": "not evaluated (missing artifact or section)"
+    },
+    {
+      "name": "sheet_Transactions",
+      "detail": "not evaluated (missing artifact or section)"
+    },
+    {
+      "name": "sheet_Reconciliation",
+      "detail": "not evaluated (missing artifact or section)"
+    },
+    {
+      "name": "sheet_FX_Rates",
+      "detail": "not evaluated (missing artifact or section)"
+    },
+    {
+      "name": "fx_rates_unchanged",
+      "detail": "not evaluated (missing artifact or section)"
+    },
+    {
+      "name": "header_J_Amount_USD",
+      "detail": "not evaluated (missing artifact or section)"
+    },
+    {
+      "name": "header_K_Duplicate",
+      "detail": "not evaluated (missing artifact or section)"
+    }
+  ],
+  "started_at": "2026-12-18T03:36:48.787747Z",
+  "finished_at": "2026-12-18T04:03:19.023172Z"
+}

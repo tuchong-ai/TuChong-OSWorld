@@ -1,0 +1,7 @@
+The formula bar looks empty, suggesting K2 lost its formula. I'll retype the Duplicate? formula directly.
+
+<｜DSML｜｜ invoke name="type">
+<｜DSML｜｜ parameter name="text" string="true">=IF(COUNTIFS($C$2:C2,C2,$E$2:E2,E2,$B$2:B2,"<"&B2)>0,"YES","NO")</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

@@ -1,0 +1,8 @@
+{
+  "analysis": "The document has a stray leading 'h' in the title. The cursor is positioned just after it.",
+  "plan": "Press Backspace once to remove the stray 'h', then proceed with filling fields.",
+  "action": {
+    "type": "keypress",
+    "keys": ["BackSpace"]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "analysis": "The Writer window remains focused. Using a terminal will make it easier to inspect the source files and template reliably.",
+  "plan": "Open a terminal, list Documents/Incident_Review, then read the notes and policy excerpts.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "alt", "t"]
+  }
+}

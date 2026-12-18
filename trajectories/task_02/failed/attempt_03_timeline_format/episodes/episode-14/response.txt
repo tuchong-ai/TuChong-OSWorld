@@ -1,0 +1,8 @@
+{
+  "analysis": "Raw notes provide incident facts and agreed follow-ups. Next I need to inspect the full template structure and placeholders before filling it.",
+  "plan": "Close the raw notes text document and return to the template in LibreOffice Writer.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "w"]
+  }
+}

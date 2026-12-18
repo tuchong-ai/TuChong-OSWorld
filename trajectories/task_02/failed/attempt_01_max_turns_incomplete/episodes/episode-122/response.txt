@@ -1,0 +1,11 @@
+EVENT_2 filled. Next OWNER_2 = Daniel Okafor.
+
+{
+  "analysis": "EVENT_2 replaced. Next: {{OWNER_2}} = Daniel Okafor.",
+  "plan": "Select Find field and type the OWNER_2 placeholder.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 249
+  }
+}

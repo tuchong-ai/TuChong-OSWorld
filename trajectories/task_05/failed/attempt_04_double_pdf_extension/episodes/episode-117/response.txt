@@ -1,0 +1,3 @@
+In Reports folder. Paste the 3 report files.
+
+{"analysis": "In Reports folder (empty). Paste the 3 cut report files.", "plan": "Ctrl+V to paste.", "action": {"type": "keypress", "keys": ["ctrl", "v"]}}

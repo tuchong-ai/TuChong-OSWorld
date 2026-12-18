@@ -1,0 +1,11 @@
+The click keeps selecting Sparkline. I'll close and use keyboard navigation in the menu instead.
+
+{
+  "analysis": "The Sparkline dialog opened again. Menu item clicks are misaligning. I'll close and navigate the menu with arrow keys.",
+  "plan": "Close dialog, open Insert menu with Alt+I, press Down to highlight Chart, then Enter.",
+  "action": {
+    "type": "click",
+    "x": 754,
+    "y": 624
+  }
+}

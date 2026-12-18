@@ -1,0 +1,11 @@
+The format is now .zip and filename is 2025-Q4-reports. I'll click Create.
+
+{
+  "analysis": "Compress dialog ready with name 2025-Q4-reports, format .zip, location Reports.",
+  "plan": "Click Create to build the archive.",
+  "action": {
+    "type": "click",
+    "x": 811,
+    "y": 497
+  }
+}

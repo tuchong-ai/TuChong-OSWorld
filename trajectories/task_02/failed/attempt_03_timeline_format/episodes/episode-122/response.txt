@@ -1,0 +1,8 @@
+{
+  "analysis": "A new blank LibreOffice Writer document is open, which can be used to create the final postmortem cleanly. I will enter the complete report with all required sections and noplaceholders.",
+  "plan": "Type the title and body in separate paragraphs using Enter between sections, then save as Postmortem_INC-2291.docx and export to PDF.",
+  "action": {
+    "type": "type",
+    "text": "Incident Postmortem: INC-2291 - Checkout API Configuration Outage"
+  }
+}

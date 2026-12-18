@@ -1,0 +1,8 @@
+{
+  "analysis": "K2:K13 is selected. Fill the duplicate formula down.",
+  "plan": "Press Ctrl+D to populate K3:K13.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "d"]
+  }
+}

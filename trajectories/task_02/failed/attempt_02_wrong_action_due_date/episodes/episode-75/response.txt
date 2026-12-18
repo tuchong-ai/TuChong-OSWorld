@@ -1,0 +1,8 @@
+{
+  "analysis": "The incorrect appended text has been removed, leaving a clean new paragraph after Failed checkouts.",
+  "plan": "Type the estimated impact line, then add the Timeline section.",
+  "action": {
+    "type": "type",
+    "text": "Estimated impact: Approximately EUR 46,000 in delayed orders"
+  }
+}

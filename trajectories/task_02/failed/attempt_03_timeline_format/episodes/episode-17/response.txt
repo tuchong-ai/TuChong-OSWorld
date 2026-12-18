@@ -1,0 +1,10 @@
+{
+  "analysis": "The template has sections through root cause and action items. I need to see the remaining action item placeholders.",
+  "plan": "Scroll further down to inspect the full action items section.",
+  "action": {
+    "type": "scroll",
+    "x": 1280,
+    "y": 600,
+    "scroll_y": 400
+  }
+}

@@ -1,0 +1,9 @@
+The Tools menu is open. I'll move the mouse to the Macros item to expand its submenu.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="mouse_move">
+<｜｜DSML｜｜ parameter name="x" string="false">400</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter name="y" string="false">492</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜>

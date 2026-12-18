@@ -1,0 +1,1 @@
+{"analysis":"Range J2:K13 selected. Fill down with Ctrl+D.","plan":"Ctrl+D to fill formulas down.","action":{"type":"keypress","keys":["ctrl","d"]}}

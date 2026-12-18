@@ -1,0 +1,10 @@
+The Replace field now shows a text cursor. I'll type the value with careful JSON escaping.
+
+{
+  "analysis": "Text cursor is visible inside the Replace field, indicating it is focused.",
+  "plan": "Type '1,840' into the Replace field and then click Replace All.",
+  "action": {
+    "type": "type",
+    "text": "1,840"
+  }
+}

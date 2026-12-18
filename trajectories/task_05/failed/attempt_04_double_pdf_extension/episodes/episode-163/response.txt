@@ -1,0 +1,3 @@
+Row 2 is correct. Now add the remaining rows.
+
+{"analysis": "Header and row 1 done. Add remaining rows with Enter between each.", "plan": "Press Enter, then type invoice_draft.pdf row.", "action": {"type": "keypress", "keys": ["Return"]}}

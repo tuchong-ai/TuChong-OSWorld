@@ -1,0 +1,1 @@
+{"analysis":"Zoom shows four title-bar controls: chevron, minimize dash, maximize square, and close. The minimize button is around x=1224, y=11.","plan":"Click the minimize dash to expose the desktop.","action":{"type":"click","x":1224,"y":11,"button":"left"}}

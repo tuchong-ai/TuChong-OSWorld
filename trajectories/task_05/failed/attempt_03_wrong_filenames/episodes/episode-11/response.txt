@@ -1,0 +1,9 @@
+{
+  "analysis": "The first PDF is an invoice from NORTHWIND PAPER dated 2025-10-04. I have recorded its classification and rename target.",
+  "plan": "Close this PDF and open invoice_draft.pdf to inspect its contents.",
+  "action": {
+    "type": "click",
+    "x": 752,
+    "y": 10
+  }
+}

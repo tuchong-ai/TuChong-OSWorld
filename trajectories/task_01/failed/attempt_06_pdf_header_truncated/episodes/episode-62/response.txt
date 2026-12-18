@@ -1,0 +1,1 @@
+{"analysis":"Zoom shows tab bar: Transactions tab around x~180, FX Rates ~270, at y around 760.","plan":"Right-click on the Transactions tab to open sheet context menu with Insert Sheet.","action":{"type":"right_click","x":180,"y":760,"button":"right"}}

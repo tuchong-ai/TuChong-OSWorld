@@ -1,0 +1,8 @@
+{
+  "analysis": "The title, Executive Summary heading, and summary body are entered. I will continue adding Section 2 as separate paragraphs.",
+  "plan": "Insert two paragraph breaks, type the Severity and Impact heading, then fill its values.",
+  "action": {
+    "type": "keypress",
+    "keys": ["enter", "enter"]
+  }
+}

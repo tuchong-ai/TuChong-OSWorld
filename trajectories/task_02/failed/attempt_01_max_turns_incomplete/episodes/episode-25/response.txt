@@ -1,0 +1,10 @@
+Short title replaced. Next: {{EXECUTIVE_SUMMARY}}.
+
+{
+  "analysis": "Short title replaced (1 replacement). Next placeholder is {{EXECUTIVE_SUMMARY}}.",
+  "plan": "Select the Find field content and type the new placeholder.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "a"]
+  }
+}

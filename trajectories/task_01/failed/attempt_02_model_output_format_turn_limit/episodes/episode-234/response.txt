@@ -1,0 +1,1 @@
+{"analysis":"Shift+F11 opened Save As Template, not insert sheet. I'll cancel this dialog and use the Sheet menu's Insert Sheet option instead.","plan":"Cancel the dialog, then use Sheet menu > Insert Sheet.","action":{"type":"click","x":509,"y":488}}

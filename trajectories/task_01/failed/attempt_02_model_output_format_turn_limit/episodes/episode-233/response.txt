@@ -1,0 +1,7 @@
+A "Save As Template" dialog appeared unexpectedly. I'll cancel it.
+
+<|DSML|invoke name="click">
+<|DSML|parameter name="x">510</|DSML|parameter>
+<|DSML|parameter name="y">488</|DSML|parameter>
+</|DSML|invoke>
+</|DSML|calls>

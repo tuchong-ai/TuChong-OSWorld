@@ -1,0 +1,1 @@
+{"analysis": "I overscrolled to column AL area. Need to return to A1.", "plan": "Press Ctrl+Home to return to cell A1.", "action": {"type": "keypress", "keys": ["ctrl", "Home"]}}

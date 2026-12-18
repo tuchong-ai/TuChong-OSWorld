@@ -1,0 +1,11 @@
+Filename is set. Clicking Create.
+
+{
+  "analysis": "Filename field shows triage_report.csv.",
+  "plan": "Click Create to create the file.",
+  "action": {
+    "type": "click",
+    "x": 746,
+    "y": 485
+  }
+}

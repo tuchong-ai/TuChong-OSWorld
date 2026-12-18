@@ -1,0 +1,9 @@
+{
+  "analysis": "Find & Replace is open and the remaining placeholder count is high. The Organize Macros dialog can provide access to the Basic IDE for an automated bulk fill.",
+  "plan": "Close Find & Replace, open Tools > Macros > Organize Macros, and choose Basic.",
+  "action": {
+    "type": "click",
+    "x": 875,
+    "y": 535
+  }
+}

@@ -1,0 +1,11 @@
+The File menu is open. I'll choose "Export as PDF...".
+
+{
+  "analysis": "File menu is open showing Export as PDF... option.",
+  "plan": "Click Export as PDF..., then set filename to Vendor_Ledger_Reviewed.pdf in Documents.",
+  "action": {
+    "type": "click",
+    "x": 71,
+    "y": 350
+  }
+}

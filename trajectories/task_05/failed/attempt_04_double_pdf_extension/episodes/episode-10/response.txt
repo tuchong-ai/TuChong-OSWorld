@@ -1,0 +1,3 @@
+Both invoices are 1836 bytes - identical. Now open scan_contract.pdf.
+
+{"analysis": "Both invoice PDFs are 1836 bytes (identical). Now inspect scan_contract.pdf.", "plan": "Double-click scan_contract.pdf.", "action": {"type": "double_click", "x": 798, "y": 143}}

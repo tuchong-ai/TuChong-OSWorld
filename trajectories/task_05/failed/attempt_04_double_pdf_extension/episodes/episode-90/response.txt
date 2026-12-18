@@ -1,0 +1,3 @@
+Location bar is active. Select all and type Inbox path.
+
+{"analysis": "Location bar active. Navigate back to Inbox.", "plan": "Triple-click to select, type Inbox path, Enter.", "action": {"type": "triple_click", "x": 458, "y": 70}}

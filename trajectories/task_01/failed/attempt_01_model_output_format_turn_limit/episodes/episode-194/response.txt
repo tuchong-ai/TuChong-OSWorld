@@ -1,0 +1,7 @@
+The formula committed to J2 (shows 1200). Cursor is at J4 now. Let me move to J2 and fill down.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter="keys" string="false">["Up", "Up"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

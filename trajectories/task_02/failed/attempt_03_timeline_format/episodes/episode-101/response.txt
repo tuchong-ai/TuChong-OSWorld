@@ -1,0 +1,9 @@
+{
+  "analysis": "The Macros submenu is not expanding. Clicking directly on the Macros menu item should open it.",
+  "plan": "Click Macros, then select Organize Macros from the submenu.",
+  "action": {
+    "type": "click",
+    "x": 400,
+    "y": 475
+  }
+}

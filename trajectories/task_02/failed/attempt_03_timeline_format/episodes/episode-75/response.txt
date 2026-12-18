@@ -1,0 +1,9 @@
+{
+  "analysis": "Many placeholders remain. Find & Replace would require dozens of iterations; a terminal-based script can populate the DOCX and export PDF reliably.",
+  "plan": "Open the Activities overview, search for Terminal, and launch it.",
+  "action": {
+    "type": "click",
+    "x": 30,
+    "y": 11
+  }
+}

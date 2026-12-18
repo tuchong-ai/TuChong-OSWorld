@@ -1,0 +1,8 @@
+{
+  "analysis": "On empty line 6.",
+  "plan": "Type the scan_contract.pdf row.",
+  "action": {
+    "type": "type",
+    "text": "scan_contract.pdf,Triage/Contracts/CONTRACT_BLUE_HARBOR_LLC_2025-11-01.pdf,Contracts,moved"
+  }
+}

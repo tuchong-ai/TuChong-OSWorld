@@ -1,0 +1,12 @@
+B2 is selected with its formula. I'll extend the selection to B5 and fill down.
+
+{
+  "analysis": "B2 is selected with the SUMIFS formula showing 1235. Need to fill down to B5.",
+  "plan": "Shift-click B5 to select B2:B5, then press Ctrl+D.",
+  "action": {
+    "type": "click",
+    "x": 168,
+    "y": 233,
+    "modifier": "shift"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "analysis": "All required incident details, policy constraints, milestone times, root cause, and agreed action items are known. I will replace the entire template content with a completed postmortem, preserving the required sections and omitting the unagreed suggestion.",
+  "plan": "Select the full document and type the finalized report text in one action.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "a"]
+  }
+}

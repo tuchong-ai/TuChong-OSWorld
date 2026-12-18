@@ -1,0 +1,1 @@
+{"analysis":"The editor is still maximized; the previous title-bar click did not minimize it.","plan":"Use the window manager shortcut Alt+F9 to minimize the editor and expose the desktop.","action":{"type":"keypress","keys":["alt","f9"]}}

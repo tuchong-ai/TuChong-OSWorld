@@ -1,0 +1,1 @@
+{"analysis":"C1 selected for a diagnostic cross-sheet SUM test.","plan":"Type =SUM(Transactions.J2:J13) in C1 to verify cross-sheet references work.","action":{"type":"type","text":"=SUM(Transactions.J2:J13)"}}

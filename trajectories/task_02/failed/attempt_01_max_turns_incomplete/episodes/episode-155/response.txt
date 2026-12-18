@@ -1,0 +1,11 @@
+Find = OWNER_4. Updating the Replace field.
+
+{
+  "analysis": "Find = {{OWNER_4}}, Replace = EVENT_4 text (needs update to Lena Fischer).",
+  "plan": "Triple-click Replace field to select content, Delete to clear.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 320
+  }
+}

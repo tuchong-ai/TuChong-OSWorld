@@ -1,0 +1,1 @@
+{"analysis":"K2:K13 range is typed into the Name Box.","plan":"Confirm the range, then fill down the corrected formula from K2.","action":{"type":"keypress","keys":["enter"]}}

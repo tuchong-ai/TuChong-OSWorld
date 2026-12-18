@@ -1,0 +1,8 @@
+{
+  "analysis": "The filename field is selected in the Save As dialog.",
+  "plan": "Type the new filename and save.",
+  "action": {
+    "type": "type",
+    "text": "Vendor_Ledger_Reviewed"
+  }
+}

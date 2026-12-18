@@ -1,0 +1,8 @@
+{
+  "analysis": "Macros appear disabled in this LibreOffice build. Rather than dozens of Find & Replace operations, I will access the desktop to launch a terminal and use python-docx/LibreOffice CLI.",
+  "plan": "Close the Tools menu, minimize Writer, and look for a terminal or application launcher on the desktop.",
+  "action": {
+    "type": "keypress",
+    "keys": ["escape"]
+  }
+}

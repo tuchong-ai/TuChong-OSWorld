@@ -1,0 +1,10 @@
+The editor is empty. I'll type the header line first, then use Return and continue line by line.
+
+{
+  "analysis": "Editor cleared. Need to type line-by-line with Return keypresses.",
+  "plan": "Type the header line.",
+  "action": {
+    "type": "type",
+    "text": "source_filename,destination_relative_path,category,action"
+  }
+}

@@ -1,0 +1,10 @@
+The Replace field text is selected. Typing the time value.
+
+{
+  "analysis": "Replace field content is selected (highlighted).",
+  "plan": "Type '08:42' then click Replace All.",
+  "action": {
+    "type": "type",
+    "text": "08:42"
+  }
+}

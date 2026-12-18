@@ -1,0 +1,9 @@
+{
+  "analysis": "Find field now has the FAILED_CHECKOUTS placeholder; Replace field is empty.",
+  "plan": "Triple-click inside the Replace field text area, then verify focus via the next screenshot before typing.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 320
+  }
+}

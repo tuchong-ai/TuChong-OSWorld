@@ -1,0 +1,9 @@
+{
+  "analysis": "All files inspected and classified. Duplicate invoice PDFs identified: a_invoice_scan.pdf sorts first so it is kept; invoice_draft.pdf goes to Duplicates. Starting with renaming a_invoice_scan.pdf.",
+  "plan": "Select a_invoice_scan.pdf, press F2, type INVOICE_NORTHWIND_PAPER_2025-10-04.pdf, and confirm.",
+  "action": {
+    "type": "click",
+    "x": 239,
+    "y": 151
+  }
+}

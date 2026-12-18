@@ -1,0 +1,8 @@
+{
+  "analysis": "Duration is entered. Next is failed checkouts.",
+  "plan": "Press Enter and type Failed checkouts: 1,840.",
+  "action": {
+    "type": "keypress",
+    "keys": ["enter"]
+  }
+}

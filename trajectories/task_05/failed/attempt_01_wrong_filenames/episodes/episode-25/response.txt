@@ -1,0 +1,8 @@
+{
+  "analysis": "Four of five category folders now exist: Contracts, Invoices, Media, Reports.",
+  "plan": "Create the final Duplicates folder.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "shift", "n"]
+  }
+}

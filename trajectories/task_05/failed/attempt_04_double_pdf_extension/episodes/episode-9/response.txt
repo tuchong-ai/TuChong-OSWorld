@@ -1,0 +1,3 @@
+invoice_draft.pdf has identical content to a_invoice_scan.pdf — a duplicate. Let me close and check scan_contract.pdf.
+
+{"analysis": "invoice_draft.pdf identical content to a_invoice_scan.pdf. Both invoices from NORTHWIND PAPER 2025-10-04. Duplicate rule applies: a_invoice_scan.pdf sorts first, so it goes to Invoices (renamed); invoice_draft.pdf moves to Duplicates unchanged.", "plan": "Close PDF, open scan_contract.pdf to inspect.", "action": {"type": "click", "x": 776, "y": 777}}

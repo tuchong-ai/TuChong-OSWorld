@@ -1,0 +1,1 @@
+{"analysis":"The insert-sheet control is the black plus icon at approximately desktop x=104, y=786.","plan":"Click the plus icon precisely to insert a new sheet.","action":{"type":"click","x":104,"y":786,"button":"left"}}

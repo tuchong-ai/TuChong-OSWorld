@@ -1,0 +1,10 @@
+The type was inserted before the selection rather than overwriting it. I'll select all in the Replace field and retype.
+
+{
+  "analysis": "Replace field now shows 'Daniel Okafor ' plus the still-selected old text.",
+  "plan": "Select all in the Replace field with Ctrl+A, then retype 'Daniel Okafor'.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "a"]
+  }
+}

@@ -1,0 +1,3 @@
+A Sparkline dialog opened by mistake. Close it and click Chart.
+
+{"action":{"type":"click","x":755,"y":627,"button":"left"},"analysis":"Wrong dialog (Sparkline) opened. Close and choose Chart.","plan":"Close this dialog, reopen Insert menu, click Chart."}

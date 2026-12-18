@@ -1,0 +1,9 @@
+{
+  "analysis": "The dialog contains 'Invoices'.",
+  "plan": "Click Create.",
+  "action": {
+    "type": "click",
+    "x": 746,
+    "y": 484
+  }
+}

@@ -1,0 +1,6 @@
+<｜｜DSML｜｜invoke>
+<｜｜DSML｜｜parameter name="analysis">K4=YES, K5=NO are correct. Now I need to set K6, K8, K11, K12 to YES for the remaining duplicates.</｜｜DSML｜｜parameter>
+<｜｜DSML｜｜parameter name="plan">Click K6, type YES, press Enter; repeat for K8, K11, K12.</｜｜DSML｜｜parameter>
+<｜｜DSML｜｜parameter name="action">{"type":"click","x":1038,"y":261}</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+</｜｜DSML｜｜calls>

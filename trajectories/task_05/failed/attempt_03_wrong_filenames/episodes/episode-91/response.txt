@@ -1,0 +1,11 @@
+Inbox has 5 files left. I'll select the three report files together using Ctrl+click.
+
+{
+  "analysis": "Inbox has 3 report files (notes_client_call.txt, q4_metrics.md, vendor_quote.txt) and 2 media files (warehouse_door.jpg, whiteboard_photo.png).",
+  "plan": "Click notes_client_call.txt, then Ctrl+click q4_metrics.md and vendor_quote.txt to multi-select them.",
+  "action": {
+    "type": "click",
+    "x": 239,
+    "y": 143
+  }
+}

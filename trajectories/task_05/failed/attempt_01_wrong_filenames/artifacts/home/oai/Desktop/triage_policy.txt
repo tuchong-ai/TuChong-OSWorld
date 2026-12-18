@@ -1,0 +1,32 @@
+INBOX TRIAGE POLICY (rev 4)
+
+GOAL: File every item in ~/Inbox under ~/Documents/Triage and write a report.
+
+1. Create these folders under ~/Documents/Triage:
+   Invoices, Contracts, Reports, Media, Duplicates
+
+2. Classification (duplicate rule below takes precedence):
+   - PDF containing "INVOICE"  -> Invoices
+   - PDF containing "CONTRACT" -> Contracts
+   - .txt or .md files         -> Reports
+   - .png or .jpg images       -> Media
+
+3. Renaming (only for Invoices and Contracts; other categories keep original filename):
+   - Invoice:   INVOICE_<Vendor uppercase, no spaces>_<YYYY-MM-DD>.pdf
+                (date = invoice date; e.g. INVOICE_ACME_2025-01-31.pdf)
+   - Contract:  CONTRACT_<Counterparty uppercase, no spaces>_<YYYY-MM-DD>.pdf
+                (date = effective date)
+
+4. Duplicate rule: if two files have identical contents, keep the copy whose
+   filename sorts first alphabetically in its normal category, and move the other
+   copy (unchanged filename) to Duplicates.
+
+5. Archive rule: in Reports, create 2025-Q4-reports.zip containing all report
+   files at the root of the archive (no extra folder). Keep the report files too.
+
+6. Report: create ~/Desktop/triage_report.csv with UTF-8 text, header
+   source_filename,destination_relative_path,category,action
+   one row per file originally in ~/Inbox, sorted by source_filename.
+   destination_relative_path starts with Triage/ and is relative to ~/Documents.
+   category is the destination folder name (Invoices, Contracts, Reports, Media, or Duplicates).
+   action is "moved" for normal files and "duplicate_moved" for duplicate copies; duplicate copies have category Duplicates.

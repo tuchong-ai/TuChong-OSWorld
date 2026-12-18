@@ -1,0 +1,1 @@
+{"analysis":"K1 now contains 'Duplicate?' in edit mode. Confirm, then enter formula in K2.","plan":"Press Enter to confirm header, click K2, type the SUMPRODUCT duplicate-detection formula.","action":{"type":"keypress","keys":["Return"]}}

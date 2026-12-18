@@ -1,0 +1,1 @@
+{"analysis":"All three report files are selected in the Inbox.","plan":"Cut the selected reports, navigate to Triage/Reports, and paste them there unchanged.","action":{"type":"keypress","keys":["ctrl","x"]}}

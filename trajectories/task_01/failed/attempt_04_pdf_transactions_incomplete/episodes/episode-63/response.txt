@@ -1,0 +1,9 @@
+{
+  "analysis": "Row 1 is cleared. I'll enter column A values vertically using newline-separated text starting at A1.",
+  "plan": "Click A1, then type the department names with newline separators so each lands in its own row.",
+  "action": {
+    "type": "click",
+    "x": 81,
+    "y": 155
+  }
+}

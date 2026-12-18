@@ -1,0 +1,1 @@
+{"analysis":"Insert Sheet dialog remains open with name Reconciliation and After current sheet selected.","plan":"Press Enter to accept the dialog.","action":{"type":"keypress","keys":["enter"]}}

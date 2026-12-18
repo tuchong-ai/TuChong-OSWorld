@@ -1,0 +1,3 @@
+Export button clicks aren't registering. Let me press Enter as it may be the default action.
+
+{"action":{"type":"keypress","keys":["Return"]},"analysis":"PDF Options dialog with Export button not responding to clicks.","plan":"Press Enter to activate default button."}

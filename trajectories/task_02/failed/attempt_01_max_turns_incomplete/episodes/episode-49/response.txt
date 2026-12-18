@@ -1,0 +1,11 @@
+Severity replaced. Next: Duration.
+
+{
+  "analysis": "Severity replaced. Next {{DURATION}} = 28 minutes (08:42 to 09:10).",
+  "plan": "Select Find field and type {{DURATION}}.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 249
+  }
+}

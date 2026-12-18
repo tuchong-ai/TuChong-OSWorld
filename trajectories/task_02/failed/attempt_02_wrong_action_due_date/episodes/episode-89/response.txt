@@ -1,0 +1,8 @@
+{
+  "analysis": "The five timeline milestones are complete and the cursor is on a blank paragraph.",
+  "plan": "Type the Root Cause heading and category.",
+  "action": {
+    "type": "type",
+    "text": "4. Root Cause"
+  }
+}

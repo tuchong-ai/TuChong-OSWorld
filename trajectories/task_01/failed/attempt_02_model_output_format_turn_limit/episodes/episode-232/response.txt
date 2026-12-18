@@ -1,0 +1,3 @@
+The Sheet menu click isn't opening. I'll use Shift+F11 keyboard shortcut to insert a new sheet.
+
+{"action":{"type":"keypress","keys":["shift","F11"]},"analysis":"The menu clicks aren't registering reliably. Shift+F11 is the LibreOffice Calc shortcut to insert a new sheet.","plan":"Press Shift+F11 to insert a new sheet, then rename it to Reconciliation."}

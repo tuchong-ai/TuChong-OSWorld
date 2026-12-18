@@ -1,0 +1,1 @@
+{"analysis":"The Duplicates folder name is entered in the final Create New Folder dialog.","plan":"Create Duplicates, then move and rename the Inbox files into their category folders.","action":{"type":"click","x":746,"y":484,"button":"left"}}

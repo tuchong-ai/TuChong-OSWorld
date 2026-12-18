@@ -1,0 +1,7 @@
+Let me use Ctrl+Home to reliably reset to A1 as a single cell.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter name="keys" string="false">["ctrl", "Home"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

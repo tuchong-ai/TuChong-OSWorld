@@ -1,0 +1,8 @@
+{
+  "analysis": "scan_contract.pdf is selected.",
+  "plan": "Press F2 to rename it.",
+  "action": {
+    "type": "keypress",
+    "keys": ["F2"]
+  }
+}

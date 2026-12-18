@@ -1,0 +1,1 @@
+{"analysis":"Sales is in A5 and being edited. Need finish the TOTAL row, then enter approved USD summary formulas.","plan":"Commit Sales, type TOTAL in A6, then navigate to B2 via Ctrl+Home and keyboard arrows.","action":{"type":"keypress","keys":["enter"]}}

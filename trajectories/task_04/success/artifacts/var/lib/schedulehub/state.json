@@ -1,0 +1,212 @@
+{
+  "events": [
+    {
+      "attendees": [
+        "amara"
+      ],
+      "date": "2026-02-09",
+      "duration_minutes": 90,
+      "end": "15:30",
+      "id": "EVT-101",
+      "room": "",
+      "start": "14:00",
+      "title": "Quarterly planning",
+      "video_link": ""
+    },
+    {
+      "attendees": [
+        "priya"
+      ],
+      "date": "2026-02-09",
+      "duration_minutes": 90,
+      "end": "16:00",
+      "id": "EVT-102",
+      "room": "",
+      "start": "14:30",
+      "title": "Budget review",
+      "video_link": ""
+    },
+    {
+      "attendees": [
+        "ben"
+      ],
+      "date": "2026-02-10",
+      "duration_minutes": 60,
+      "end": "15:00",
+      "id": "EVT-103",
+      "room": "",
+      "start": "14:00",
+      "title": "Sales standup",
+      "video_link": ""
+    },
+    {
+      "attendees": [
+        "carla"
+      ],
+      "date": "2026-02-11",
+      "duration_minutes": 480,
+      "end": "20:00",
+      "id": "EVT-104",
+      "room": "",
+      "start": "12:00",
+      "title": "Customer offsite",
+      "video_link": ""
+    },
+    {
+      "attendees": [
+        "priya"
+      ],
+      "date": "2026-02-12",
+      "duration_minutes": 90,
+      "end": "15:30",
+      "id": "EVT-105",
+      "room": "",
+      "start": "14:00",
+      "title": "Audit committee",
+      "video_link": ""
+    },
+    {
+      "attendees": [],
+      "date": "2026-02-13",
+      "duration_minutes": 90,
+      "end": "15:00",
+      "id": "EVT-106",
+      "room": "Mariner",
+      "start": "13:30",
+      "title": "Vendor review",
+      "video_link": ""
+    },
+    {
+      "attendees": [
+        "amara",
+        "ben",
+        "carla",
+        "priya"
+      ],
+      "date": "2026-02-13",
+      "duration_minutes": 90,
+      "end": "15:30",
+      "id": "EVT-201",
+      "room": "Atlas",
+      "start": "14:00",
+      "title": "Q1 Launch Readiness Workshop",
+      "video_link": "https://meet.harbor.test/q1-launch"
+    }
+  ],
+  "invitations": [
+    {
+      "email": "amara.okafor@example.com",
+      "event_id": "EVT-201",
+      "id": "INV-301",
+      "person_id": "amara",
+      "status": "Sent"
+    },
+    {
+      "email": "ben.sato@example.com",
+      "event_id": "EVT-201",
+      "id": "INV-302",
+      "person_id": "ben",
+      "status": "Sent"
+    },
+    {
+      "email": "carla.mendes@example.com",
+      "event_id": "EVT-201",
+      "id": "INV-303",
+      "person_id": "carla",
+      "status": "Sent"
+    },
+    {
+      "email": "priya.nair@example.com",
+      "event_id": "EVT-201",
+      "id": "INV-304",
+      "person_id": "priya",
+      "status": "Sent"
+    }
+  ],
+  "messages": [
+    {
+      "body": "On Fridays I have a hard stop at 15:30 UTC, so any meeting I attend must end by then.",
+      "from": "Amara Okafor",
+      "id": "MSG-201",
+      "subject": "Friday hard stop"
+    },
+    {
+      "body": "For the Q1 Launch Readiness Workshop, book a room that holds 5 people and has both a whiteboard and video conferencing. Include the video link https://meet.harbor.test/q1-launch in the calendar entry.",
+      "from": "Ops Team",
+      "id": "MSG-202",
+      "subject": "Workshop room and link"
+    },
+    {
+      "body": "I am in New York (UTC-5) and work 09:00-17:00 local time. I cannot start before 14:00 UTC.",
+      "from": "Ben Sato",
+      "id": "MSG-203",
+      "subject": "My working hours"
+    },
+    {
+      "body": "I will be at the customer offsite all day Wednesday, so please do not schedule the workshop then.",
+      "from": "Carla Mendes",
+      "id": "MSG-204",
+      "subject": "Wednesday offsite"
+    }
+  ],
+  "people": {
+    "amara": {
+      "city": "Berlin",
+      "email": "amara.okafor@example.com",
+      "name": "Amara Okafor",
+      "utc_offset": "UTC+1",
+      "work_local": "09:00-17:00"
+    },
+    "ben": {
+      "city": "New York",
+      "email": "ben.sato@example.com",
+      "name": "Ben Sato",
+      "utc_offset": "UTC-5",
+      "work_local": "09:00-17:00"
+    },
+    "carla": {
+      "city": "Sao Paulo",
+      "email": "carla.mendes@example.com",
+      "name": "Carla Mendes",
+      "utc_offset": "UTC-3",
+      "work_local": "09:00-17:00"
+    },
+    "priya": {
+      "city": "London",
+      "email": "priya.nair@example.com",
+      "name": "Priya Nair",
+      "utc_offset": "UTC+0",
+      "work_local": "09:00-17:00"
+    }
+  },
+  "rooms": {
+    "Atlas": {
+      "capacity": 10,
+      "equipment": [
+        "Video conferencing",
+        "Whiteboard"
+      ]
+    },
+    "Beacon": {
+      "capacity": 12,
+      "equipment": [
+        "Projector",
+        "Whiteboard"
+      ]
+    },
+    "Cove": {
+      "capacity": 4,
+      "equipment": [
+        "Video conferencing",
+        "Whiteboard"
+      ]
+    },
+    "Mariner": {
+      "capacity": 6,
+      "equipment": [
+        "Video conferencing",
+        "Whiteboard"
+      ]
+    }
+  }
+}

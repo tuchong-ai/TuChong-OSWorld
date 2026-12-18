@@ -1,0 +1,10 @@
+The Replace field is now empty. Typing the rollback event description.
+
+{
+  "analysis": "Replace field is clear.",
+  "plan": "Type the rollback event, then click Replace All.",
+  "action": {
+    "type": "type",
+    "text": "Daniel Okafor rolled back release cfg-4417"
+  }
+}

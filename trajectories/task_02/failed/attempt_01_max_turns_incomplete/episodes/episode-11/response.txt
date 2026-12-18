@@ -1,0 +1,9 @@
+{
+  "analysis": "Window menu is open, listing template.docx - LibreOffice Writer.",
+  "plan": "Click template.docx to switch to the template window.",
+  "action": {
+    "type": "click",
+    "x": 447,
+    "y": 99
+  }
+}

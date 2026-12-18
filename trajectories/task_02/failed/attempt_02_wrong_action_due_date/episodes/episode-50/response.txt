@@ -1,0 +1,8 @@
+{
+  "analysis": "The Tools menu is open. I will use keyboard navigation to reach the Macros submenu.",
+  "plan": "Press 'm' if it selects Macros, then Right to open the submenu.",
+  "action": {
+    "type": "keypress",
+    "keys": ["m"]
+  }
+}

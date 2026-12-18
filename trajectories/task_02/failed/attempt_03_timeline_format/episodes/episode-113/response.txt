@@ -1,0 +1,9 @@
+{
+  "analysis": "Find & Replace is ready with {{DURATION}} and 28 minutes.",
+  "plan": "Replace all duration placeholders, then set Find to {{FAILED_CHECKOUTS}} and replace with 1,840.",
+  "action": {
+    "type": "click",
+    "x": 849,
+    "y": 363
+  }
+}

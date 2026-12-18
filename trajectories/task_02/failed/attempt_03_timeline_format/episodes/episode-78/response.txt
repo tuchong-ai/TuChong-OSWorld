@@ -1,0 +1,9 @@
+{
+  "analysis": "The dialog remains open. I will fill the remaining placeholders systematically, starting with severity.",
+  "plan": "Select the Find field, enter {{SEVERITY}}, set Replace to Severity 1, and replace all.",
+  "action": {
+    "type": "click",
+    "x": 665,
+    "y": 249
+  }
+}

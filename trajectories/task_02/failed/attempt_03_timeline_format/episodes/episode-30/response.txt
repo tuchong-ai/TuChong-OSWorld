@@ -1,0 +1,8 @@
+{
+  "analysis": "The cursor is in a blank Text Body paragraph after the title.",
+  "plan": "Create the Executive Summary heading using the Heading 2 style.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "2"]
+  }
+}

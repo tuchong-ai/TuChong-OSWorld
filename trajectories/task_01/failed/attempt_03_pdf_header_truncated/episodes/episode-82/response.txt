@@ -1,0 +1,1 @@
+{"analysis":"Reconciliation sheet has been created and is active with A1 selected.","plan":"Enter the Department and Approved USD headers, then the alphabetized department list and SUMIFS totals.","action":{"type":"type","text":"Department"}}

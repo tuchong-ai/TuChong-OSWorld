@@ -1,0 +1,9 @@
+{
+  "analysis": "The File menu shortcut did not keep the menu open. I will click File directly and inspect the export options.",
+  "plan": "Click the File menu at the top-left, then look for Export As or Export as PDF.",
+  "action": {
+    "type": "click",
+    "x": 47,
+    "y": 43
+  }
+}

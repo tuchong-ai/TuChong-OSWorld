@@ -1,0 +1,8 @@
+The green checkmark is at approximately x=250, y=93. Let me click it.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter="x" string="false">248</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter="y" string="false">93</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

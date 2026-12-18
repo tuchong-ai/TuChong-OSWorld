@@ -1,0 +1,8 @@
+{
+  "analysis": "The Root Cause category is entered, and the cursor is on a blank paragraph in the clean final report.",
+  "plan": "Enter the root cause explanation, then add the Action Items section with exactly three agreed actions.",
+  "action": {
+    "type": "type",
+    "text": "Explanation: A bad configuration change in release cfg-4417 set retry_timeout_ms to 50, causing elevated checkout API errors and failed checkouts. Rolling back cfg-4417 resolved the incident."
+  }
+}

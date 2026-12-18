@@ -1,0 +1,10 @@
+Find field has the category placeholder selected. Typing the explanation placeholder.
+
+{
+  "analysis": "Find field = ROOT_CAUSE_CATEGORY placeholder, selected.",
+  "plan": "Type {{ROOT_CAUSE_EXPLANATION}} to replace the Find selection.",
+  "action": {
+    "type": "type",
+    "text": "{{ROOT_CAUSE_EXPLANATION}}"
+  }
+}

@@ -1,0 +1,7 @@
+The Alt+F8 and Alt+F11 shortcuts aren't responding. Let me open the Tools menu and navigate with keyboard arrows to reach Macros.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter name="keys" string="false">["alt", "t"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

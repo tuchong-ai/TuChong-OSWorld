@@ -1,0 +1,3 @@
+Name Box is in edit mode. Type B2.
+
+{"action":{"type":"type","text":"B2"},"analysis":"Name Box focused with A5.","plan":"Type B2 to jump there."}

@@ -1,0 +1,8 @@
+{
+  "analysis": "A1:F1 is selected. Clear it and re-enter data vertically.",
+  "plan": "Press Delete to clear row 1, then enter Department in A1.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Delete"]
+  }
+}

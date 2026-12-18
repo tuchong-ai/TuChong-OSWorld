@@ -1,0 +1,1 @@
+{"analysis":"The CSV has the header and seven sorted data rows; the cursor is on the next blank line.","plan":"Enter the warehouse_door.jpg media row, then add the final image row.","action":{"type":"type","text":"warehouse_door.jpg,Triage/Media/warehouse_door.jpg,Media,moved"}}

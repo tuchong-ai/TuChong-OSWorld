@@ -1,0 +1,8 @@
+{
+  "analysis": "The document is now empty. I'll type the CSV content line by line, using Return keypresses between lines.",
+  "plan": "Type the header line first.",
+  "action": {
+    "type": "type",
+    "text": "source_filename,destination_relative_path,category,action"
+  }
+}

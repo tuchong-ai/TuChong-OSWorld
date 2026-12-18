@@ -1,0 +1,1 @@
+{"analysis":"Finance is being entered in A4.","plan":"Commit Finance, then enter Sales and TOTAL in A5:A6.","action":{"type":"keypress","keys":["enter"]}}

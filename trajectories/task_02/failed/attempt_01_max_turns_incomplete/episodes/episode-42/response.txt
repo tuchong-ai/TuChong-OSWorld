@@ -1,0 +1,11 @@
+Find now shows {{SEVERITY}}. Next, update Replace field.
+
+{
+  "analysis": "Find field now has {{SEVERITY}}. Replace field still holds old summary text.",
+  "plan": "Triple-click the Replace field to select its content, then type 'Severity 1'.",
+  "action": {
+    "type": "triple_click",
+    "x": 668,
+    "y": 322
+  }
+}

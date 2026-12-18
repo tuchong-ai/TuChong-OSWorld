@@ -1,0 +1,1 @@
+{"analysis":"A1 selected on the empty Reconciliation sheet.","plan":"Use the Sheet > Fill Cells approach: enter header row with Tab, then each department row with Tab-Enter, then the TOTAL row.","action":{"type":"type","text":"Department"}}

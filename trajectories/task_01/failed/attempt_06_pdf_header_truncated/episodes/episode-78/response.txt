@@ -1,0 +1,1 @@
+{"analysis":"Engineering entered in A2.","plan":"Return, then enter Facilities, Finance, Sales, TOTAL down column A.","action":{"type":"keypress","keys":["Return"]}}

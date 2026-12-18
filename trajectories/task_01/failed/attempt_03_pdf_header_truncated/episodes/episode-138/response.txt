@@ -1,0 +1,1 @@
+{"analysis":"File menu is open; Export as PDF... is visible.","plan":"Choose Export as PDF..., set the filename path to Documents/Vendor_Ledger_Reviewed.pdf, and export.","action":{"type":"click","x":65,"y":356,"button":"left"}}

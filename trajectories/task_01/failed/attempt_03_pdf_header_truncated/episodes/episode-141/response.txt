@@ -1,0 +1,1 @@
+{"analysis":"PDF Options dialog remains open with Range All selected; the previous Export click did not close it.","plan":"Click the Export button again precisely.","action":{"type":"click","x":919,"y":535,"button":"left"}}

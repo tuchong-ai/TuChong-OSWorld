@@ -1,0 +1,9 @@
+{
+  "analysis": "The export dialog is open in Documents/Incident_Review with filename Postmortem_INC-2291 and PDF format selected.",
+  "plan": "Click Export to create the PDF, then confirm any final PDF options if prompted.",
+  "action": {
+    "type": "click",
+    "x": 925,
+    "y": 512
+  }
+}

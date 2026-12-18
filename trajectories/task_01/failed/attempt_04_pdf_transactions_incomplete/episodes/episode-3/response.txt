@@ -1,0 +1,9 @@
+{
+  "analysis": "I need to enter new headers starting at J1. The Name Box can navigate precisely to the target cells.",
+  "plan": "Select J1 using the Name Box, then type the Amount (USD) header.",
+  "action": {
+    "type": "triple_click",
+    "x": 83,
+    "y": 172
+  }
+}

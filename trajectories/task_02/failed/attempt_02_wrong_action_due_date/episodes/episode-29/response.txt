@@ -1,0 +1,8 @@
+{
+  "analysis": "The clean template is restored and visible. A LibreOffice Basic macro will allow exact placeholder replacement without disturbing formatting.",
+  "plan": "Open the Basic IDE using Alt+F11, then enter a macro to replace all placeholders and save/export the document.",
+  "action": {
+    "type": "keypress",
+    "keys": ["alt", "f11"]
+  }
+}

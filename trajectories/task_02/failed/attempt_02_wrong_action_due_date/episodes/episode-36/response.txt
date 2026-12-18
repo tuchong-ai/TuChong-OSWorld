@@ -1,0 +1,8 @@
+{
+  "analysis": "Tools menu is open with Macros highlighted. Keyboard navigation should reliably enter the submenu.",
+  "plan": "Press Right to open the Macros submenu, then Down to select Edit Macros and Enter.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Right"]
+  }
+}

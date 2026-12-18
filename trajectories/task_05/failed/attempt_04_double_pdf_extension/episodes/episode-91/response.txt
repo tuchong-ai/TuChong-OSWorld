@@ -1,0 +1,1 @@
+{"analysis": "Text selected in location bar. Type Inbox path.", "plan": "Type /home/oai/Inbox and Enter.", "action": {"type": "type", "text": "/home/oai/Inbox"}}

@@ -1,0 +1,1 @@
+{"analysis":"Clicking Export should open a file save dialog for the PDF.","plan":"Wait for the save dialog to appear.","action":{"type":"wait"}}

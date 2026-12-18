@@ -1,0 +1,8 @@
+{
+  "analysis": "Replace field 'Improve response' is selected.",
+  "plan": "Press Delete to clear, then type the action 1 description.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Delete"]
+  }
+}

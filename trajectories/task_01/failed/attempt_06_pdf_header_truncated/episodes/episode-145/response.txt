@@ -1,0 +1,3 @@
+B2 already correct; B3:B5 selected. Ctrl+D fills from B2 if included. Let me ensure full range via Name Box.
+
+{"analysis":"Selection B3:B5 excludes B2. Need B2:B5 for fill-down from B2.","plan":"Use Name Box to select B2:B5, then Ctrl+D.","action":{"type":"click","x":78,"y":107,"button":"left"}}

@@ -1,0 +1,1 @@
+{"analysis":"Name Box still shows G2; the click didn't focus the field for editing.","plan":"Triple-click the Name Box to select its text, then type the range.","action":{"type":"triple_click","x":78,"y":171,"button":"left"}}

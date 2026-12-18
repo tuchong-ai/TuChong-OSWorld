@@ -1,0 +1,1 @@
+{"analysis":"The Contracts folder path is entered in the location bar while the renamed contract remains cut.","plan":"Press Enter to open Triage/Contracts, then paste the cut contract into it.","action":{"type":"keypress","keys":["Return"]}}

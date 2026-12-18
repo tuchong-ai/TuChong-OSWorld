@@ -1,0 +1,3 @@
+```json
+{"analysis": "Cursor on line 4 ready. Type notes_client_call.txt row.", "plan": "Type the row.", "action": {"type": "type", "text": "notes_client_call.txt,Triage/Reports/notes_client_call.txt,Reports,moved"}}
+```

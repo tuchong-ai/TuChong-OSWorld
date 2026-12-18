@@ -1,0 +1,1 @@
+{"analysis":"Out of edit mode, G1 selected. Need to clear the errant cells A1:G10.","plan":"Ctrl+Home to A1, then Ctrl+Shift+End to select used range, then Delete to clear.","action":{"type":"keypress","keys":["ctrl","home"]}}

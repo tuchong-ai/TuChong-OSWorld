@@ -1,0 +1,1 @@
+{"analysis":"The SUMPRODUCT formula is in K2's edit field. Committing with Enter.","plan":"Press Enter to commit, then verify K2 shows NO and check a duplicate row.","action":{"type":"keypress","keys":["Return"]}}

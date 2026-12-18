@@ -1,0 +1,1 @@
+{"action":{"type":"click","x":264,"y":257},"analysis":"Sheet menu open, Insert Sheet available.","plan":"Click Insert Sheet, then configure dialog with After current sheet and name Reconciliation."}

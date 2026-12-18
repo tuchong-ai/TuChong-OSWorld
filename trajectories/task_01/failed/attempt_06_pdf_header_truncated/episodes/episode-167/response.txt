@@ -1,0 +1,3 @@
+A2 = Engineering entered. Continue entering departments.
+
+{"action":{"type":"keypress","keys":["Return"]},"analysis":"A2 Engineering set.","plan":"Return to A3, enter Facilities, Finance, Sales sequentially."}

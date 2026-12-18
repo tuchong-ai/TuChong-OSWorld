@@ -1,0 +1,1 @@
+{"analysis":"B1 selected, A1 has header Department.","plan":"Type 'Approved USD' in B1, Enter; then fill A2:A5 with departments, B2:B5 with SUMPRODUCT formulas, and A6/B6 TOTAL row.","action":{"type":"type","text":"Approved USD"}}

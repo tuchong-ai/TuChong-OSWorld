@@ -1,0 +1,3 @@
+All 3 report files selected (612 bytes). Cut them.
+
+{"analysis": "3 report files selected. Cut them and paste into Reports folder.", "plan": "Ctrl+X, navigate to Reports, Ctrl+V.", "action": {"type": "keypress", "keys": ["ctrl", "x"]}}

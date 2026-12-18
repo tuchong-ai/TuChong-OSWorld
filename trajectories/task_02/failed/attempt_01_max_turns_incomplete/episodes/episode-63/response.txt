@@ -1,0 +1,10 @@
+Find restored to {{DURATION}}. I'll use Tab to move focus from Find to the next control.
+
+{
+  "analysis": "Find = {{DURATION}}, Replace empty. Clicks seem to focus Find; I'll navigate with Tab instead.",
+  "plan": "Press Tab once to move focus to the next control, check which control gains focus.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Tab"]
+  }
+}

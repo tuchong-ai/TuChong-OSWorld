@@ -1,0 +1,1 @@
+[{'role': 'user', 'content': [{'type': 'image_url', 'image_url': {'url': 'data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQBgCdASqMAB4APm0ylkckIyKhI4wAgA2JaQDUWK7AYOanI80Nw+94Mff2mABa6CBp+Q9T8XRLAcpDx2VJogAA/vpfq51GwF5d46rm3lxZNvUJ8iMhZ1M6NtFCwKxQdA1LwAAA', 'detail': 'auto'}}]}]

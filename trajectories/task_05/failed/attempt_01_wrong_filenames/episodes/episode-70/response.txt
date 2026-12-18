@@ -1,0 +1,8 @@
+{
+  "analysis": "The location bar is active in the Contracts folder.",
+  "plan": "Type the Inbox path and press Enter to navigate there.",
+  "action": {
+    "type": "type",
+    "text": "/home/oai/Inbox"
+  }
+}

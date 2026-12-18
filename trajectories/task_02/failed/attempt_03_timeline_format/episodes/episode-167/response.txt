@@ -1,0 +1,8 @@
+{
+  "analysis": "The filename field appears selected but still contains Untitled 2.",
+  "plan": "Select all text in the filename field and type the final filename.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "a"]
+  }
+}

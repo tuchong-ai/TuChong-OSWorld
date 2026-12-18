@@ -1,0 +1,11 @@
+Estimated impact filled. Now the timeline. Setting Find to the first time placeholder.
+
+{
+  "analysis": "Estimated impact replaced. Timeline needs 5 milestones: 08:42 opened (Priya Nair), 08:53 root cause (Daniel Okafor), 08:58 rollback (Daniel Okafor), 09:07 customer impact (Lena Fischer), 09:10 resolved (Priya Nair).",
+  "plan": "Select Find field, type {{TIME_1}}, then set Replace to 08:42.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 249
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "analysis": "The File > Export As submenu is open with 'Export as PDF...' available.",
+  "plan": "Click 'Export as PDF...' and use the export dialog to save to Documents/Incident_Review.",
+  "action": {
+    "type": "click",
+    "x": 267,
+    "y": 350
+  }
+}

@@ -1,0 +1,10 @@
+Replace field is selected. Typing the EVENT_1 description.
+
+{
+  "analysis": "Replace field '09:10' is selected.",
+  "plan": "Type the incident opened description, then click Replace All.",
+  "action": {
+    "type": "type",
+    "text": "Incident opened by Priya Nair after checkout API error rate crossed 18%"
+  }
+}

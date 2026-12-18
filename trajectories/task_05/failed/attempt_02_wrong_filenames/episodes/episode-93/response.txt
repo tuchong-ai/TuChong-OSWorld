@@ -1,0 +1,1 @@
+{"analysis":"The three report files are now in Triage/Reports and remain selected. The policy requires an archive 2025-Q4-reports.zip containing these files at the root while keeping the originals.","plan":"Right-click the selected reports to open the context menu and choose the archive/compress option.","action":{"type":"right_click","x":240,"y":148,"button":"right"}}

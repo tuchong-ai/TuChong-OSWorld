@@ -1,0 +1,9 @@
+{
+  "analysis": "The Macros submenu is open. Edit Macros will open the Basic IDE where a replacement script can be entered.",
+  "plan": "Click Edit Macros, then create a new macro module and paste the replacement code.",
+  "action": {
+    "type": "click",
+    "x": 618,
+    "y": 465
+  }
+}

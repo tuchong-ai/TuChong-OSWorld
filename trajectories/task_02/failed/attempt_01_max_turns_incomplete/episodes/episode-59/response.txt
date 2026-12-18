@@ -1,0 +1,11 @@
+Dialog reopened with Find = {{DURATION}} selected and Replace empty. I'll click into the Replace field at its left edge.
+
+{
+  "analysis": "Find = {{DURATION}} selected, Replace empty. Click into Replace field.",
+  "plan": "Click the Replace field left area, verify focus, type '28 minutes', then Replace All.",
+  "action": {
+    "type": "click",
+    "x": 450,
+    "y": 320
+  }
+}

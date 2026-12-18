@@ -1,0 +1,6 @@
+K11 is selected showing NO. Let me type YES and verify it enters edit mode before committing.
+
+<｜｜DSML｜｜invoke name="type">
+<｜｜DSML｜｜parameter name="text">YES</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+<｜｜DSML｜｜calls>

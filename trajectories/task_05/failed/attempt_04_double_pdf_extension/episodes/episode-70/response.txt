@@ -1,0 +1,3 @@
+The field now shows "...HWINDPAPER_2025-10-04.pdf" with .pdf extension present. Click Rename.
+
+{"analysis": "Name now ends with .pdf (visible tail). The full name should be INVOICE_NORTHWINDPAPER_2025-10-04.pdf. Click Rename.", "plan": "Click Rename to apply.", "action": {"type": "click", "x": 747, "y": 483}}

@@ -1,0 +1,8 @@
+A1 is a single cell now. Let me use the Name Box: click it, then type the target cell.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">82</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter name="y" string="false">172</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

@@ -1,0 +1,7 @@
+Let me zoom into the formula bar area to inspect K2's actual content.
+
+<｜｜DSML｜｜ invoke name="zoom">
+<｜｜DSML｜｜ parameter name="zoom_region" string="false">[100, 90, 700, 140]</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

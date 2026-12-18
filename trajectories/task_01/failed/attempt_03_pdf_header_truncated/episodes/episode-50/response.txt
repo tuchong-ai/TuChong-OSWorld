@@ -1,0 +1,1 @@
+{"analysis":"K2 shows NO with the corrected SUMPRODUCT formula. K3 still has the old COUNTIFS formula, so refill the entire range from K2.","plan":"Select K2:K13 via the Name Box and Ctrl+D to propagate the corrected duplicate formula.","action":{"type":"click","x":105,"y":121,"button":"left"}}

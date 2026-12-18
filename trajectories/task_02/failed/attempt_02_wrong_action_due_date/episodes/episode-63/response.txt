@@ -1,0 +1,8 @@
+{
+  "analysis": "The Executive Summary heading is entered. I will add its paragraph text next.",
+  "plan": "Press Return, then type the executive summary paragraph.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "analysis": "The original template is open with only INC-2291 already replaced. I will continue using Find & Replace for each remaining placeholder.",
+  "plan": "Open Find & Replace and replace the short-title placeholder.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "h"]
+  }
+}

@@ -1,0 +1,9 @@
+I overscrolled too far right. Let me scroll back left to a normal view.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="scroll">
+<｜｜DSML｜｜ parameter name="scroll_x" string="false">-750</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter name="x" string="false">600</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter name="y" string="false">479</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

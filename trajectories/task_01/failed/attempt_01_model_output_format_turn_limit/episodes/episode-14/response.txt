@@ -1,0 +1,8 @@
+The click didn't select I1; cell still shows A3. The right sidebar may be covering columns. Let me use the Name Box to navigate precisely.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">80</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">172</｜｜DSML｜｜>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

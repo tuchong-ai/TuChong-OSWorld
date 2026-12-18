@@ -1,0 +1,1 @@
+{"analysis":"The entire malformed single-line CSV text is selected.","plan":"Delete the selected text, then enter the CSV one row at a time with real Return keypresses between rows.","action":{"type":"keypress","keys":["BackSpace"]}}

@@ -1,0 +1,1 @@
+{"analysis":"The Duplicates path is typed into the location bar while the invoice duplicate remains cut.","plan":"Press Enter to open Triage/Duplicates, then paste the duplicate invoice.","action":{"type":"keypress","keys":["Return"]}}

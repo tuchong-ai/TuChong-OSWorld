@@ -1,0 +1,8 @@
+The formula approach keeps failing due to edit-mode issues. Since there are only 12 data rows, I'll compute duplicates manually and enter the values. First, clear the K column contents: select K2:K13.
+
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">1038</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">180</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

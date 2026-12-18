@@ -1,0 +1,11 @@
+OWNER_2 replaced. Continuing with EVENT_3.
+
+{
+  "analysis": "OWNER_2 replaced. Next: {{EVENT_3}} = Rollback of release cfg-4417 completed.",
+  "plan": "Select Find field and type the EVENT_3 placeholder.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 249
+  }
+}

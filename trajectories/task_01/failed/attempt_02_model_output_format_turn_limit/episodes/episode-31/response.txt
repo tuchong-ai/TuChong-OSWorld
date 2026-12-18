@@ -1,0 +1,1 @@
+{"analysis":"The click selected D2 instead of the Name Box. I'll use copy/paste approach: click J2, copy, then select J3:J13 and paste.","plan":"Click J2, Ctrl+C, shift-click J13 to select J3:J13, then Ctrl+V.","action":{"type":"click","x":975,"y":180}}

@@ -1,0 +1,9 @@
+{
+  "analysis": "The PDF viewer is closed and the Inbox is visible again. The first invoice is selected. Next I need to inspect invoice_draft.pdf.",
+  "plan": "Open invoice_draft.pdf to determine its contents and metadata.",
+  "action": {
+    "type": "double_click",
+    "x": 386,
+    "y": 143
+  }
+}

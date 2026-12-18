@@ -1,0 +1,8 @@
+{
+  "analysis": "Find & Replace works but dozens of remaining fields make manual replacement impractical. A terminal script can directly edit the DOCX XML and export the PDF much faster.",
+  "plan": "Close Find & Replace, press Super to open the Activities search, then launch Terminal and run a Python script to replace all remaining placeholders and export.",
+  "action": {
+    "type": "keypress",
+    "keys": ["escape", "super"]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "analysis": "Location bar is focused with the Triage path.",
+  "plan": "Type /home/oai/Inbox and press Enter.",
+  "action": {
+    "type": "type",
+    "text": "/home/oai/Inbox"
+  }
+}

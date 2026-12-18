@@ -1,0 +1,8 @@
+{
+  "analysis": "The Create New Folder dialog is open with the name field selected.",
+  "plan": "Type 'Triage' and confirm with Enter.",
+  "action": {
+    "type": "type",
+    "text": "Triage"
+  }
+}

@@ -1,0 +1,1 @@
+{"analysis":"Need to target K1 for the Duplicate? header; use Name Box navigation.","plan":"Triple-click Name Box, type K1, Enter, then type the header.","action":{"type":"triple_click","x":78,"y":171,"button":"left"}}

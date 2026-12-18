@@ -1,0 +1,6 @@
+A context menu appeared for a cell, not the sheet tab. I'll dismiss it and use the Sheet menu instead.
+
+<|DSML|invoke name="keypress">
+<|DSML|parameter name="keys">["Escape"]</|DSML|parameter>
+</|DSML|invoke>
+</|DSML|calls>

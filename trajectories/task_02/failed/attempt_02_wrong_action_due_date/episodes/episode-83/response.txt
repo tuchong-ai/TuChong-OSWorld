@@ -1,0 +1,8 @@
+{
+  "analysis": "Two timeline milestones are in place and the cursor is on the next blank line.",
+  "plan": "Enter the rollback-completed milestone, then continue with the remaining two milestones.",
+  "action": {
+    "type": "type",
+    "text": "- 08:58 - Rollback completed for release cfg-4417 - Daniel Okafor"
+  }
+}

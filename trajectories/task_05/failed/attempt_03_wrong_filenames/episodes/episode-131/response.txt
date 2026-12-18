@@ -1,0 +1,11 @@
+The CSV is open empty in Mousepad. I'll click in the text area and type the report content.
+
+{
+  "analysis": "Empty triage_report.csv open in Mousepad. I have all rows computed from the 8 original Inbox files.",
+  "plan": "Click in the editor and type the header plus 8 rows sorted by source filename.",
+  "action": {
+    "type": "click",
+    "x": 640,
+    "y": 400
+  }
+}

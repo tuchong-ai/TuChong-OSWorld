@@ -1,0 +1,8 @@
+{
+  "analysis": "The first two timeline milestones are entered; the cursor is at the end of the root-cause milestone.",
+  "plan": "Press Return to start a new line, then enter the rollback milestone.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

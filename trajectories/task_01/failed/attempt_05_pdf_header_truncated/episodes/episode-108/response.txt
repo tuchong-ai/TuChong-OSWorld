@@ -1,0 +1,1 @@
+{"analysis":"Insert menu open with Chart option.","plan":"Click Chart to insert a chart from A1:B5.","action":{"type":"click","x":158,"y":94}}

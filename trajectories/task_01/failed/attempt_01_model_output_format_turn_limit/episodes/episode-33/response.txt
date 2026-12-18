@@ -1,0 +1,1 @@
+{"analysis": "Tools menu was closed. Reopening it with Alt+T.", "plan": "Open Tools menu, hover Macros, select Basic Macros.", "action": {"type": "keypress", "keys": ["alt", "t"]}}

@@ -1,0 +1,1 @@
+{"analysis":"Headers in A1/B1. Now enter department names alphabetically in A2:A5 and TOTAL in A6, with SUMIFS-style SUMPRODUCT formulas in B.","plan":"Tab to A2, enter Engineering, Facilities, Finance, Sales, TOTAL downward, then add formulas in B2:B6.","action":{"type":"keypress","keys":["Return"]}}

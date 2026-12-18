@@ -1,0 +1,1 @@
+{"analysis": "Name shows Media. Click Create.", "plan": "Click Create to make Media folder.", "action": {"type": "click", "x": 747, "y": 483}}

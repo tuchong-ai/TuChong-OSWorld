@@ -1,0 +1,9 @@
+{
+  "analysis": "LibreOffice Start Center is open with the original template available as a recent file.",
+  "plan": "Reopen template.docx, then use Find & Replace to fill every placeholder while preserving the template formatting.",
+  "action": {
+    "type": "double_click",
+    "x": 311,
+    "y": 180
+  }
+}

@@ -1,0 +1,1 @@
+{"analysis": "The full-sheet selection persists. I'll click a single cell to reset, then use the Name Box carefully.", "plan": "Click cell A1 to reset selection to a single cell.", "action": {"type": "click", "x": 84, "y": 133}}

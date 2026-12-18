@@ -1,0 +1,1 @@
+{"analysis":"TOTAL label is in A6 and being edited. Need commit it, then enter Approved USD formulas in B2:B5 and sum them in B6.","plan":"Commit TOTAL, navigate to B2 using Ctrl+Home then arrows, enter the SUMIFS formula, fill down, and add total.","action":{"type":"keypress","keys":["enter"]}}

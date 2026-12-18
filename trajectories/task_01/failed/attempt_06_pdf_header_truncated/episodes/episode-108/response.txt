@@ -1,0 +1,1 @@
+{"analysis":"Formula entered in C2, confirm and check result.","plan":"Press Return to evaluate C2.","action":{"type":"keypress","keys":["Return"]}}

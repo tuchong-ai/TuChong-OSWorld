@@ -1,0 +1,1 @@
+{"analysis":"Name Box text is selected after Ctrl+A.","plan":"Type K2 to replace the invalid range.","action":{"type":"type","text":"K2"}}

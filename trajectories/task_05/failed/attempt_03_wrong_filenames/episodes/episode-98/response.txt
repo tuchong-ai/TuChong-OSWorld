@@ -1,0 +1,8 @@
+{
+  "analysis": "Reports path typed in the location bar.",
+  "plan": "Press Enter to navigate to Reports.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

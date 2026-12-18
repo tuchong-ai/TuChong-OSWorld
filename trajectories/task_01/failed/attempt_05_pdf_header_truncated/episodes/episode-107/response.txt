@@ -1,0 +1,1 @@
+{"analysis":"Menu clicks aren't registering. I'll use the keyboard to open the Insert menu.","plan":"Alt+I opens Insert menu; then select Chart from it.","action":{"type":"keypress","keys":["alt","i"]}}

@@ -1,0 +1,7 @@
+{
+  "analysis": "The Macros menu closed, but the Basic IDE may still be loading or opened behind Writer.",
+  "plan": "Wait briefly for the IDE window to appear.",
+  "action": {
+    "type": "wait"
+  }
+}

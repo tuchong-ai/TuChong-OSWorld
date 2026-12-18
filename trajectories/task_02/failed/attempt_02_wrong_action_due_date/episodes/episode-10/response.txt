@@ -1,0 +1,8 @@
+{
+  "analysis": "policy_excerpt.txt is open but text is not visible until selected, similar to the raw notes.",
+  "plan": "Select all text to reveal the policy excerpt.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "a"]
+  }
+}

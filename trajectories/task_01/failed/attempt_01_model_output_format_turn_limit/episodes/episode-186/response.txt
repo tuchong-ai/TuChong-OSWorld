@@ -1,0 +1,7 @@
+The formula is stuck in edit mode because some commit attempts failed to parse. Let me commit it with Tab (which commits and moves right), making sure to output clean JSON.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter="keys" string="false">["Tab"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

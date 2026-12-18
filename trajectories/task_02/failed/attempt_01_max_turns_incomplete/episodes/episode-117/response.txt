@@ -1,0 +1,11 @@
+OWNER_1 done; timeline bullet 1 is complete. Now filling EVENT_2.
+
+{
+  "analysis": "OWNER_1 replaced. Event 1 complete: 08:42 - Incident opened... - Priya Nair. Next: {{EVENT_2}}.",
+  "plan": "Select Find field and type the EVENT_2 placeholder.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 249
+  }
+}

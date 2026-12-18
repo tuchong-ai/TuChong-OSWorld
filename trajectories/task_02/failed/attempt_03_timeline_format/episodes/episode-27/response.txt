@@ -1,0 +1,8 @@
+{
+  "analysis": "The document is now cleared and ready for clean entry. The current paragraph uses the title style and has a horizontal rule below it, suitable for the report title.",
+  "plan": "Type the title, then switch to Text Body style for the rest of the document and fill sections one paragraph at a time.",
+  "action": {
+    "type": "type",
+    "text": "Incident Postmortem: INC-2291 - Checkout API Configuration Outage"
+  }
+}

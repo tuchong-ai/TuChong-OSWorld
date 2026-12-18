@@ -1,0 +1,1 @@
+{"analysis":"Need change Position to After current sheet; keyboard access may be more reliable than clicking the radio.","plan":"Press Alt+A to select the After current sheet option, then verify.","action":{"type":"keypress","keys":["alt","a"]}}

@@ -1,0 +1,8 @@
+{
+  "analysis": "Find & Replace is open with the executive summary find text selected.",
+  "plan": "Replace the severity placeholder with Severity 1.",
+  "action": {
+    "type": "type",
+    "text": "{{SEVERITY}}"
+  }
+}

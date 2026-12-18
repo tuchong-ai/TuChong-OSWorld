@@ -1,0 +1,9 @@
+{
+  "analysis": "Replace All clicked for TIME_1. Next replace {{TIME_2}} with 08:53.",
+  "plan": "Select Find field text and type the TIME_2 placeholder.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 249
+  }
+}

@@ -1,0 +1,10 @@
+Find field is selected. Typing the new placeholder will replace it.
+
+{
+  "analysis": "Find field text is highlighted/selected.",
+  "plan": "Type the new placeholder {{SHORT_TITLE}} to replace the selection.",
+  "action": {
+    "type": "type",
+    "text": "{{SHORT_TITLE}}"
+  }
+}

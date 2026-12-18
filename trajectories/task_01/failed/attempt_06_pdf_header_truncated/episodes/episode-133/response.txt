@@ -1,0 +1,3 @@
+The B column values look inconsistent. Let me clear diagnostics and rebuild cleanly. First clear B2:C5 and re-enter.
+
+{"analysis":"B column values inconsistent. Clear all diagnostic cells and rebuild B2:B6 cleanly with SUMIFS.","plan":"Clear B2:C6, then enter SUMIFS in B2 referencing A2 and K='NO'.","action":{"type":"click","x":165,"y":168,"button":"left"}}

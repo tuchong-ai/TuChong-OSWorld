@@ -1,0 +1,1 @@
+{"analysis":"I selected the entire J column instead of J1. The header band is around y=130. I'll click y=155 for row 1.","plan":"Click J1 at (975,155), type header, Tab to K1, type second header.","action":{"type":"click","x":975,"y":155}}

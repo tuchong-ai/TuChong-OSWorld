@@ -1,0 +1,1 @@
+{"analysis":"Name Box focused.","plan":"Type B2:B5, Enter, Ctrl+D to fill.","action":{"type":"type","text":"B2:B5"}}

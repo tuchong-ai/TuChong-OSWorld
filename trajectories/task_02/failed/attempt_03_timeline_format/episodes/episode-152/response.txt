@@ -1,0 +1,8 @@
+{
+  "analysis": "The document is open in LibreOffice Writer with all preceding sections completed. The cursor is on the blank line under the Root Cause heading.",
+  "plan": "Add the root cause category and explanation, then the Action Items heading and three agreed action items.",
+  "action": {
+    "type": "type",
+    "text": "Category: Configuration change"
+  }
+}

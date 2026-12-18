@@ -1,0 +1,8 @@
+The menu closed without expanding. Let me reopen Tools with Alt+T and use mouse hover to expand the Macros submenu.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter name="keys" string="false">["alt", "t"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜>

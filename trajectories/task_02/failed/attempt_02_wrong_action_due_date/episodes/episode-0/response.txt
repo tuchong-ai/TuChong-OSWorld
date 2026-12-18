@@ -1,0 +1,8 @@
+{
+  "analysis": "LibreOffice Writer is open with the postmortem template. I need to inspect the raw notes, policy excerpt, and template in Documents/Incident_Review before editing.",
+  "plan": "Open the file manager to browse Documents/Incident_Review and read the source files.",
+  "action": {
+    "type": "keypress",
+    "keys": ["super", "e"]
+  }
+}

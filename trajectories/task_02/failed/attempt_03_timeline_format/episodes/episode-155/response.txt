@@ -1,0 +1,8 @@
+{
+  "analysis": "The clean report now includes the completed title, Executive Summary, Severity and Impact, Timeline, and Root Cause sections. The cursor is at the end of the root cause explanation.",
+  "plan": "Add the Action Items heading, then enter exactly the three agreed actions with type, action, owner, and due date.",
+  "action": {
+    "type": "keypress",
+    "keys": ["enter", "enter"]
+  }
+}

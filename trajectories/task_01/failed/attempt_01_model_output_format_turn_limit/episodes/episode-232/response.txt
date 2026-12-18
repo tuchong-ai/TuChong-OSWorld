@@ -1,0 +1,7 @@
+Let me verify the current selection range.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="zoom">
+<｜｜DSML｜｜ parameter="zoom_region" string="false">[40, 155, 320, 200]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

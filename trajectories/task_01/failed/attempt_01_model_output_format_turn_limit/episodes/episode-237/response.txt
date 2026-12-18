@@ -1,0 +1,7 @@
+The amounts filled correctly (935, 800, 1500, 525, 300, 450 all match FX conversions). Now let me add the Duplicate? formulas in column K. I'll move to K2.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter="keys" string="false">["Right"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

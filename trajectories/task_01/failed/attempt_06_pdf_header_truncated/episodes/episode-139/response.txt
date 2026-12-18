@@ -1,0 +1,3 @@
+C1 still has the diagnostic 11070. Let me clear it, then enter the clean formula in B2.
+
+{"analysis":"B2:C6 cleared. C1 still has diagnostic 11070 to remove.","plan":"Clear C1, then enter SUMIFS formula in B2.","action":{"type":"click","x":268,"y":152,"button":"left"}}

@@ -1,0 +1,8 @@
+{
+  "analysis": "The clean report now has title, summary, severity/impact, and all five timeline milestones. A blank paragraph is ready for the Root Cause section.",
+  "plan": "Type the Root Cause heading, then add the category and explanation as separate paragraphs.",
+  "action": {
+    "type": "type",
+    "text": "4. Root Cause"
+  }
+}

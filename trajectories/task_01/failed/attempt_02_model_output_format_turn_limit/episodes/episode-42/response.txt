@@ -1,0 +1,1 @@
+{"analysis":"K2 is the active cell with the Duplicate? formula showing NO. I'll copy it and fill down to K13.","plan":"Ctrl+C on K2, shift-click K13, Ctrl+V, confirm overwrite.","action":{"type":"keypress","keys":["ctrl","c"]}}

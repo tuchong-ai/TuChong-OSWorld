@@ -1,0 +1,9 @@
+{
+  "analysis": "The field shows the end of the desired contract filename with .pdf extension.",
+  "plan": "Click Rename to apply.",
+  "action": {
+    "type": "click",
+    "x": 744,
+    "y": 484
+  }
+}

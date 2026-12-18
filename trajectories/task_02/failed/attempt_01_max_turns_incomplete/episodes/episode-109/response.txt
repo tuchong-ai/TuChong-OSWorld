@@ -1,0 +1,11 @@
+Find is EVENT_1. Updating the Replace field.
+
+{
+  "analysis": "Find = {{EVENT_1}}, Replace = 09:10 (needs update to incident opened description).",
+  "plan": "Triple-click Replace field to select its content.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 320
+  }
+}

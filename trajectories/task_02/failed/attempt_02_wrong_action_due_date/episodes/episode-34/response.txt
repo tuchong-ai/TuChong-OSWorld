@@ -1,0 +1,9 @@
+{
+  "analysis": "The Tools > Macros submenu remains open and Edit Macros is the desired entry.",
+  "plan": "Click the Edit Macros option to open the Basic IDE.",
+  "action": {
+    "type": "click",
+    "x": 609,
+    "y": 466
+  }
+}

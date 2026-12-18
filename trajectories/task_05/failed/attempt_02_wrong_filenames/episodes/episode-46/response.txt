@@ -1,0 +1,1 @@
+{"analysis":"The Media folder was created; four categories are present. The final required category is Duplicates.","plan":"Create the Duplicates folder in Triage.","action":{"type":"keypress","keys":["ctrl","shift","n"]}}

@@ -1,0 +1,1 @@
+{"analysis":"The Contracts folder name is entered in the Create New Folder dialog.","plan":"Create the Contracts folder, then continue with Reports, Media, and Duplicates.","action":{"type":"click","x":746,"y":484,"button":"left"}}

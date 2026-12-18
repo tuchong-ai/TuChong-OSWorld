@@ -1,0 +1,1 @@
+{"analysis":"Clicks keep landing on row 12 due to row spacing. Rows 14-16 are near y=389-421.","plan":"Click J14 precisely, then shift-click J16.","action":{"type":"click","x":569,"y":389,"button":"left"}}

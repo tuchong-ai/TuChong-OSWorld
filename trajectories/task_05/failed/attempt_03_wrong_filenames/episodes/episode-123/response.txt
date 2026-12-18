@@ -1,0 +1,8 @@
+{
+  "analysis": "Location bar focused in Inbox.",
+  "plan": "Type /home/oai/Desktop and press Enter.",
+  "action": {
+    "type": "type",
+    "text": "/home/oai/Desktop"
+  }
+}

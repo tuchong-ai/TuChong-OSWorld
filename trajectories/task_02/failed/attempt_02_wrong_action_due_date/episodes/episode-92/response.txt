@@ -1,0 +1,8 @@
+{
+  "analysis": "The Root Cause category is entered and the cursor is at its end.",
+  "plan": "Press Return and type the root cause explanation.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

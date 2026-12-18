@@ -1,0 +1,1 @@
+{"analysis":"K2 selected for the duplicate formula.","plan":"Enter a SUMPRODUCT formula checking earlier rows (rows 1 to current-1) for same Vendor and Invoice # with earlier date, output YES/NO.","action":{"type":"type","text":"=IF(SUMPRODUCT(($C$1:C1=C2)*($E$1:E1=E2)*($B$1:B1<B2))>0,\"YES\",\"NO\")"}}

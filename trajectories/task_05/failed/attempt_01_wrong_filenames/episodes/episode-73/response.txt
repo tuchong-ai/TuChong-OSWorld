@@ -1,0 +1,8 @@
+{
+  "analysis": "invoice_draft.pdf (the duplicate) is selected in the Inbox.",
+  "plan": "Cut it and paste into Triage/Duplicates.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "x"]
+  }
+}

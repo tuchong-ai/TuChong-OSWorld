@@ -1,0 +1,8 @@
+{
+  "analysis": "On empty line 7.",
+  "plan": "Type the vendor_quote.txt row.",
+  "action": {
+    "type": "type",
+    "text": "vendor_quote.txt,Triage/Reports/vendor_quote.txt,Reports,moved"
+  }
+}

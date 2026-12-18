@@ -1,0 +1,9 @@
+{
+  "analysis": "The format dropdown lists archive types; .zip is visible at the bottom.",
+  "plan": "Click .zip to select the ZIP format.",
+  "action": {
+    "type": "click",
+    "x": 757,
+    "y": 547
+  }
+}

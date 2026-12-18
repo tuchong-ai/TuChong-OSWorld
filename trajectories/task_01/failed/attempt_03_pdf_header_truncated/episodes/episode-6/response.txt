@@ -1,0 +1,1 @@
+{"analysis":"The filename text appears selected in the Save As field after Ctrl+A.","plan":"Type the new filename Vendor_Ledger_Reviewed.xlsx and save.","action":{"type":"type","text":"Vendor_Ledger_Reviewed.xlsx"}}

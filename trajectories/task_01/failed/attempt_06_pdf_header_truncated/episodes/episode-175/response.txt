@@ -1,0 +1,1 @@
+{"action":{"type":"keypress","keys":["Return"]},"analysis":"B2 typed in Name Box.","plan":"Press Enter to navigate to B2, then enter SUMIFS formula."}

@@ -1,0 +1,11 @@
+Context menu is open with all 3 files still selected. I'll click Create Archive.
+
+{
+  "analysis": "Context menu open; selection shows 3 files.",
+  "plan": "Click 'Create Archive...' to archive all three report files.",
+  "action": {
+    "type": "click",
+    "x": 309,
+    "y": 340
+  }
+}

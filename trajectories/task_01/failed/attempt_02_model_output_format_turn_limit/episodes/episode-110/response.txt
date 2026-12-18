@@ -1,0 +1,6 @@
+K2 is in edit mode. Now select all and type the new formula.
+
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter name="keys" string="false">["ctrl", "a"]</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

@@ -1,0 +1,9 @@
+{
+  "analysis": "The Inbox contains 8 files: 3 PDFs, 2 text files, 1 Markdown file, and 2 images. I need to inspect the PDFs to determine invoice/contract content, dates, and possible duplicates.",
+  "plan": "Open a_invoice_scan.pdf in the PDF viewer and read its contents.",
+  "action": {
+    "type": "double_click",
+    "x": 239,
+    "y": 151
+  }
+}

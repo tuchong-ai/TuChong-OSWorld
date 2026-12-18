@@ -1,0 +1,9 @@
+{
+  "analysis": "The folder name field shows 'Contracts'.",
+  "plan": "Click Create.",
+  "action": {
+    "type": "click",
+    "x": 746,
+    "y": 484
+  }
+}

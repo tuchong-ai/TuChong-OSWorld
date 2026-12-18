@@ -1,0 +1,10 @@
+The Replace field content is selected. Clearing it now.
+
+{
+  "analysis": "Replace field '2025-11-14' is selected. Source and paste continue.",
+  "plan": "Press Delete to clear the Replace field.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Delete"]
+  }
+}

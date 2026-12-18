@@ -1,0 +1,8 @@
+{
+  "analysis": "The duplicate invoice is filed in Triage/Duplicates. Next, move the three report files (notes_client_call.txt, q4_metrics.md, vendor_quote.txt) to Triage/Reports.",
+  "plan": "Navigate to the Inbox and multi-select the three report files with Ctrl+click.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "l"]
+  }
+}

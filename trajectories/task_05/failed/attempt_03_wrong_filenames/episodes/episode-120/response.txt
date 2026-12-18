@@ -1,0 +1,8 @@
+{
+  "analysis": "Inbox path typed in location bar; current view still shows Media contents until navigation completes.",
+  "plan": "Press Enter to navigate to Inbox and confirm it's empty.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

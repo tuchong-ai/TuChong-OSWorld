@@ -1,0 +1,8 @@
+The Name Box typing approach keeps failing. Let me reset by clicking a single cell, then try a different method.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">903</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter name="y" string="false">169</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

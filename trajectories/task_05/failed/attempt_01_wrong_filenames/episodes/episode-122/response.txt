@@ -1,0 +1,7 @@
+Header line typed. Now pressing Return and adding each data row.
+
+<｜DSML|function_calls>
+<｜DSML|invoke name="action">
+{"type": "keypress", "keys": ["Return"]}
+</｜DSML|invoke>
+</｜DSML|function_calls>

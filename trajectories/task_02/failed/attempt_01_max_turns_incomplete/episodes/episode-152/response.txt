@@ -1,0 +1,11 @@
+Visible tail matches expected text. Clicking Replace All.
+
+{
+  "analysis": "Replace field tail shows 'failed checkouts across the EU and US, approximately EUR 46,000 in delayed orders' matching the intended text. Find = {{EVENT_4}}.",
+  "plan": "Click Replace All to apply the customer impact event.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

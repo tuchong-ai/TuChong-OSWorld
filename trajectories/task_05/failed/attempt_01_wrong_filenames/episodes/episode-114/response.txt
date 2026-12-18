@@ -1,0 +1,7 @@
+The new Untitled 1 document is ready. Now I'll type the CSV report content.
+
+<｜｜DSML｜｜function_calls>
+<｜｜DSML｜｜invoke name="action">
+{"type": "type", "text": "source_filename,destination_relative_path,category,action\na_invoice_scan.pdf,Triage/Invoices/INVOICE_NORTHWIND_PAPER_2025-10-04.pdf,Invoices,moved\ninvoice_draft.pdf,Triage/Duplicates/invoice_draft.pdf,Duplicates,duplicate_moved\nnotes_client_call.txt,Triage/Reports/notes_client_call.txt,Reports,moved\nq4_metrics.md,Triage/Reports/q4_metrics.md,Reports,moved\nscan_contract.pdf,Triage/Contracts/CONTRACT_BLUE_HARBOR_LLC_2025-11-01.pdf,Contracts,moved\nvendor_quote.txt,Triage/Reports/vendor_quote.txt,Reports,moved\nwarehouse_door.jpg,Triage/Media/warehouse_door.jpg,Media,moved\nwhiteboard_photo.png,Triage/Media/whiteboard_photo.png,Media,moved\n"}
+</｜｜DSML｜｜invoke>
+</｜｜DSML｜｜function_calls>

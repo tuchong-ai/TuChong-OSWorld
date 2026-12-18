@@ -1,0 +1,7 @@
+Let me observe the current state after pressing Enter.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="wait">
+
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

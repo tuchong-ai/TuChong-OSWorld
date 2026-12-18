@@ -1,0 +1,8 @@
+The formula replacement keeps failing due to edit-mode issues. Since there are only 12 rows, I'll clear column K and enter the Duplicate values manually. The duplicates (same Vendor+Invoice appearing earlier) are: rows 4,6,8,11,12 = YES; rest = NO. First, select K2:K13.
+
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">1038</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">180</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

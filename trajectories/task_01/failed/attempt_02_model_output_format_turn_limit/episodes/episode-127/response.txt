@@ -1,0 +1,8 @@
+K2 now correctly has the SUMPRODUCT formula. Now I'll extend selection to K13 and fill down.
+
+<｜｜DSML｜｜invoke name="click">
+<｜｜DSML｜｜parameter name="x" string="false">1038</｜｜DSML｜｜parameter>
+<｜｜DSML｜｜parameter name="y" string="false">392</｜｜DSML｜｜parameter>
+<｜｜DSML｜｜parameter name="modifier" string="true">shift</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+</｜｜DSML｜｜calls>

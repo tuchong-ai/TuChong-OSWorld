@@ -1,0 +1,8 @@
+The tab click doesn't seem to register. Let me try clicking again on the FX Rates tab text more precisely.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">262</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">758</｜｜DSML｜｜>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

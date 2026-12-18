@@ -1,0 +1,1 @@
+{"analysis":"Range J2:J13 is selected. Paste to fill the formula down.","plan":"Press Ctrl+V to fill the copied formula.","action":{"type":"keypress","keys":["ctrl","v"]}}

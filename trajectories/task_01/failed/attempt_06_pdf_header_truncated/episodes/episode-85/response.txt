@@ -1,0 +1,1 @@
+{"analysis":"A6 selected, enter TOTAL label.","plan":"Type TOTAL, then add formulas in B2:B6.","action":{"type":"type","text":"TOTAL"}}

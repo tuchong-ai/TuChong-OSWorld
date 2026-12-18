@@ -1,0 +1,8 @@
+{
+  "analysis": "I am in the empty Contracts folder with the renamed contract PDF on the clipboard.",
+  "plan": "Paste the contract PDF here, then return to the Inbox to process the duplicate invoice and move report/media files.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "v"]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "analysis": "A blank paragraph follows the Severity and Impact heading.",
+  "plan": "Type the severity value as its own paragraph, then continue with duration, failed checkouts, and estimated impact.",
+  "action": {
+    "type": "type",
+    "text": "Severity: Severity 1"
+  }
+}

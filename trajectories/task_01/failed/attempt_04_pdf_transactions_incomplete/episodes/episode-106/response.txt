@@ -1,0 +1,11 @@
+The chart is created and still in edit mode. I'll click outside to deselect and save.
+
+{
+  "analysis": "Column chart of Approved USD by department is in place, still in chart edit mode.",
+  "plan": "Click outside the chart to exit edit mode, then Ctrl+S to save.",
+  "action": {
+    "type": "click",
+    "x": 950,
+    "y": 620
+  }
+}

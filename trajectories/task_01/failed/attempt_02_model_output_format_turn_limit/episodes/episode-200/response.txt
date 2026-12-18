@@ -1,0 +1,6 @@
+Current selection is K13. I'll navigate up twice to K11 and set it to YES.
+
+<｜｜DSML｜｜invoke name="keypress">
+<｜｜DSML｜｜parameter name="keys">["Up", "Up"]</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+<｜｜DSML｜｜calls>

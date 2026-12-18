@@ -1,0 +1,7 @@
+Current state shows K9 selected. K8 still needs to be YES. I'll click K8 and set it.
+
+<｜｜DSML｜｜invoke name="click">
+<｜｜DSML｜｜parameter name="x">1038</｜｜DSML｜｜parameter>
+<｜｜DSML｜｜parameter name="y">281</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+<｜｜DSML｜｜calls>

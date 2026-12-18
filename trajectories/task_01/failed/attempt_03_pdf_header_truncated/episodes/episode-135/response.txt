@@ -1,0 +1,1 @@
+{"analysis":"Chart is inserted and the sheet is still in chart edit mode. Need exit chart editing, save the workbook, and then export the full workbook to PDF.","plan":"Click a blank sheet area to exit chart edit mode, press Ctrl+S, then use File > Export As > Export as PDF.","action":{"type":"click","x":1030,"y":620,"button":"left"}}

@@ -1,0 +1,1 @@
+{"analysis":"Facilities correctly computed as 1650. A4 has 'Finance' entered (edit mode); need to commit and move to B4.","plan":"Click B4, enter formula referencing A4, commit with Enter; then do Sales row and TOTAL row.","action":{"type":"keypress","keys":["Tab"]}}

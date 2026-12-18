@@ -1,0 +1,3 @@
+Invoice moved to Invoices. Now let me handle the duplicate invoice_draft.pdf → Duplicates. Let me navigate back to Inbox.
+
+{"analysis": "Invoice filed in Invoices folder. Now process invoice_draft.pdf as duplicate → move to Duplicates unchanged.", "plan": "Navigate back to Inbox.", "action": {"type": "click", "x": 458, "y": 70}}

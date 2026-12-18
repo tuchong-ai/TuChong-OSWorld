@@ -1,0 +1,9 @@
+{
+  "analysis": "Find = {{SHORT_TITLE}}, Replace = Checkout API Outage.",
+  "plan": "Click Replace All.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

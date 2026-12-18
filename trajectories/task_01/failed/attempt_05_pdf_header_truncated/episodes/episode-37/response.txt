@@ -1,0 +1,1 @@
+{"action":{"type":"click","x":383,"y":401},"analysis":"Tools menu open with Macros submenu available.","plan":"Click Macros to expand submenu, then choose Edit Macros/Basic Macros."}

@@ -1,0 +1,8 @@
+{
+  "analysis": "Filename triage_report.csv is entered in the Save As dialog. Save/Cancel buttons may be below the visible area.",
+  "plan": "Press Enter to save the file.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

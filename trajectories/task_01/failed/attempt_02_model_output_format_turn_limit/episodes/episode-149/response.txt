@@ -1,0 +1,5 @@
+Let me wait a moment for actions to settle, then inspect the state.
+
+<｜｜DSML｜｜invoke name="wait">
+</｜｜DSML｜｜invoke>
+</｜｜DSML｜｜calls>

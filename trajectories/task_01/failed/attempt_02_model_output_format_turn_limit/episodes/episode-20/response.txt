@@ -1,0 +1,1 @@
+{"analysis":"J2 is active. I'll enter the conversion formula using VLOOKUP against the FX Rates sheet.","plan":"Type formula =ROUND(F2*VLOOKUP(G2,$FX_Rates.$A$2:$B$5,2,0),2) and press Enter.","action":{"type":"type","text":"=ROUND(F2*VLOOKUP(G2,$FX_Rates.$A$2:$B$5,2,0),2)"}}

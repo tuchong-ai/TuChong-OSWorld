@@ -1,0 +1,1 @@
+{"analysis":"J2 correctly computes 1200. Now I'll fill the formula down to J13.","plan":"Use Name Box to select J2:J13, then Ctrl+D to fill down.","action":{"type":"click","x":80,"y":172}}

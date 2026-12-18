@@ -1,0 +1,1 @@
+{"analysis": "Location bar focused. Navigate to Inbox to verify empty.", "plan": "Type Inbox path and Enter.", "action": {"type": "type", "text": "/home/oai/Inbox"}}

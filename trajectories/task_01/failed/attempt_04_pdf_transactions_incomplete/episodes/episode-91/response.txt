@@ -1,0 +1,10 @@
+The SUM formula is in B6. I'll commit it, then create the chart.
+
+{
+  "analysis": "B6 has =SUM(B2:B5) in edit mode. Commit it, then select the department data for a column chart.",
+  "plan": "Press Return to commit. Then select A1:B5 and insert a column chart.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

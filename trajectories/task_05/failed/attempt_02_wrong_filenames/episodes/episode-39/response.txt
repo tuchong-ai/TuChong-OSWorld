@@ -1,0 +1,1 @@
+{"analysis":"Contracts and Invoices folders exist in Triage. Three category folders still need to be created.","plan":"Create the Reports folder next.","action":{"type":"keypress","keys":["ctrl","shift","n"]}}

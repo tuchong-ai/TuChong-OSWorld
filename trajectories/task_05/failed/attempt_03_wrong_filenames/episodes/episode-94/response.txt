@@ -1,0 +1,10 @@
+All three report files are selected. I'll cut them and move to the Reports folder.
+
+{
+  "analysis": "3 report files selected (notes_client_call.txt, q4_metrics.md, vendor_quote.txt).",
+  "plan": "Cut with Ctrl+X, navigate to Reports, and paste.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "x"]
+  }
+}

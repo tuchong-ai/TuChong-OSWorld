@@ -1,0 +1,11 @@
+The EVENT_2 text is entered. Clicking Replace All.
+
+{
+  "analysis": "Replace field contains the root cause description for EVENT_2.",
+  "plan": "Click Replace All to apply it.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

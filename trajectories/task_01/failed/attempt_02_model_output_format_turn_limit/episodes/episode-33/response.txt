@@ -1,0 +1,1 @@
+{"analysis":"Copied J2. Now select J3:J13 by shift-clicking J13.","plan":"Shift-click J13 to extend selection, then paste.","action":{"type":"click","x":975,"y":392,"modifier":"shift"}}

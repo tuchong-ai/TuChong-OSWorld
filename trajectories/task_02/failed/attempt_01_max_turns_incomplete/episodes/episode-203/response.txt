@@ -1,0 +1,11 @@
+ACTION_TYPE_3 done. Now the ACTIONS. Starting with ACTION_1.
+
+{
+  "analysis": "All 3 action types filled. Next: {{ACTION_1}} = Add a change-freeze guard for payment-service config (Daniel Okafor, due 2025-11-14).",
+  "plan": "Select Find field and type the ACTION_1 placeholder.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 249
+  }
+}

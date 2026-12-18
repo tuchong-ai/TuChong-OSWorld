@@ -1,0 +1,8 @@
+{
+  "analysis": "The rename field text appears scrolled, showing only part of the name. To ensure correctness, I'll select all and retype the full filename including extension.",
+  "plan": "Press Ctrl+A to select all text in the field, then type the full filename INVOICE_NORTHWIND_PAPER_2025-10-04.pdf.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "a"]
+  }
+}

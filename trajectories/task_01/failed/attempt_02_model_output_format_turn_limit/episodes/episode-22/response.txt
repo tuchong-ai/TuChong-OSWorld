@@ -1,0 +1,1 @@
+{"analysis":"#NAME? error — the sheet name has a space ('FX Rates'), so it must be quoted in the reference.","plan":"Correct J2 formula to use $'FX Rates'.$A$2:$B$5.","action":{"type":"click","x":975,"y":180}}

@@ -1,12 +1,12 @@
-# OSWorld-Compatible Package (Public Demo, v3.0.0)
+# OSWorld-Compatible Package (Public Release, v3.1.0)
 
-This directory runs the three demo tasks through an **unmodified official
+This directory runs all five tasks through an **unmodified official
 OSWorld harness** using the included adapter.
 
 ## Contents
 
 - `evaluation_examples/examples/<category>/task_0X.json` — official OSWorld task JSONs.
-- `evaluation_examples/test_all.json`, `test_small.json` — flat UUID lists for the three demo tasks.
+- `evaluation_examples/test_all.json`, `test_small.json` — flat UUID lists for all five tasks.
 - `task_images.json` — task ID → Docker image / task directory mapping.
 - `task_index.json` — task ID → task JSON, solution, image, UUID, category.
 - `adapter/`:
@@ -30,7 +30,8 @@ Prerequisites:
 2. OSWorld Python dependencies in your environment (see
    [`../docs/OSWORLD_FORMAT.md`](../docs/OSWORLD_FORMAT.md)).
 3. Task images built or loaded (`osworld-v3-base:1.0.0`, `osw-v3-task_01:latest`,
-   `osw-v3-task_03:latest`, `osw-v3-task_05:latest`).
+   `osw-v3-task_02:latest`, `osw-v3-task_03:latest`, `osw-v3-task_04:latest`,
+   `osw-v3-task_05:latest`).
 
 ```bash
 export OSWORLD_DIR=/path/to/OSWorld

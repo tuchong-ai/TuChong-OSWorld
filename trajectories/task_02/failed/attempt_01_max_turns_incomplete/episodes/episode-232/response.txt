@@ -1,0 +1,10 @@
+The Replace field is empty. Typing the owner name.
+
+{
+  "analysis": "Find = {{ACTION_OWNER_2}}, Replace empty.",
+  "plan": "Type 'Priya Nair', press Delete to clear autocomplete remainder, then Replace All.",
+  "action": {
+    "type": "type",
+    "text": "Priya Nair"
+  }
+}

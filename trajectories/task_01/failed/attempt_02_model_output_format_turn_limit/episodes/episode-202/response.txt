@@ -1,0 +1,6 @@
+K11 is selected showing NO. I'll type YES; Enter will move to K12 where I'll set YES too.
+
+<｜｜DSML｜｜invoke name="type">
+<｜｜DSML｜｜parameter name="text">YES</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+<｜｜DSML｜｜calls>

@@ -1,0 +1,9 @@
+{
+  "analysis": "The File menu is open and shows 'Export As' with a submenu arrow. I need to navigate to the PDF export option.",
+  "plan": "Hover/click Export As, then choose Export Directly as PDF.",
+  "action": {
+    "type": "mouse_move",
+    "x": 68,
+    "y": 350
+  }
+}

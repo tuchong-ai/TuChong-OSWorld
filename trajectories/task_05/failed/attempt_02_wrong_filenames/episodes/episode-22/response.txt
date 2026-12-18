@@ -1,0 +1,1 @@
+{"analysis":"The warning dialog remains open; Enter toggled the checkbox instead of activating OK.","plan":"Click the OK button directly to dismiss the thumbnail-service warning.","action":{"type":"click","x":640,"y":527,"button":"left"}}

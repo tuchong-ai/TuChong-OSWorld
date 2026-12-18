@@ -1,0 +1,11 @@
+B3 is selected. I'll select the range B2:B5 and fill down from B2's formula.
+
+{
+  "analysis": "B2 has the correct formula (1235 for Engineering). B3 is currently selected.",
+  "plan": "Click B2, shift-click B5, then Ctrl+D to fill the formula down through B5.",
+  "action": {
+    "type": "click",
+    "x": 168,
+    "y": 180
+  }
+}

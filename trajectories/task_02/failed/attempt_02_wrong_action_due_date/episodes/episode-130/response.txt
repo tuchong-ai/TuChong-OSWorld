@@ -1,0 +1,9 @@
+{
+  "analysis": "The Export dialog is in the required Incident_Review folder. The filename is Postmortem_INC-2291, the format is PDF, and automatic extension is enabled, so it will create Postmortem_INC-2291.pdf.",
+  "plan": "Click Export to save the PDF.",
+  "action": {
+    "type": "click",
+    "x": 925,
+    "y": 511
+  }
+}

@@ -1,0 +1,11 @@
+Find = ROOT_CAUSE_CATEGORY. Updating the Replace field.
+
+{
+  "analysis": "Find = {{ROOT_CAUSE_CATEGORY}}, Replace = Priya Nair (needs update).",
+  "plan": "Triple-click Replace field, Delete to clear, type 'Configuration change'.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 320
+  }
+}

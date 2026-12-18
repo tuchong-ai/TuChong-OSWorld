@@ -1,0 +1,3 @@
+All department values correct: Engineering 1235, Facilities 1650, Finance 1500, Sales 1325. Now add TOTAL in B6.
+
+{"analysis":"B2:B5 filled correctly. Need B6=SUM(B2:B5).","plan":"Click B6, type =SUM(B2:B5).","action":{"type":"click","x":165,"y":251,"button":"left"}}

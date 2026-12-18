@@ -1,0 +1,8 @@
+{
+  "analysis": "Find and Replace is open with the Find field active.",
+  "plan": "Enter the first placeholder, set the replacement to INC-2291, and replace all occurrences.",
+  "action": {
+    "type": "type",
+    "text": "{{INCIDENT_ID}}"
+  }
+}

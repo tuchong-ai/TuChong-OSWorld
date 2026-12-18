@@ -1,0 +1,8 @@
+{
+  "analysis": "The document is partially filled, with many placeholders remaining. I will access Organize Macros to use the Basic IDE and automate completion.",
+  "plan": "Open Tools via Alt+T, hover Macros, and select Organize Macros.",
+  "action": {
+    "type": "keypress",
+    "keys": ["alt", "t"]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "analysis": "The executive summary replacement is entered in the Replace field.",
+  "plan": "Replace all executive summary placeholders, then update the Find field to the severity placeholder.",
+  "action": {
+    "type": "click",
+    "x": 849,
+    "y": 363
+  }
+}

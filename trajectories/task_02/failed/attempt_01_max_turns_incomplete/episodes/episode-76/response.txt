@@ -1,0 +1,11 @@
+Find now shows the estimated impact placeholder. Next I'll update the Replace field.
+
+{
+  "analysis": "Find field has {{ESTIMATED_IMPACT}}; Replace field still holds 1,840.",
+  "plan": "Triple-click the Replace field to select its content, verify, then type the impact value.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 320
+  }
+}

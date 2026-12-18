@@ -1,0 +1,8 @@
+{
+  "analysis": "The header line is typed. I need to add a newline and the data rows.",
+  "plan": "Press Return to move to the next line.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

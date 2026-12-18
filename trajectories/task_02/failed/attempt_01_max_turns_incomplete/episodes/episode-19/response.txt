@@ -1,0 +1,9 @@
+{
+  "analysis": "Replace field now has INC-2291.",
+  "plan": "Click Replace All to replace the incident ID placeholder.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

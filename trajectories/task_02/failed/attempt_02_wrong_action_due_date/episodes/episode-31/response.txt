@@ -1,0 +1,8 @@
+{
+  "analysis": "The Tools menu click did not visibly open the menu. I will try the keyboard accelerator Alt+T to open Tools.",
+  "plan": "Open the Tools menu with Alt+T and inspect options for Macros.",
+  "action": {
+    "type": "keypress",
+    "keys": ["alt", "t"]
+  }
+}

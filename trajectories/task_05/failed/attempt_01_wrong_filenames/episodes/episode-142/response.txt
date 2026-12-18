@@ -1,0 +1,3 @@
+All 8 data rows are typed in sorted order. Now I'll save the file as triage_report.csv using Save As.
+
+<{"analysis": "CSV content complete with header and 8 rows sorted by source_filename. Now saving as ~/Desktop/triage_report.csv.", "plan": "Press Ctrl+Shift+S for Save As dialog.", "action": {"type": "keypress", "keys": ["ctrl", "shift", "s"]}}

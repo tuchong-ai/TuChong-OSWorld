@@ -1,0 +1,8 @@
+{
+  "analysis": "J2 is active for the conversion formula. VLOOKUP against the FX Rates sheet needs absolute references.",
+  "plan": "Enter the ROUND/VLOOKUP formula in J2 using absolute FX Rates range.",
+  "action": {
+    "type": "type",
+    "text": "=ROUND(F2*VLOOKUP(G2,'FX Rates'.$A$2:$B$5,2,0),2)"
+  }
+}

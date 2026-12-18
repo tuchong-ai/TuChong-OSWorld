@@ -1,0 +1,7 @@
+The Duplicate? formula using COUNTIFS with a text date criterion is failing (likely because dates are real date values). I'll replace it with a SUMPRODUCT-based formula. First, select K2.
+
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">1038</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">180</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

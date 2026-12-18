@@ -1,0 +1,8 @@
+{
+  "analysis": "Super overview didn't appear. I'll use LibreOffice's Open dialog to browse the Documents/Incident_Review folder and read the notes and policy.",
+  "plan": "Press Ctrl+O to open the file dialog, navigate to Documents/Incident_Review, and open the raw notes file.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "o"]
+  }
+}

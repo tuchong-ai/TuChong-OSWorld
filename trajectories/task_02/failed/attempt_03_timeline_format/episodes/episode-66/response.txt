@@ -1,0 +1,8 @@
+{
+  "analysis": "The Tools menu remains open and macros appear unavailable. I need a terminal to automate placeholder replacement reliably.",
+  "plan": "Close the menu, show the desktop with Super+D, then launch a terminal with Ctrl+Alt+T.",
+  "action": {
+    "type": "keypress",
+    "keys": ["escape"]
+  }
+}

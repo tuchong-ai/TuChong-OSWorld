@@ -1,0 +1,1 @@
+{"analysis":"K2 shows NO correctly. I need to fill the Duplicate? formula down to K13.","plan":"Click K2, copy it, select K3:K13 and paste.","action":{"type":"click","x":1038,"y":180}}

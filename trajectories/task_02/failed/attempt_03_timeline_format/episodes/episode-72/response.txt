@@ -1,0 +1,9 @@
+{
+  "analysis": "Find & Replace is open with the executive summary placeholder in the Find field. Proceeding one placeholder at a time preserves the template layout.",
+  "plan": "Enter the executive summary in Replace and use Replace All, then move to the next placeholder.",
+  "action": {
+    "type": "click",
+    "x": 662,
+    "y": 320
+  }
+}

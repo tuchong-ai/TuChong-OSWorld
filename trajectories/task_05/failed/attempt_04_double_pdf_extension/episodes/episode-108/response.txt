@@ -1,0 +1,3 @@
+Location bar focused with text selected. Type Inbox path.
+
+{"analysis": "Location bar focused. Type Inbox path.", "plan": "Type /home/oai/Inbox and Enter.", "action": {"type": "type", "text": "/home/oai/Inbox"}}

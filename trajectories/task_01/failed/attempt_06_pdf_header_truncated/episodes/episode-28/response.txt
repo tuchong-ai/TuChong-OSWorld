@@ -1,0 +1,1 @@
+{"analysis":"J14:J16 selected with #N/A errors.","plan":"Press Delete to clear contents of the three cells.","action":{"type":"keypress","keys":["Delete"]}}

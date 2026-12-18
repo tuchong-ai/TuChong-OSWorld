@@ -1,0 +1,6 @@
+Only K11 and K12 remain to be set to YES. K11 is currently selected. I'll type YES to replace the formula.
+
+<｜｜DSML｜｜invoke name="type">
+<｜｜DSML｜｜parameter name="text">YES</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+<｜｜DSML｜｜calls>

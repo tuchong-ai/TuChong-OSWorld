@@ -1,0 +1,9 @@
+{
+  "analysis": "LibreOffice Start Center is open. I will reopen the clean template and use a Basic macro to fill all placeholders reliably.",
+  "plan": "Double-click the template thumbnail to reopen template.docx.",
+  "action": {
+    "type": "double_click",
+    "x": 316,
+    "y": 174
+  }
+}

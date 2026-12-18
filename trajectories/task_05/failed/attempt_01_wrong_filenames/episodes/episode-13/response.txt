@@ -1,0 +1,8 @@
+{
+  "analysis": "Triage folder is open and empty.",
+  "plan": "Create the Invoices subfolder first using the New Folder shortcut.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "shift", "n"]
+  }
+}

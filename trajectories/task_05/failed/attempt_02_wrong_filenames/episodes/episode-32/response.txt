@@ -1,0 +1,1 @@
+{"analysis":"The Triage folder is open and empty. I need to create Invoices, Contracts, Reports, Media, and Duplicates inside it.","plan":"Create the Invoices folder first using the new-folder shortcut.","action":{"type":"keypress","keys":["ctrl","shift","n"]}}

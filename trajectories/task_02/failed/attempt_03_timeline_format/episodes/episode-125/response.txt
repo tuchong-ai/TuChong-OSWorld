@@ -1,0 +1,8 @@
+{
+  "analysis": "The new document has the title and Executive Summary heading. I will continue adding each section as separate paragraphs.",
+  "plan": "Insert a paragraph break, type the Executive Summary body, then proceed through Severity and Impact.",
+  "action": {
+    "type": "keypress",
+    "keys": ["enter"]
+  }
+}

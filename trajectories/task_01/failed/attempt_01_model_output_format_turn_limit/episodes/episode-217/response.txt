@@ -1,0 +1,7 @@
+Let me focus on reliably doing this with the Basic IDE, which is the most robust path for the chart and PDF export. Let me try Alt+F11.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter="keys" string="false">["alt", "F11"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

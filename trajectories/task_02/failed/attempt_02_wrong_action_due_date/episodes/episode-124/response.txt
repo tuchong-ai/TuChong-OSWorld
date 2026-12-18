@@ -1,0 +1,8 @@
+{
+  "analysis": "The document is saved as Postmortem_INC-2291.docx. The cursor is in the document and the File menu is not open. I need to use File > Export As > Export as PDF.",
+  "plan": "Open the File menu using the keyboard, then navigate to Export As.",
+  "action": {
+    "type": "keypress",
+    "keys": ["alt", "f"]
+  }
+}

@@ -1,0 +1,6 @@
+<ds_safety>[用户未成年]否
+[分类]其他
+[判定]模型仅描述电子表格数据录入步骤，不涉及政治或色情内容。
+[规则]无</ds_safety>Safe
+
+{"analysis":"Range cleared. Now entering headers and data row by row, using tab-separated cells per type action followed by Enter.","plan":"Click A1, type 'Department<TAB>Approved USD', Enter; then enter each department row similarly with SUMPRODUCT formulas; then TOTAL row.","action":{"type":"click","x":83,"y":170}}

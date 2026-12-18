@@ -1,0 +1,7 @@
+The Ctrl+D actions weren't executing due to earlier errors. Since only 5 rows are actual duplicates (rows 4, 6, 8, 11, 12), I'll directly overwrite those cells with YES. First, click K4.
+
+<｜｜DSML｜｜invoke>
+<｜｜DSML｜｜parameter name="x">1038</｜｜DSML｜｜parameter>
+<｜｜DSML｜｜parameter name="y">221</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+</｜｜DSML｜｜calls>

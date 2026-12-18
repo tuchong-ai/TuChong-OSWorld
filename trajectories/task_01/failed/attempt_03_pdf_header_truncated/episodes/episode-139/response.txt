@@ -1,0 +1,1 @@
+{"analysis":"PDF Options dialog is open, but Range is currently set to selected sheets, which would not satisfy exporting the entire workbook.","plan":"Select Range: All so the PDF includes the entire reviewed workbook, then click Export.","action":{"type":"click","x":339,"y":286,"button":"left"}}

@@ -1,0 +1,1 @@
+{"analysis":"Name Box is focused but might not have its current text selected.","plan":"Select all text and type B2:B5 to select the department Approved USD range.","action":{"type":"keypress","keys":["ctrl","a"]}}

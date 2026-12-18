@@ -1,0 +1,1 @@
+{"analysis":"Name Box is focused showing K3.","plan":"Enter K2:K13 in the Name Box to select the duplicate column range for fill-down.","action":{"type":"type","text":"K2:K13"}}

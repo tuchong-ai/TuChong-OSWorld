@@ -1,0 +1,4 @@
+<｜｜DSML｜｜ invoke name="type">
+<｜｜DSML｜｜ parameter name="text" string="true">=IF(SUMPRODUCT(($C$2:C2=C2)*($E$2:E2=E2)*($B$2:B2<B2))>0,"YES","NO")</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

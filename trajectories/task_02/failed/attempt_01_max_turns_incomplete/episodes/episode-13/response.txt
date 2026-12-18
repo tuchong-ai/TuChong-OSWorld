@@ -1,0 +1,10 @@
+{
+  "analysis": "Sections 3, 4 are visible; action items start at the bottom. Need to scroll further to see the action item fields.",
+  "plan": "Scroll down more to view Section 5 Action Items.",
+  "action": {
+    "type": "scroll",
+    "x": 640,
+    "y": 600,
+    "scroll_y": 450
+  }
+}

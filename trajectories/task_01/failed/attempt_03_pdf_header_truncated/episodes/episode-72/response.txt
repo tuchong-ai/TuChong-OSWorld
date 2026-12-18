@@ -1,0 +1,1 @@
+{"analysis":"The radio selection remains on Before current sheet. Need click the After current sheet label precisely.","plan":"Click the 'After current sheet' radio label, then set the name field.","action":{"type":"click","x":447,"y":232,"button":"left"}}

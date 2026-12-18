@@ -1,0 +1,3 @@
+Renamed correctly. Now cut it and move to Contracts folder.
+
+{"analysis": "scan_contract.pdf renamed to CONTRACT_BLUEHARBORLLC_2025-11-01.pdf. Move to Contracts.", "plan": "Ctrl+X, navigate to Contracts, Ctrl+V.", "action": {"type": "keypress", "keys": ["ctrl", "x"]}}

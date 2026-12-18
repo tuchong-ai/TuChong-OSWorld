@@ -1,0 +1,1 @@
+{"analysis":"J1 header entered; J2 selected for the first Amount (USD) formula.","plan":"Enter a ROUND formula in J2 using the known FX rates, then fill it down through J13.","action":{"type":"type","text":"=ROUND(F2*IF(G2=\"USD\";1;IF(G2=\"EUR\";1.1;IF(G2=\"GBP\";1.25;IF(G2=\"CAD\";0.75;0))));2)"}}

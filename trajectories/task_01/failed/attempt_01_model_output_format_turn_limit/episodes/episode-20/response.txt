@@ -1,0 +1,9 @@
+The whole sheet got selected. Let me click on a single cell to reset, then use the Name Box properly.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">75</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">172</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜>

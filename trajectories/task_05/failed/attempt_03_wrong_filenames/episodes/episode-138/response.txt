@@ -1,0 +1,10 @@
+Line 2 typed correctly. Continuing with the next row.
+
+{
+  "analysis": "Row for a_invoice_scan.pdf is complete on line 2.",
+  "plan": "Press Return, then type the invoice_draft.pdf duplicate row.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

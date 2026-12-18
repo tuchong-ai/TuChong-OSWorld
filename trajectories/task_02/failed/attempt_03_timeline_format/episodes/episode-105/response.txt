@@ -1,0 +1,8 @@
+{
+  "analysis": "Find & Replace is workable but too slow for the many remaining placeholders. I will try enabling macro support so a Basic macro can fill all fields and export both files.",
+  "plan": "Open Tools > Options, adjust LibreOffice macro security if possible, then run a macro.",
+  "action": {
+    "type": "keypress",
+    "keys": ["alt", "t"]
+  }
+}

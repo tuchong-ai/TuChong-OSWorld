@@ -1,0 +1,3 @@
+I'll proceed with manual cell navigation. Let me go to A1 first.
+
+{"analysis": "Menu/keyboard shortcuts for macros are unreliable. I'll proceed manually with cell navigation and formulas. Currently at A4.", "plan": "Press Ctrl+Home to go to A1, then navigate to I1 to add headers.", "action": {"type": "keypress", "keys": ["ctrl", "Home"]}}

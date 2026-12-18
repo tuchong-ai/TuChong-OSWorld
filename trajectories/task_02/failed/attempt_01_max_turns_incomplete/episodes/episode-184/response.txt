@@ -1,0 +1,11 @@
+The Replace field shows the expected tail. Clicking Replace All.
+
+{
+  "analysis": "Replace field tail matches intended explanation ending. Find = ROOT_CAUSE_EXPLANATION placeholder.",
+  "plan": "Click Replace All to apply the root cause explanation.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

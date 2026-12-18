@@ -1,0 +1,8 @@
+{
+  "analysis": "B2:B5 is selected. Fill the formula down.",
+  "plan": "Press Ctrl+D to fill B3:B5 with department-specific SUMIFS.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "d"]
+  }
+}

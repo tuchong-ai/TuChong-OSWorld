@@ -1,0 +1,3 @@
+The submenu clicks aren't registering. I'll use keyboard navigation instead.
+
+{"action":{"type":"keypress","keys":["right","down","Return"]},"analysis":"Tools menu with Macros submenu expanded. Using keyboard to select Edit Macros.","plan":"Press Right to enter the Macros submenu, Down to Edit Macros, Enter to open Basic IDE."}

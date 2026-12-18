@@ -1,0 +1,3 @@
+K2 shows NO correctly. Now fill down K2:K13.
+
+{"analysis":"K2 formula produced 'NO'. Now fill down to K13.","plan":"Select K2:K13 and Ctrl+D.","action":{"type":"click","x":1017,"y":168,"button":"left"}}

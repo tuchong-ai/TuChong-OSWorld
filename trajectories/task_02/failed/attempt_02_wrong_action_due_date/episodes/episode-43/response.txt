@@ -1,0 +1,9 @@
+{
+  "analysis": "The stray 'tm' remains. I will carefully place the cursor immediately before it.",
+  "plan": "Click at the very start of the title line, then press Home and Delete twice.",
+  "action": {
+    "type": "click",
+    "x": 309,
+    "y": 263
+  }
+}

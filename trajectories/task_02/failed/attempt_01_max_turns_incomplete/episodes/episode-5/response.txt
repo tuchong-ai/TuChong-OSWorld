@@ -1,0 +1,9 @@
+{
+  "analysis": "The Incident_Review folder contains policy_excerpt.txt, raw_notes.txt, and template.docx. I need to read the raw notes and policy excerpt.",
+  "plan": "Open raw_notes.txt by double-clicking it.",
+  "action": {
+    "type": "double_click",
+    "x": 485,
+    "y": 306
+  }
+}

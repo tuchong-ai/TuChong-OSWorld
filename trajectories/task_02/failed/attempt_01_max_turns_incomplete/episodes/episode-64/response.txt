@@ -1,0 +1,8 @@
+{
+  "analysis": "Previous responses had parsing errors due to double braces in JSON strings. Find field contains the duration placeholder; Replace field is empty. I'll use Tab to move focus.",
+  "plan": "Press Tab once to move focus from the Find field to the next control.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Tab"]
+  }
+}

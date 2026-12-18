@@ -1,0 +1,1 @@
+[{'role': 'user', 'content': [{'type': 'image_url', 'image_url': {'url': 'data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAAAwDQCdASoYAWQAPm02mEkkIyKhIgkogA2JaW7hdJABLdgSJ4xPGJxXNVpF/Vn6s/Vn6oz+sCRPGJ4xPB2Tbpm2w22G2vIxGcdzjucdzjDlGHjE8YnjE8HX+FEmRvNlkL1Xp9Kn05lcii8Tgrzdq3y8cIAA/v+KILN+LLTAPSU7VgAAFZ5Z5dZeeDzulw+Pj4+Pj4+Pj4+Pj4+Pj4sp9jn7kQ0O3gAA', 'detail': 'auto'}}]}]

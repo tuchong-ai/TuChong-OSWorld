@@ -1,0 +1,8 @@
+{
+  "analysis": "Section 2 heading is entered. Next I will add the severity value as its own paragraph.",
+  "plan": "Press Enter and type 'Severity: Severity 1', then continue with duration and other values.",
+  "action": {
+    "type": "keypress",
+    "keys": ["enter"]
+  }
+}

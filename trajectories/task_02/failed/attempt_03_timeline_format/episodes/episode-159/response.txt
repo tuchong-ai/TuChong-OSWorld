@@ -1,0 +1,8 @@
+{
+  "analysis": "The clean report is complete through the first action item. Two agreed actions remain, followed by saving and exporting.",
+  "plan": "Add the remaining two agreed action items, then save the document as Postmortem_INC-2291.docx and export the PDF.",
+  "action": {
+    "type": "keypress",
+    "keys": ["enter"]
+  }
+}

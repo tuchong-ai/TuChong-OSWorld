@@ -1,0 +1,8 @@
+{
+  "analysis": "The first timeline milestone is entered, and the cursor is on a blank paragraph beneath it.",
+  "plan": "Type the second timeline milestone: root cause identified at 08:53.",
+  "action": {
+    "type": "type",
+    "text": "- 08:53 - Root cause identified: bad configuration change in release cfg-4417 - Daniel Okafor"
+  }
+}

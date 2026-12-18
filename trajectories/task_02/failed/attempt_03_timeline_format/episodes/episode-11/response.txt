@@ -1,0 +1,9 @@
+{
+  "analysis": "The selection is still on policy_excerpt.txt. I need to select raw_notes.txt instead.",
+  "plan": "Click raw_notes.txt once, then click Open.",
+  "action": {
+    "type": "click",
+    "x": 486,
+    "y": 312
+  }
+}

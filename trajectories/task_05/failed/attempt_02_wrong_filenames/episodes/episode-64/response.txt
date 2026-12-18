@@ -1,0 +1,1 @@
+{"analysis":"The Inbox now has 7 files after the invoice was filed. invoice_draft.pdf is the duplicate copy and must move unchanged to Duplicates.","plan":"Select invoice_draft.pdf, cut it, navigate to Triage/Duplicates, and paste it there.","action":{"type":"click","x":239,"y":130,"button":"left"}}

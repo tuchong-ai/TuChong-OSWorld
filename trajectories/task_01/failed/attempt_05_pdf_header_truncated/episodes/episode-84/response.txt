@@ -1,0 +1,1 @@
+{"analysis":"Facilities = 1650 correct. A4 selected.","plan":"Enter Finance in A4, formula in B4, then Sales in A5, formula B5, then TOTAL row.","action":{"type":"type","text":"Finance"}}

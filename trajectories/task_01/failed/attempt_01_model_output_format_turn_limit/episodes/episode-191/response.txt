@@ -1,0 +1,7 @@
+J2 still empty; formula stuck in edit mode. Let me try the lowercase "enter" key name which may be the correct token.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter="keys" string="false">["enter"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

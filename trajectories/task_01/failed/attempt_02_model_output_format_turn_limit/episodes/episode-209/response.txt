@@ -1,0 +1,1 @@
+{"action":{"text":"YES","type":"type"},"analysis":"K11 is selected with old formula showing NO; I need to replace it with YES.","plan":"Type YES to overwrite K11, then Enter."}

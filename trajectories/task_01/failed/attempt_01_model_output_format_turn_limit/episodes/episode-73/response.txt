@@ -1,0 +1,7 @@
+The formula approach for everything (especially the chart and PDF export) is very complex via GUI. Let me try the Tools menu with keyboard mnemonics: Alt+T then M for Macros.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter name="keys" string="false">["alt", "t"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

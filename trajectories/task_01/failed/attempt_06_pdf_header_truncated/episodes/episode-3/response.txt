@@ -1,0 +1,1 @@
+{"analysis":"Zoom crop didn't show the tab bar clearly. The tab clicks didn't switch sheets. I'll use Ctrl+PageDown to move to the next sheet (FX Rates).","plan":"Press Ctrl+PageDown to switch from Transactions to FX Rates, then read the FX rates.","action":{"type":"keypress","keys":["ctrl","pagedown"]}}

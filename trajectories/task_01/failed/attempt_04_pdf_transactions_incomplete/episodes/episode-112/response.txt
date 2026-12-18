@@ -1,0 +1,9 @@
+{
+  "analysis": "PDF Options dialog still open with Range=All. The Export click did not register.",
+  "plan": "Click the Export button precisely.",
+  "action": {
+    "type": "click",
+    "x": 921,
+    "y": 533
+  }
+}

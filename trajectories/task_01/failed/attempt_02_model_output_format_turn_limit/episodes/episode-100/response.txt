@@ -1,0 +1,6 @@
+K2 still shows the old COUNTIFS formula; my retype did not commit. Let me try a clean replace: select K2, delete, then type.
+
+<｜｜DSML｜｜ invoke name="type">
+<｜｜DSML｜｜ parameter name="text" string="true">=IF(SUMPRODUCT(($C$2:C2=C2)*($E$2:E2=E2)*($B$2:B2<B2))>0,"YES","NO")</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

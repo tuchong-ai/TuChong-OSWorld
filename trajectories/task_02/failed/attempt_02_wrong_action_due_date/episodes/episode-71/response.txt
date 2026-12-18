@@ -1,0 +1,8 @@
+{
+  "analysis": "The document has title, executive summary, severity, and duration completed. Need add failed checkouts, estimated impact, five milestones, root cause, and action items.",
+  "plan": "Press Return, then type failed checkouts.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

@@ -1,0 +1,1 @@
+{"analysis":"Name box is focused with A2 selected.","plan":"Type J1 and Enter to jump there, then type the headers.","action":{"type":"type","text":"J1"}}

@@ -1,0 +1,1 @@
+{"analysis":"Append Sheet dialog with name field 'Sheet3' highlighted.","plan":"Type Reconciliation and click OK.","action":{"type":"type","text":"Reconciliation"}}

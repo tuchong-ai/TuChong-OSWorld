@@ -1,0 +1,8 @@
+{
+  "analysis": "Four folders now exist: Contracts, Invoices, Media, Reports. Need Duplicates.",
+  "plan": "Create the Duplicates folder with Ctrl+Shift+N.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "shift", "n"]
+  }
+}

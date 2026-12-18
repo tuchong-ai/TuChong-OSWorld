@@ -9,6 +9,15 @@
     "uuid": "225cdfa1-318a-5b95-881d-6fac622f0b96"
   },
   {
+    "task_id": "task_02",
+    "task_json": "osworld/evaluation_examples/examples/libreoffice_writer/task_02.json",
+    "task_dir": "harbor/tasks/task_02_incident_postmortem",
+    "solution": "harbor/tasks/task_02_incident_postmortem/solution/solve.sh",
+    "image": "osw-v3-task_02:latest",
+    "category": "libreoffice_writer",
+    "uuid": "c037cce0-c8c0-5a91-ba79-0a44aa9de220"
+  },
+  {
     "task_id": "task_03",
     "task_json": "osworld/evaluation_examples/examples/chrome/task_03.json",
     "task_dir": "harbor/tasks/task_03_order_exceptions",
@@ -16,6 +25,15 @@
     "image": "osw-v3-task_03:latest",
     "category": "chrome",
     "uuid": "7847b4cd-67e2-5919-ae0c-c4b79bbd379b"
+  },
+  {
+    "task_id": "task_04",
+    "task_json": "osworld/evaluation_examples/examples/chrome/task_04.json",
+    "task_dir": "harbor/tasks/task_04_workshop_scheduling",
+    "solution": "harbor/tasks/task_04_workshop_scheduling/solution/solve.sh",
+    "image": "osw-v3-task_04:latest",
+    "category": "chrome",
+    "uuid": "b7844d65-5251-5704-b035-392392c6a03a"
   },
   {
     "task_id": "task_05",

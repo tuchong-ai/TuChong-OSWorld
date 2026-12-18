@@ -1,0 +1,1 @@
+{"analysis":"The whole sheet remains selected. I'll press Escape, click J2 to deselect, then retype the formula correctly.","plan":"Press Escape, click J2, then type the corrected formula with quoted sheet name.","action":{"type":"keypress","keys":["Escape"]}}

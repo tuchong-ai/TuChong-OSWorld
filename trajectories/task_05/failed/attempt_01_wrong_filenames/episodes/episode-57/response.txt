@@ -1,0 +1,8 @@
+{
+  "analysis": "The location bar is active and selected.",
+  "plan": "Type the Inbox path and press Enter.",
+  "action": {
+    "type": "type",
+    "text": "/home/oai/Inbox"
+  }
+}

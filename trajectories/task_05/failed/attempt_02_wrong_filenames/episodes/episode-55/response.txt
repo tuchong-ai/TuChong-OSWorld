@@ -1,0 +1,1 @@
+{"analysis":"The rename dialog shows the new invoice filename ending in RTHWIND_PAPER_2025-10-04, with the earlier portion likely scrolled out of view. The .pdf extension remains preserved.","plan":"Confirm the rename, then cut the renamed invoice and paste it into Triage/Invoices.","action":{"type":"click","x":745,"y":484,"button":"left"}}

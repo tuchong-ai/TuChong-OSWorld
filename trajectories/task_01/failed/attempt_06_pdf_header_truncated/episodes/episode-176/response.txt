@@ -1,0 +1,3 @@
+B2 selected and empty. Enter the SUMIFS formula.
+
+{"action":{"type":"type","text":"=SUMIFS(Transactions.$J$2:$J$13,Transactions.$D$2:$D$13,$A2,Transactions.$H$2:$H$13,\"Paid\",Transactions.$K$2:$K$13,\"NO\")+SUMIFS(Transactions.$J$2:$J$13,Transactions.$D$2:$D$13,$A2,Transactions.$H$2:$H$13,\"Approved\",Transactions.$K$2:$K$13,\"NO\")"},"analysis":"B2 selected, empty.","plan":"Enter SUMIFS formula, confirm, fill B2:B5, then SUM in B6."}

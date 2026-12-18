@@ -1,0 +1,1 @@
+{"analysis":"Name Box now contains B6 for the TOTAL amount cell.","plan":"Press Enter to select B6 and enter the total formula.","action":{"type":"keypress","keys":["enter"]}}

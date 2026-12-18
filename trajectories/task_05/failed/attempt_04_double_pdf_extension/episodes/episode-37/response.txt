@@ -1,0 +1,1 @@
+{"analysis": "Name field shows Invoices. Click Create.", "plan": "Click Create to make Invoices folder.", "action": {"type": "click", "x": 747, "y": 483}}

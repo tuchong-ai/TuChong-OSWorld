@@ -1,0 +1,8 @@
+{
+  "analysis": "The first three timeline milestones are complete and the cursor is on a blank line under the timeline.",
+  "plan": "Add the customer impact event at 09:07, then the incident resolved event at 09:10.",
+  "action": {
+    "type": "type",
+    "text": "- 09:07 - Customer impact reported: 1,840 failed checkouts across EU and US - Lena Fischer"
+  }
+}

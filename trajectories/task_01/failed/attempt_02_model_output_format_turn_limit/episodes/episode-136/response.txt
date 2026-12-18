@@ -1,0 +1,6 @@
+K4 selected. I'll clear it and set to YES (it's a genuine duplicate). Since typing can be unreliable, I'll use Delete then type.
+
+<｜｜DSML｜｜invoke name="keypress">
+<｜｜DSML｜｜parameter name="keys" string="false">["Delete"]</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+</｜｜DSML｜｜calls>

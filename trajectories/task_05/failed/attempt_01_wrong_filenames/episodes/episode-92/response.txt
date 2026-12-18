@@ -1,0 +1,8 @@
+{
+  "analysis": "The filename field text 'Reports' is selected.",
+  "plan": "Type the desired archive base name '2025-Q4-reports'.",
+  "action": {
+    "type": "type",
+    "text": "2025-Q4-reports"
+  }
+}

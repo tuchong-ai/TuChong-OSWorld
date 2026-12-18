@@ -1,0 +1,8 @@
+{
+  "analysis": "The clean report now includes the first two agreed action items. Only the third agreed action remains, followed by saving as DOCX and exporting a PDF.",
+  "plan": "Add the Improve response action item, then use Save As for Postmortem_INC-2291.docx and Export As PDF.",
+  "action": {
+    "type": "keypress",
+    "keys": ["enter"]
+  }
+}

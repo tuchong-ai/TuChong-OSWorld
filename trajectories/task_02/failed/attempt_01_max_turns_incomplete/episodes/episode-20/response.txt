@@ -1,0 +1,11 @@
+Incident ID replaced. Now the short title.
+
+{
+  "analysis": "Incident ID replaced (1 replacement). Next replace {{SHORT_TITLE}}.",
+  "plan": "Click Find field, select all, type {{SHORT_TITLE}}. Then Replace field select all, type 'Checkout API Outage', Replace All.",
+  "action": {
+    "type": "click",
+    "x": 668,
+    "y": 249
+  }
+}

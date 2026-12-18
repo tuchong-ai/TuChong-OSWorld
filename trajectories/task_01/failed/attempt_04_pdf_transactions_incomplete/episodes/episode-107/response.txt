@@ -1,0 +1,10 @@
+The chart is placed correctly. Now I'll save the workbook.
+
+{
+  "analysis": "Chart is embedded on Reconciliation sheet. Need to save the xlsx.",
+  "plan": "Press Ctrl+S to save, keeping xlsx format if prompted.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "s"]
+  }
+}

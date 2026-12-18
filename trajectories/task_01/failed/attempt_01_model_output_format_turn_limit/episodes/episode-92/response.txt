@@ -1,0 +1,8 @@
+The Name Box still shows A1 and Tab presses didn't register. Counting the headers, there are 9 columns (A-I where Notes is column I). So I need to add new columns J (Amount (USD)) and K (Duplicate?). Let me use the Name Box carefully — click it once to focus.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">82</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter name="y" string="false">172</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

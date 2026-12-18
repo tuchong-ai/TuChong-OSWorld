@@ -1,0 +1,9 @@
+{
+  "analysis": "Find and Replace is closed. The incident ID placeholder was successfully replaced; remaining placeholders are visible. I will use a Basic macro for reliable bulk replacement and export.",
+  "plan": "Open the Tools menu and navigate to Macros.",
+  "action": {
+    "type": "click",
+    "x": 263,
+    "y": 71
+  }
+}

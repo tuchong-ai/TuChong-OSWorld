@@ -1,0 +1,8 @@
+{
+  "analysis": "The filename field text is selected in the Save As dialog.",
+  "plan": "Type the required filename without extension, then choose DOCX file type.",
+  "action": {
+    "type": "type",
+    "text": "Postmortem_INC-2291"
+  }
+}

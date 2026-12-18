@@ -1,0 +1,1 @@
+{"analysis":"Four data rows are present and correctly line-delimited. The remaining rows are scan_contract.pdf and the reports/media items.","plan":"Start a new line and enter the scan_contract.pdf row with its renamed destination in Contracts.","action":{"type":"keypress","keys":["Return"]}}

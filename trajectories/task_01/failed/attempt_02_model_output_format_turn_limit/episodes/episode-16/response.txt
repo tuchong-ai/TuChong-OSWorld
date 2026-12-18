@@ -1,0 +1,1 @@
+{"analysis":"J1 header entered. Now Tab to K1 and enter the Duplicate? header.","plan":"Press Tab to commit and move to K1, then type Duplicate? and press Enter.","action":{"type":"keypress","keys":["Tab"]}}

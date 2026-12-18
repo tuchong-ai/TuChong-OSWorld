@@ -1,0 +1,10 @@
+{
+  "analysis": "The template is open. Visible placeholders cover the title, executive summary, severity/impact, and timeline. I need to inspect the remaining sections and exact placeholder names before filling them.",
+  "plan": "Scroll down through the template to read all remaining placeholders.",
+  "action": {
+    "type": "scroll",
+    "x": 920,
+    "y": 710,
+    "scroll_y": 646
+  }
+}

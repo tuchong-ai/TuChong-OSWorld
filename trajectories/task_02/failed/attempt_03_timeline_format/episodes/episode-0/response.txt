@@ -1,0 +1,8 @@
+{
+  "analysis": "LibreOffice Writer is open with template.docx. I need to inspect the raw notes, policy excerpt, and template content in Documents/Incident_Review before filling and exporting the postmortem.",
+  "plan": "Open a terminal to list and read the incident review files, determine required severity and timeline details, then generate or edit the final DOCX and export a PDF.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "alt", "t"]
+  }
+}

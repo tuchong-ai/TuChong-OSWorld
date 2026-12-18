@@ -1,0 +1,3 @@
+K14:K17 selected. Delete contents.
+
+{"analysis":"Duplicate column correct for data rows. Delete stray K14:K17.","plan":"Press Delete to clear extra cells.","action":{"type":"keypress","keys":["Delete"]}}

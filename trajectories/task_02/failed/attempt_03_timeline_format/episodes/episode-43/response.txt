@@ -1,0 +1,8 @@
+{
+  "analysis": "Find & Replace works but there are many placeholders. A Basic macro remains the most reliable method, and the Find dialog must be closed first.",
+  "plan": "Close Find and Replace, then use the Tools menu to open Macros > Basic Macros.",
+  "action": {
+    "type": "keypress",
+    "keys": ["escape"]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "analysis": "Open dialog shows policy_excerpt.txt, raw_notes.txt, and template.docx in Incident_Review.",
+  "plan": "Double-click policy_excerpt.txt to open and read it.",
+  "action": {
+    "type": "double_click",
+    "x": 487,
+    "y": 291
+  }
+}

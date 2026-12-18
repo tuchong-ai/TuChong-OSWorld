@@ -1,0 +1,3 @@
+The dialog is open with base name selected. To be safe, I'll select all text including extension, then type the complete filename.
+
+{"analysis": "Rename dialog open, base name selected. Select all to include .pdf explicitly.", "plan": "Ctrl+A to select all, then type full filename with .pdf.", "action": {"type": "keypress", "keys": ["ctrl", "a"]}}

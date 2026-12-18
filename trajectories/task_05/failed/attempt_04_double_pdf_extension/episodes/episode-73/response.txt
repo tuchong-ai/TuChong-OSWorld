@@ -1,0 +1,3 @@
+The location bar is editable. Let me type the Invoices path.
+
+{"analysis": "Location bar active in Inbox. Type Invoices path to navigate.", "plan": "Type the Invoices folder path and Enter.", "action": {"type": "keypress", "keys": ["ctrl", "a"]}}

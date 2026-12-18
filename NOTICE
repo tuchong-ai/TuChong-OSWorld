@@ -1,21 +1,22 @@
-Tuchong-OSWorld 3.0.0 — Public Demo Release
-==========================================
+Tuchong-OSWorld v3.1.0 — Public Release
+========================================
 
 Copyright (c) 2026 Tuchong AI Lab. All rights reserved.
 
-This repository contains the public demo subset of Tuchong-OSWorld 3.0.0:
-three independently runnable, verifier-checked OSWorld-compatible GUI tasks
-provided in both Harbor-native and OSWorld-compatible formats, together with
-the shared guarded desktop runtime definitions and compatibility adapter.
+This repository contains the public release of Tuchong-OSWorld 3.0.0: all five
+independently runnable, verifier-checked OSWorld-compatible GUI tasks provided
+in both Harbor-native and OSWorld-compatible formats, the shared guarded
+desktop runtime definitions and compatibility adapter, and a real-model GUI
+trajectory dataset (3 success trajectories and 13 curated model-failure
+trajectories).
 
-The demo task content, verifiers, environment definitions, adapters, and
-documentation are proprietary works of Tuchong AI Lab licensed under the
-TuChong-OSWorld 3.0 Public Demo Dataset License (see LICENSE).
+The task content, verifiers, environment definitions, adapters, trajectory
+data, and documentation are proprietary works of Tuchong AI Lab licensed under
+the TuChong-OSWorld 3.0 Public Demo Dataset License (see LICENSE).
 
 The task environments are built from public Debian bookworm packages and
 third-party open-source applications. Those components remain under their own
-licenses. See THIRD_PARTY_NOTICES.md and docs/DEPENDENCIES.md for the major
-components and license families. The OSWorld harness is an external Apache-2.0
+licenses. See THIRD_PARTY_NOTICES.md for the major components and license families. The OSWorld harness is an external Apache-2.0
 project and is not vendored in this repository.
 
 Verified architecture for the guarded runtime: linux/arm64. Native x86_64

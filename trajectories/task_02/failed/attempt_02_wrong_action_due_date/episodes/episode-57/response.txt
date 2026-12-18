@@ -1,0 +1,9 @@
+{
+  "analysis": "A blank Writer document is open. I will build the postmortem with normal readable formatting.",
+  "plan": "Set the font size to 12, then type the document paragraph by paragraph using Return keypresses between paragraphs.",
+  "action": {
+    "type": "click",
+    "x": 434,
+    "y": 87
+  }
+}

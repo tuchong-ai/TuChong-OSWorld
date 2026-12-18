@@ -1,0 +1,9 @@
+{
+  "analysis": "The File menu is open. 'Export As' is visible with a submenu arrow.",
+  "plan": "Open the Export As submenu and select Export as PDF.",
+  "action": {
+    "type": "click",
+    "x": 92,
+    "y": 352
+  }
+}

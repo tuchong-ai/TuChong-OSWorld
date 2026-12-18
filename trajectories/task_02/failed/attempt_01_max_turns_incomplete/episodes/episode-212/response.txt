@@ -1,0 +1,8 @@
+{
+  "analysis": "Replace field content (the action 1 text) is selected.",
+  "plan": "Press Delete to clear the field, then type 'Daniel Okafor'.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Delete"]
+  }
+}

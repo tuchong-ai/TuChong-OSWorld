@@ -1,0 +1,10 @@
+A1 is empty now. I'll enter values one per cell, pressing Enter after each.
+
+{
+  "analysis": "A1 is cleared and selected. I'll enter the header and department names one row at a time.",
+  "plan": "Type Department in A1, press Enter, then continue with each value.",
+  "action": {
+    "type": "type",
+    "text": "Department"
+  }
+}

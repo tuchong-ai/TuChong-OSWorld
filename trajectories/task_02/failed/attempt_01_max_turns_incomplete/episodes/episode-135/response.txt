@@ -1,0 +1,11 @@
+Find is set to EVENT_3. I'll clear the Replace field and enter the rollback description.
+
+{
+  "analysis": "Find = {{EVENT_3}}, Replace = Daniel Okafor (needs update).",
+  "plan": "Triple-click Replace field to select, press Delete to clear, then type the rollback event.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 320
+  }
+}

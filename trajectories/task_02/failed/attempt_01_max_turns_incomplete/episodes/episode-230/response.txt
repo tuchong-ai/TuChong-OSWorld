@@ -1,0 +1,11 @@
+Find = ACTION_OWNER_2. Updating the Replace field to Priya Nair.
+
+{
+  "analysis": "Find = {{ACTION_OWNER_2}}, Replace = action 2 text (needs update to Priya Nair).",
+  "plan": "Triple-click Replace field, Delete to clear, type 'Priya Nair'.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 320
+  }
+}

@@ -1,0 +1,1 @@
+{"analysis":"Now at K1. Ready to enter the header.","plan":"Type 'Duplicate?' in K1, then press Enter and go to K2 for the formula.","action":{"type":"type","text":"Duplicate?"}}

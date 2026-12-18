@@ -1,0 +1,11 @@
+Find = ACTION_TYPE_2. Updating Replace to "Detect earlier".
+
+{
+  "analysis": "Find = {{ACTION_TYPE_2}}, Replace = Prevent recurrence (needs update to 'Detect earlier').",
+  "plan": "Triple-click Replace field, Delete to clear, type 'Detect earlier', Replace All.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 320
+  }
+}

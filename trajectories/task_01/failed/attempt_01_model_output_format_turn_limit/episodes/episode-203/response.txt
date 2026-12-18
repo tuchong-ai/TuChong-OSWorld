@@ -1,0 +1,7 @@
+Let me click the Name Box and type the range to fill.
+
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter="x" string="false">92</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter="y" string="false">172</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

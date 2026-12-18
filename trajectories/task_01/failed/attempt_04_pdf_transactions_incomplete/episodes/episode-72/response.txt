@@ -1,0 +1,8 @@
+{
+  "analysis": "A4 is selected. Continue entering Finance, Sales, TOTAL.",
+  "plan": "Type Finance, press Enter; then repeat for the remaining labels.",
+  "action": {
+    "type": "type",
+    "text": "Finance"
+  }
+}

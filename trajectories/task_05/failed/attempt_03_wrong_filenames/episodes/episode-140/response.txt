@@ -1,0 +1,10 @@
+Row 3 correct. Continuing with the next rows.
+
+{
+  "analysis": "Rows 1-3 complete (header, a_invoice_scan, invoice_draft).",
+  "plan": "Press Return, then type the notes_client_call.txt row.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

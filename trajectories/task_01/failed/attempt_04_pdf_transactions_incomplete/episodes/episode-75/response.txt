@@ -1,0 +1,8 @@
+{
+  "analysis": "A5 contains Sales. Enter TOTAL in A6.",
+  "plan": "Press Enter, type TOTAL, then move to B1 for the header.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

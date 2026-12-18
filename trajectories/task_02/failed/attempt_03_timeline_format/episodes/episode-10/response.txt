@@ -1,0 +1,9 @@
+{
+  "analysis": "The Open dialog shows raw_notes.txt in the file list.",
+  "plan": "Single-click raw_notes.txt, then click Open.",
+  "action": {
+    "type": "click",
+    "x": 493,
+    "y": 291
+  }
+}

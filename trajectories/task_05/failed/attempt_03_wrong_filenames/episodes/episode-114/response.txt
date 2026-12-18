@@ -1,0 +1,8 @@
+{
+  "analysis": "Both media files are cut to clipboard. Location bar needs to be opened to navigate to Media.",
+  "plan": "Open location bar with Ctrl+L.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "l"]
+  }
+}

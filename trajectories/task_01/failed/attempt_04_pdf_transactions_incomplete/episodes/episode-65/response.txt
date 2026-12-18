@@ -1,0 +1,10 @@
+Newlines were concatenated into one cell. I'll clear and enter values cell by cell.
+
+{
+  "analysis": "The newline-separated text was inserted as one string in A1. I'll clear it and type each value followed by Enter.",
+  "plan": "Press Escape, Delete to clear A1, then type Department, press Enter, type Engineering, press Enter, etc.",
+  "action": {
+    "type": "keypress",
+    "keys": ["escape"]
+  }
+}

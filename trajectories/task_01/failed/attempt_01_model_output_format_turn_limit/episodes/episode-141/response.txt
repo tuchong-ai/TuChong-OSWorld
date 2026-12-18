@@ -1,0 +1,7 @@
+The entry got cancelled - J1 is blank now. Let me retype the header.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="type">
+<｜｜DSML｜｜ parameter="text">Amount (USD)</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

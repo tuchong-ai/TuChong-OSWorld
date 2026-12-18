@@ -1,0 +1,3 @@
+B2:B5 selected with B2 formula. Fill down with Ctrl+D.
+
+{"action":{"type":"keypress","keys":["ctrl","d"]},"analysis":"B2:B5 selected.","plan":"Ctrl+D to fill formulas, then fix B6 SUM."}

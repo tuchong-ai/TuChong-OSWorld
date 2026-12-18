@@ -1,0 +1,1 @@
+{"analysis":"A5 selected. Enter Sales and TOTAL, then formulas.","plan":"Type Sales, Return, TOTAL.","action":{"type":"type","text":"Sales"}}

@@ -1,0 +1,8 @@
+{
+  "analysis": "Raw notes are now readable: incident times, root cause, impact, and three agreed action items. I still need the policy excerpt to determine severity.",
+  "plan": "Open policy_excerpt.txt from the same folder.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "o"]
+  }
+}

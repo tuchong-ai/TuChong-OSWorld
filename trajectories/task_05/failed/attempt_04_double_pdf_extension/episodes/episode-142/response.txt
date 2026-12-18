@@ -1,0 +1,3 @@
+In Media folder. Paste the files.
+
+{"analysis": "In Media folder (empty). Paste the 2 cut media files.", "plan": "Ctrl+V to paste.", "action": {"type": "keypress", "keys": ["ctrl", "v"]}}

@@ -1,0 +1,8 @@
+{
+  "analysis": "The conversion formula is entered in J2. It uses absolute references to the FX Rates table.",
+  "plan": "Press Enter to commit J2, then move to K2 and enter the duplicate detection formula.",
+  "action": {
+    "type": "keypress",
+    "keys": ["enter"]
+  }
+}

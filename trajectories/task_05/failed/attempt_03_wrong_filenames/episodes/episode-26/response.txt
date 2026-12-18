@@ -1,0 +1,8 @@
+{
+  "analysis": "The location bar is focused and editable. I will enter the Documents directory path.",
+  "plan": "Type /home/oai/Documents and press Enter to navigate there.",
+  "action": {
+    "type": "type",
+    "text": "/home/oai/Documents"
+  }
+}

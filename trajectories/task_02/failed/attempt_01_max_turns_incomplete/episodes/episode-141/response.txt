@@ -1,0 +1,11 @@
+Find = OWNER_3. Now updating the Replace field with the owner name.
+
+{
+  "analysis": "Find = {{OWNER_3}}, Replace = rollback text (needs update).",
+  "plan": "Triple-click Replace field to select its content.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 320
+  }
+}

@@ -1,0 +1,7 @@
+The Reconciliation sheet is created. Now I'll build the summary table. Starting with headers in A1.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="type">
+<｜｜DSML｜｜ parameter name="text" string="true">Department</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

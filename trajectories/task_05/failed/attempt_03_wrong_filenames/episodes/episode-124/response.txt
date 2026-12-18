@@ -1,0 +1,8 @@
+{
+  "analysis": "Desktop path typed in location bar.",
+  "plan": "Press Enter to navigate to the Desktop.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

@@ -1,0 +1,1 @@
+{"analysis":"Name set to Reconciliation, 'After current sheet' selected.","plan":"Click OK to create the sheet.","action":{"type":"click","x":854,"y":534,"button":"left"}}

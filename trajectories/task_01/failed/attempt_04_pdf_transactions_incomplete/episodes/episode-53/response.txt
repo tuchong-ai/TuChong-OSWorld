@@ -1,0 +1,9 @@
+{
+  "analysis": "Insert Sheet dialog is open with default name Sheet3 and position Before current sheet.",
+  "plan": "Select 'After current sheet', set name to Reconciliation, then OK.",
+  "action": {
+    "type": "click",
+    "x": 396,
+    "y": 274
+  }
+}

@@ -1,0 +1,1 @@
+{"analysis":"Duplicate? header is entered and editing in K1.","plan":"Commit header, then enter duplicate-detection formula in K2 and fill down.","action":{"type":"keypress","keys":["enter"]}}

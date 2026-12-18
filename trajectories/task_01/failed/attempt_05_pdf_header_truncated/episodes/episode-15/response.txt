@@ -1,0 +1,1 @@
+{"analysis":"J2 selected. Headers are in place. Now entering the amount and duplicate formulas.","plan":"Type amount formula in J2, Tab, duplicate formula in K2, Enter. Then fill J2:K2 down through row 13.","action":{"type":"type","text":"=ROUND(F2*VLOOKUP(G2,'FX Rates'.$A$2:$B$5,2,0),2)\t=IF(COUNTIFS($C$2:C1,C2,$E$2:E1,E2)>0,\"YES\",\"NO\")"}}

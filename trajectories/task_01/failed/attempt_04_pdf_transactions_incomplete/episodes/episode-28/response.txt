@@ -1,0 +1,8 @@
+{
+  "analysis": "The duplicate formula is entered in K2. Next, commit it and fill down through K13.",
+  "plan": "Press Enter to commit the formula, then select K2:K13 and press Ctrl+D.",
+  "action": {
+    "type": "keypress",
+    "keys": ["enter"]
+  }
+}

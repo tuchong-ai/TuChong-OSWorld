@@ -1,0 +1,9 @@
+{
+  "analysis": "At the home folder. Inbox is visible.",
+  "plan": "Open Inbox and inspect notes_client_call.txt.",
+  "action": {
+    "type": "double_click",
+    "x": 396,
+    "y": 133
+  }
+}

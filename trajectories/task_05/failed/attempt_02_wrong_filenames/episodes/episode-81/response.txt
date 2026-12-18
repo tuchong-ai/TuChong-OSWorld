@@ -1,0 +1,1 @@
+{"analysis":"The Contracts folder is open and empty, ready to receive the renamed contract.","plan":"Paste the cut contract into Contracts, then return to the Inbox for the remaining report and media files.","action":{"type":"keypress","keys":["ctrl","v"]}}

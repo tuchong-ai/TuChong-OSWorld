@@ -1,0 +1,9 @@
+{
+  "analysis": "The dropdown currently shows Unified Office Format text, one option above the desired Word 2007-365 (.docx).",
+  "plan": "Focus the file type dropdown, press Down once to select Word 2007-365 (.docx), then press Enter.",
+  "action": {
+    "type": "click",
+    "x": 849,
+    "y": 513
+  }
+}

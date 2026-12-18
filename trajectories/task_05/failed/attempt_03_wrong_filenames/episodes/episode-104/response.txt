@@ -1,0 +1,11 @@
+Filename is set. Now I'll change the archive format from .tar.gz to .zip.
+
+{
+  "analysis": "Filename is '2025-Q4-reports'. Need to change archive type to .zip.",
+  "plan": "Click the format dropdown (.tar.gz) to see available formats.",
+  "action": {
+    "type": "click",
+    "x": 791,
+    "y": 338
+  }
+}

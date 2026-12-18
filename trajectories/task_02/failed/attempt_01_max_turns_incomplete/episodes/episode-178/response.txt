@@ -1,0 +1,11 @@
+Find = ROOT_CAUSE_CATEGORY, Replace = Configuration change. Applying.
+
+{
+  "analysis": "Find has ROOT_CAUSE_CATEGORY placeholder, Replace shows Configuration change.",
+  "plan": "Click Replace All to apply the category.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

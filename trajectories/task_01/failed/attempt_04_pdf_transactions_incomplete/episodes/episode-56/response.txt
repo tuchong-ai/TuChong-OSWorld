@@ -1,0 +1,9 @@
+{
+  "analysis": "Name is set to Reconciliation. Confirm to create the sheet.",
+  "plan": "Click OK.",
+  "action": {
+    "type": "click",
+    "x": 851,
+    "y": 537
+  }
+}

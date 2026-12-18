@@ -1,0 +1,10 @@
+The dialog is still open and Alt+R caused a document selection. I'll press Escape to close the dialog.
+
+{
+  "analysis": "Find and Replace dialog still open; Alt+R affected the document instead.",
+  "plan": "Press Escape to close the dialog and assess document state.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Escape"]
+  }
+}

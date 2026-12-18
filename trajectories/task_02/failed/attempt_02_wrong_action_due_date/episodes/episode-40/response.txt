@@ -1,0 +1,8 @@
+{
+  "analysis": "The previous macro menu interactions closed without opening the Basic IDE. I will reopen Tools and use precise keyboard navigation to select Edit Macros.",
+  "plan": "Press Alt+T to open Tools, then use 'M' to select Macros, Right to open the submenu, Down once to highlight Edit Macros, and Enter.",
+  "action": {
+    "type": "keypress",
+    "keys": ["alt", "t", "m", "Right", "Down", "Return"]
+  }
+}

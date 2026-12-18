@@ -1,0 +1,8 @@
+{
+  "analysis": "The severity line is entered. Next I will add the duration line.",
+  "plan": "Type Duration: 28 minutes.",
+  "action": {
+    "type": "type",
+    "text": "Duration: 28 minutes"
+  }
+}

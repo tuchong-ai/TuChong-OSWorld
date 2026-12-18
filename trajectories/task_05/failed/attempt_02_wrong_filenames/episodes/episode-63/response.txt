@@ -1,0 +1,1 @@
+{"analysis":"The Inbox path is entered but still displaying the Invoices folder contents.","plan":"Open the Inbox path, then select the duplicate invoice_draft.pdf.","action":{"type":"keypress","keys":["Return"]}}

@@ -1,0 +1,9 @@
+{
+  "analysis": "The incident ID placeholder is in the Find field.",
+  "plan": "Enter INC-2291 in Replace and click Replace All.",
+  "action": {
+    "type": "click",
+    "x": 634,
+    "y": 320
+  }
+}

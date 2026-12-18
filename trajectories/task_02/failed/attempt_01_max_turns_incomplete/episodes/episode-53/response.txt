@@ -1,0 +1,10 @@
+The type keeps going into Find. I'll fix Find, then use Alt+R to focus the Replace field instead of clicking.
+
+{
+  "analysis": "Find field now has '{{DURATION}}28 minutes'. Need to fix it and use Alt+R to focus the Replace field reliably.",
+  "plan": "Select all in Find field and retype {{DURATION}}.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "a"]
+  }
+}

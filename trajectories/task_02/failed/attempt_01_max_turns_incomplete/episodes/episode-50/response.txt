@@ -1,0 +1,10 @@
+Find field is selected. Typing new placeholder.
+
+{
+  "analysis": "Find field {{SEVERITY}} is selected.",
+  "plan": "Type {{DURATION}}.",
+  "action": {
+    "type": "type",
+    "text": "{{DURATION}}"
+  }
+}

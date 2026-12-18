@@ -1,0 +1,6 @@
+K9 is correct (NO). Now I'm at K9; I'll move up to K8 and set YES.
+
+<｜｜DSML｜｜invoke name="keypress">
+<｜｜DSML｜｜parameter name="keys">["Up"]</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+<｜｜DSML｜｜calls>

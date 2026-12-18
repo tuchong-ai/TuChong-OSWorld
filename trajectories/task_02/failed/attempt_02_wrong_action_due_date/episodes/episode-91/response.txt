@@ -1,0 +1,8 @@
+{
+  "analysis": "The Root Cause section heading is placed. The cursor is on a blank line where the category should go.",
+  "plan": "Enter the root cause category, then add the explanation on the following line.",
+  "action": {
+    "type": "type",
+    "text": "Category: Configuration change"
+  }
+}

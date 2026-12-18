@@ -1,0 +1,1 @@
+{"analysis":"K2 selected with formula that incorrectly counts itself (shows >0 with range starting at row 1). I'll replace with a formula counting all rows through the current one and checking >1.","plan":"Type corrected duplicate formula into K2 and commit.","action":{"type":"type","text":"=IF(COUNTIFS($C$2:C2,C2,$E$2:E2,E2)>1,\"YES\",\"NO\")"}}

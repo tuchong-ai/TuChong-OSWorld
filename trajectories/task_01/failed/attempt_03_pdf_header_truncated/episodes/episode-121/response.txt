@@ -1,0 +1,1 @@
+{"analysis":"Reconciliation table is complete, including TOTAL=5710. Need select A1:B5 (excluding TOTAL) and insert a column chart.","plan":"Use the Name Box to select A1:B5, then open Insert > Chart.","action":{"type":"click","x":93,"y":121,"button":"left"}}

@@ -1,0 +1,8 @@
+{
+  "analysis": "The first timeline milestone is entered. There are four remaining milestones, followed by root cause and action items.",
+  "plan": "Press Return, then type the root cause identified milestone.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

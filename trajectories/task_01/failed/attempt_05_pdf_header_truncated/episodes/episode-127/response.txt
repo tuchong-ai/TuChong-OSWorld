@@ -1,0 +1,3 @@
+PDF Options open. Currently only selected sheet range is chosen; I'll select All to export the entire workbook.
+
+{"analysis":"PDF Options dialog open under General tab, Range currently 'Selection/Selected sheet(s)'. Need whole workbook.","plan":"Select 'All' radio for Range, then click Export and save to Documents/Vendor_Ledger_Reviewed.pdf.","action":{"type":"click","x":337,"y":290}}

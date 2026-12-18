@@ -1,0 +1,10 @@
+Find field content fully selected. Retyping the placeholder.
+
+{
+  "analysis": "Find field text is selected.",
+  "plan": "Type {{DURATION}} to fix Find field.",
+  "action": {
+    "type": "type",
+    "text": "{{DURATION}}"
+  }
+}

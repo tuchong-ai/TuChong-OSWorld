@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-verify_dataset.py — Tuchong-OSWorld public demo integrity verification.
+verify_dataset.py — Tuchong-OSWorld public release integrity verification.
 
 Usage:
     python3 tools/verify_dataset.py [repo_root]
@@ -13,12 +13,13 @@ Checks:
   3. Harbor task directories contain all required task-format files
   4. task.toml metadata matches INDEX.jsonl (name, version, category, difficulty)
   5. Harbor instruction, OSWorld task JSON instruction and UUIDs are consistent
-  6. OSWorld task index, image map and task UUID lists cover exactly the demo tasks
+  6. OSWorld task index, image map and task UUID lists cover exactly the tasks
   7. dataset.toml task names and tree digests match harbor/tasks/<dir>
   8. Aggregate counts (tasks, categories, verifier checks) match computed values
   9. images/images.jsonl lists the base image and every per-task image
- 10. No local-path / cache / credential residue in dataset files
- 11. CHECKSUMS.sha256 covers all data payload files and verifies correctly
+ 10. Trajectory dataset: manifest counts, per-task links, JSON validity, screenshot paths
+ 11. No local-path / cache / credential residue in dataset files
+ 12. CHECKSUMS.sha256 covers all data payload files and verifies correctly
      (Release-hosted image archive not yet downloaded is reported as skipped)
 
 Exit status is 0 only when all checks pass.
@@ -60,6 +61,10 @@ REQUIRED_INDEX_FIELDS = [
     "verifier_goal_checks",
     "estimated_actions",
     "solution",
+    "trajectory_dir",
+    "success_trajectories",
+    "failure_trajectories",
+    "total_trajectories",
     "oracle_reward",
     "nop_reward",
 ]
@@ -82,7 +87,13 @@ COMMON_REQUIRED_FILES = [
 # Task-specific environment payloads that the Dockerfiles COPY.
 TASK_EXTRA_FILES = {
     "task_01_vendor_reconciliation": [],
+    "task_02_incident_postmortem": [],
     "task_03_order_exceptions": [
+        "environment/app.py",
+        "environment/browser-policy.json",
+        "environment/chromium-wrapper.sh",
+    ],
+    "task_04_workshop_scheduling": [
         "environment/app.py",
         "environment/browser-policy.json",
         "environment/chromium-wrapper.sh",
@@ -185,7 +196,7 @@ def tree_digest(base: Path) -> str:
 
 def verify(repo: Path) -> bool:
     all_ok = True
-    print(f"\n=== Verifying Tuchong-OSWorld demo bundle: {repo} ===\n")
+    print(f"\n=== Verifying Tuchong-OSWorld public release: {repo} ===\n")
 
     if tomllib is None:
         print("  [FAIL] Python >= 3.11 is required (tomllib unavailable)")
@@ -198,6 +209,7 @@ def verify(repo: Path) -> bool:
         return check("bundle.json exists and is valid JSON", False)
     declared_count = bundle.get("task_count", 0)
     selected = bundle.get("selected_task_ids", [])
+    task_version = bundle.get("task_version", bundle.get("version"))
     all_ok &= check(
         "bundle.json: task_count == len(selected_task_ids)",
         declared_count == len(selected),
@@ -274,7 +286,7 @@ def verify(repo: Path) -> bool:
         meta = cfg.get("metadata", {})
         env_sec = cfg.get("environment", {})
         all_ok &= check(f"{tid}: task.toml name matches INDEX", task_sec.get("name") == e.get("harbor_task_name"), f"{task_sec.get('name')} vs {e.get('harbor_task_name')}")
-        all_ok &= check(f"{tid}: task.toml version == bundle version", task_sec.get("version") == bundle.get("version"), f"{task_sec.get('version')} vs {bundle.get('version')}")
+        all_ok &= check(f"{tid}: task.toml version == bundle task_version", task_sec.get("version") == task_version, f"{task_sec.get('version')} vs {task_version}")
         all_ok &= check(f"{tid}: task.toml category matches INDEX", meta.get("category") == e["category"], f"{meta.get('category')} vs {e['category']}")
         all_ok &= check(f"{tid}: task.toml difficulty matches INDEX", meta.get("difficulty") == e["difficulty"], f"{meta.get('difficulty')} vs {e['difficulty']}")
         all_ok &= check(f"{tid}: task.toml docker_image matches INDEX", env_sec.get("docker_image") == e["docker_image"], f"{env_sec.get('docker_image')} vs {e['docker_image']}")
@@ -310,6 +322,11 @@ def verify(repo: Path) -> bool:
             all_ok &= check(f"{tid}: OSWorld evaluator func == osw_task_verifier", ev.get("func") == "osw_task_verifier")
             all_ok &= check(f"{tid}: OSWorld evaluator task_dir matches harbor dir", opts.get("task_dir") == f"harbor/tasks/{e['harbor_task_id']}", str(opts.get("task_dir")))
             all_ok &= check(f"{tid}: OSWorld evaluator task_id matches", opts.get("task_id") == tid, str(opts.get("task_id")))
+            all_ok &= check(
+                f"{tid}: OSWorld trajectory path matches trajectory_dir",
+                osw_json.get("trajectory") == e.get("trajectory_dir"),
+                f"{osw_json.get('trajectory')} vs {e.get('trajectory_dir')}",
+            )
             ev_paths = ev.get("result", {}).get("paths", [])
             toml_artifacts = [str(x).lstrip("/") for x in cfg.get("artifacts", [])]
             all_ok &= check(
@@ -424,7 +441,154 @@ def verify(repo: Path) -> bool:
             "ARG BASE_IMAGE=osworld-v3-base:1.0.0" in df_text,
         )
 
-    # --- 10. residue scan ---
+    # --- 10. trajectory dataset ---
+    traj_root = repo / "trajectories"
+    traj_manifest_path = traj_root / "MANIFEST.json"
+    traj_manifest = safe_read_json(traj_manifest_path) if traj_manifest_path.is_file() else None
+    if traj_manifest is None:
+        all_ok &= check("trajectories/MANIFEST.json exists and is valid JSON", False)
+    else:
+        all_ok &= check("trajectories/MANIFEST.json exists and is valid JSON", True)
+        succ_runs = traj_manifest.get("success_runs", [])
+        fail_runs = traj_manifest.get("failed_runs", [])
+        counts = traj_manifest.get("counts", {})
+        task_summary = traj_manifest.get("task_summary", {})
+        traj_ids = {e["task_id"] for e in entries}
+        all_ok &= check(
+            "trajectories: counts match success_runs/failed_runs",
+            counts.get("success_trajectories") == len(succ_runs)
+            and counts.get("failure_trajectories") == len(fail_runs)
+            and counts.get("total_trajectories") == len(succ_runs) + len(fail_runs)
+            and counts.get("tasks") == declared_count,
+            f"counts={counts} success={len(succ_runs)} failure={len(fail_runs)}",
+        )
+        all_ok &= check(
+            "trajectories: task_summary covers exactly INDEX task IDs",
+            set(task_summary) == traj_ids,
+            f"{sorted(task_summary)} vs {sorted(traj_ids)}",
+        )
+        all_ok &= check(
+            "trajectories: README and format documentation exist",
+            (traj_root / "README.md").is_file() and (repo / "docs" / "TRAJECTORY_FORMAT.md").is_file(),
+        )
+        all_ok &= check(
+            "trajectories: no debug.json dumps packaged",
+            not list(traj_root.rglob("debug.json")),
+        )
+        actual_traj_files = {
+            p.relative_to(traj_root).as_posix()
+            for p in traj_root.rglob("*")
+            if p.is_file() and p.name != "MANIFEST.json"
+        }
+        manifest_traj_files = {f.get("path") for f in traj_manifest.get("files", []) if isinstance(f, dict)}
+        all_ok &= check(
+            "trajectories: MANIFEST file list covers actual files",
+            actual_traj_files == manifest_traj_files
+            and traj_manifest.get("file_count") == len(manifest_traj_files),
+            f"actual={len(actual_traj_files)} manifest={len(manifest_traj_files)}",
+        )
+
+        traj_manifest_sets = {"success": [], "failure": []}
+        trajectory_issues: list[str] = []
+        screenshot_refs = 0
+        checked_trajectories = 0
+        for kind, runs in (("success", succ_runs), ("failure", fail_runs)):
+            for run in runs:
+                tid = run.get("task_id")
+                path = run.get("path")
+                if not tid or not path:
+                    trajectory_issues.append(f"{kind}: missing task_id/path")
+                    continue
+                traj_manifest_sets[kind].append(tid)
+                expected_prefix = f"{tid}/{'success' if kind == 'success' else 'failed'}/" if kind == "failure" else f"{tid}/success"
+                if kind == "success":
+                    path_ok = path == expected_prefix
+                else:
+                    path_ok = path.startswith(expected_prefix) and len(path) > len(expected_prefix)
+                if not path_ok:
+                    trajectory_issues.append(f"{path}: path layout mismatch")
+                    continue
+                tdir = traj_root / path
+                traj_file = tdir / "trajectory.json"
+                summary_file = tdir / "summary.json"
+                if not (tdir.is_dir() and traj_file.is_file() and summary_file.is_file()):
+                    trajectory_issues.append(f"{path}: missing directory/trajectory.json/summary.json")
+                    continue
+                traj_data = safe_read_json(traj_file)
+                summary = safe_read_json(summary_file)
+                if not isinstance(traj_data, dict) or not isinstance(traj_data.get("steps"), list) or not traj_data["steps"]:
+                    trajectory_issues.append(f"{path}: invalid trajectory.json")
+                    continue
+                if not isinstance(summary, dict):
+                    trajectory_issues.append(f"{path}: invalid summary.json")
+                    continue
+                if summary.get("task_id") != tid or summary.get("record_type") != kind:
+                    trajectory_issues.append(f"{path}: summary task_id/record_type mismatch")
+                if summary.get("trajectory_sha256") != sha256_file(traj_file):
+                    trajectory_issues.append(f"{path}: summary trajectory_sha256 mismatch")
+                if kind == "success":
+                    if not (summary.get("reward") == 1.0 and summary.get("checks_passed") == summary.get("checks_total")):
+                        trajectory_issues.append(f"{path}: success entry is not reward=1.0/all checks")
+                else:
+                    if not (isinstance(summary.get("reward"), (int, float)) and summary["reward"] < 1.0):
+                        trajectory_issues.append(f"{path}: failure entry has reward>=1.0")
+                    if summary.get("failure_class") != "model_capability" or not summary.get("failure_subtype"):
+                        trajectory_issues.append(f"{path}: failure metadata missing")
+                if summary.get("checks_passed") != run.get("checks_passed") or summary.get("checks_total") != run.get("checks_total"):
+                    trajectory_issues.append(f"{path}: manifest/summary check counts mismatch")
+                if summary.get("trajectory_steps") != len(traj_data.get("steps", [])) or summary.get("trajectory_steps") != run.get("trajectory_steps"):
+                    trajectory_issues.append(f"{path}: manifest/summary trajectory step count mismatch")
+                shot_files = [p for p in tdir.iterdir() if p.is_file() and p.name.startswith("screenshot_")]
+                if summary.get("screenshot_count") != len(shot_files) or run.get("screenshot_count") != len(shot_files):
+                    trajectory_issues.append(f"{path}: screenshot_count mismatch ({len(shot_files)})")
+                # every referenced image path in the ATIF steps must resolve inside the attempt directory
+                for step in traj_data.get("steps", []):
+                    for result in (step.get("observation") or {}).get("results", []):
+                        content = result.get("content")
+                        if not isinstance(content, list):
+                            continue
+                        for item in content:
+                            if isinstance(item, dict) and item.get("type") == "image":
+                                src = (item.get("source") or {}).get("path")
+                                screenshot_refs += 1
+                                if not src or not (tdir / src).is_file():
+                                    trajectory_issues.append(f"{path}: missing screenshot {src!r}")
+                checked_trajectories += 1
+        all_ok &= check(
+            f"trajectories: {checked_trajectories} attempt directories valid, JSON parsed, {screenshot_refs} screenshot references resolved",
+            not trajectory_issues,
+            f"issues={trajectory_issues[:5]}" if trajectory_issues else "",
+        )
+        for e in entries:
+            tid = e["task_id"]
+            ts = task_summary.get(tid, {})
+            succ_n = sum(1 for r in succ_runs if r.get("task_id") == tid)
+            fail_n = sum(1 for r in fail_runs if r.get("task_id") == tid)
+            all_ok &= check(
+                f"{tid}: INDEX trajectory counts match manifest",
+                e.get("success_trajectories") == succ_n
+                and e.get("failure_trajectories") == fail_n
+                and e.get("total_trajectories") == succ_n + fail_n
+                and ts.get("success_trajectories") == succ_n
+                and ts.get("failure_trajectories") == fail_n,
+                f"index={e.get('success_trajectories')}/{e.get('failure_trajectories')} manifest={succ_n}/{fail_n}",
+            )
+            all_ok &= check(
+                f"{tid}: trajectory directory exists",
+                (repo / e.get("trajectory_dir", "")).is_dir(),
+                e.get("trajectory_dir", ""),
+            )
+        bt = bundle.get("trajectories", {})
+        all_ok &= check(
+            "bundle.json: trajectory summary matches manifest",
+            bt.get("success_trajectories") == len(succ_runs)
+            and bt.get("failure_trajectories") == len(fail_runs)
+            and bt.get("total_trajectories") == len(succ_runs) + len(fail_runs)
+            and bt.get("screenshots") == counts.get("screenshots"),
+            f"{bt} vs {counts}",
+        )
+
+    # --- 11. residue scan ---
     residue_hits: list[str] = []
     for root, dirs, files in os.walk(repo):
         dirs[:] = [d for d in dirs if d not in {".git", "assets", "images"}]

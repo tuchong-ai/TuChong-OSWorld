@@ -1,0 +1,9 @@
+{
+  "analysis": "The Triage folder has been created in Documents.",
+  "plan": "Open Triage and create the five category subfolders inside it.",
+  "action": {
+    "type": "double_click",
+    "x": 212,
+    "y": 139
+  }
+}

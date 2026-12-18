@@ -1,0 +1,8 @@
+{
+  "analysis": "Replace field 'Priya Nair' is selected.",
+  "plan": "Press Delete to clear, then type 'Configuration change'.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Delete"]
+  }
+}

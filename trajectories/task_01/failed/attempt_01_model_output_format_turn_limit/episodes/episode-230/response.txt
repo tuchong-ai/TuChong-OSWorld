@@ -1,0 +1,7 @@
+J2 copied. Now let me move to J3 and select down to J13, then paste.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter="keys" string="false">["Down", "shift", "Down", "Down", "Down", "Down", "Down", "Down", "Down", "Down", "Down", "Down"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

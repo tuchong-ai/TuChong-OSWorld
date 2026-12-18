@@ -1,0 +1,9 @@
+{
+  "analysis": "The Tools menu is still open with the Macros item visible.",
+  "plan": "Move the mouse over Macros to expand its submenu.",
+  "action": {
+    "type": "mouse_move",
+    "x": 380,
+    "y": 475
+  }
+}

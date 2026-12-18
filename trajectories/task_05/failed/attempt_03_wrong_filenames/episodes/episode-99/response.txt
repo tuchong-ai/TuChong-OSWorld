@@ -1,0 +1,10 @@
+Inside Reports which is empty. Pasting the three report files.
+
+{
+  "analysis": "Inside Triage/Reports which is empty.",
+  "plan": "Paste the three cut report files with Ctrl+V.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "v"]
+  }
+}

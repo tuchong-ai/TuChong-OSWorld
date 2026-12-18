@@ -1,0 +1,8 @@
+{
+  "analysis": "The clean report is complete through Root Cause and the Action Items heading is entered. The cursor is on a blank paragraph beneath it.",
+  "plan": "Enter the three agreed action items one per paragraph, then save as the required DOCX and export the PDF.",
+  "action": {
+    "type": "type",
+    "text": "Prevent recurrence - Add a change-freeze guard for payment-service config - Owner: Daniel Okafor - Due: 2025-11-14"
+  }
+}

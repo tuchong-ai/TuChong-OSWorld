@@ -1,0 +1,8 @@
+{
+  "analysis": "Location bar is active.",
+  "plan": "Type the Contracts path and press Enter.",
+  "action": {
+    "type": "type",
+    "text": "/home/oai/Documents/Triage/Contracts"
+  }
+}

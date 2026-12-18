@@ -1,0 +1,8 @@
+{
+  "analysis": "The finalized postmortem is complete with all required sections, five UTC timeline milestones, root cause, and exactly three agreed action items. The DOCX and PDF are saved in Documents/Incident_Review as Postmortem_INC-2291.docx and Postmortem_INC-2291.pdf.",
+  "plan": "No further work is needed.",
+  "action": {
+    "type": "done",
+    "result": "Completed and saved Documents/Incident_Review/Postmortem_INC-2291.docx and Documents/Incident_Review/Postmortem_INC-2291.pdf"
+  }
+}

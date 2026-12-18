@@ -1,0 +1,1 @@
+{"action":{"type":"click","x":640,"y":418},"analysis":"Submenu still open; Edit Macros item visible.","plan":"Click Edit Macros item."}

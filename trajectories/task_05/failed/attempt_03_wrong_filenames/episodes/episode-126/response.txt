@@ -1,0 +1,9 @@
+{
+  "analysis": "Context menu is open with Create Document option.",
+  "plan": "Hover over Create Document to reveal submenu.",
+  "action": {
+    "type": "click",
+    "x": 583,
+    "y": 442
+  }
+}

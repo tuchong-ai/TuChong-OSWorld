@@ -1,0 +1,8 @@
+{
+  "analysis": "Location bar is focused with Inbox path. The media files are cut (faded).",
+  "plan": "Type /home/oai/Documents/Triage/Media and press Enter.",
+  "action": {
+    "type": "type",
+    "text": "/home/oai/Documents/Triage/Media"
+  }
+}

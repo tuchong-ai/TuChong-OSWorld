@@ -1,0 +1,1 @@
+{"action":{"type":"click","x":922,"y":489},"analysis":"Insert file dialog is still open after previous click.","plan":"Click Cancel to close the file dialog."}

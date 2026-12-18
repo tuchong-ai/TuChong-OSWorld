@@ -1,0 +1,3 @@
+The Export dialog is still open. Let me click the Export button once more.
+
+{"action":{"type":"click","x":922,"y":484,"button":"left"},"analysis":"Export dialog still showing with filename Vendor_Ledger_Reviewed.","plan":"Click Export button to complete the PDF export."}

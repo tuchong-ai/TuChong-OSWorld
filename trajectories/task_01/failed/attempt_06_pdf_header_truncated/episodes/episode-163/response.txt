@@ -1,0 +1,3 @@
+Rebuilding the table. Tab to B1 and enter the header.
+
+{"analysis":"A1 has Department. A6 has TOTAL, B6=0 (stale). Rebuild B1 header and departments.","plan":"Tab to B1, enter Approved USD, then fill departments and formulas.","action":{"type":"keypress","keys":["Tab"]}}

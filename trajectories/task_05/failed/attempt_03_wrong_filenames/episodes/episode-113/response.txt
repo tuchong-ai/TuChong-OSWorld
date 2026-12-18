@@ -1,0 +1,10 @@
+{
+
+{
+  "analysis": "Both media files cut to clipboard.",
+  "plan": "Open location bar and go to Triage/Media.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "l"]
+  }
+}

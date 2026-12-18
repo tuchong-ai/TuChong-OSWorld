@@ -1,0 +1,10 @@
+The Replace field content is selected.
+
+{
+  "analysis": "Replace field content '1,840' is selected in the dialog.",
+  "plan": "Type the estimated impact value to replace it, then click Replace All.",
+  "action": {
+    "type": "type",
+    "text": "Approximately EUR 46,000 in delayed orders (1,840 failed checkouts across the EU and US)"
+  }
+}

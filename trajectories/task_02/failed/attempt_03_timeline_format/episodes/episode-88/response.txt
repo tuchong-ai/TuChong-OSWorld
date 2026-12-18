@@ -1,0 +1,8 @@
+{
+  "analysis": "The document is partially filled, and the Development Tools inspector is open below. To automate all remaining replacements and exports, I will access Organize Macros from the Tools menu.",
+  "plan": "Open Tools, click Macros, then choose Organize Macros to reach the Basic macro organizer.",
+  "action": {
+    "type": "keypress",
+    "keys": ["alt", "t"]
+  }
+}

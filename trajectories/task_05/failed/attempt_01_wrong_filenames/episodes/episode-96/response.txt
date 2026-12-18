@@ -1,0 +1,8 @@
+{
+  "analysis": "2025-Q4-reports.zip has been created in Triage/Reports alongside the report files. Now I will move the two image files to Triage/Media.",
+  "plan": "Navigate to the Inbox, multi-select warehouse_door.jpg and whiteboard_photo.png, cut, and paste into Triage/Media.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "l"]
+  }
+}

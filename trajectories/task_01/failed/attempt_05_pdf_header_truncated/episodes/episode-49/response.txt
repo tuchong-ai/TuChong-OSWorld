@@ -1,0 +1,1 @@
+{"analysis":"Sheet menu open with 'Insert Sheet at End...' option at y=234.","plan":"Click 'Insert Sheet at End...' to directly add a new sheet at the end without the dialog.","action":{"type":"click","x":309,"y":234}}

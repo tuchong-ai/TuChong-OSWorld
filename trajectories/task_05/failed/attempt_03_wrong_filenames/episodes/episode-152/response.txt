@@ -1,0 +1,8 @@
+{
+  "analysis": "On empty line 9.",
+  "plan": "Type the final whiteboard_photo.png row.",
+  "action": {
+    "type": "type",
+    "text": "whiteboard_photo.png,Triage/Media/whiteboard_photo.png,Media,moved"
+  }
+}

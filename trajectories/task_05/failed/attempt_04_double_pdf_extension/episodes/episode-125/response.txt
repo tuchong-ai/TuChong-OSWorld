@@ -1,0 +1,3 @@
+The field is focused with "Reports" text. Let me select all and type the new name.
+
+{"analysis": "Filename field focused. Select all and retype.", "plan": "Ctrl+A to select, then type 2025-Q4-reports.", "action": {"type": "keypress", "keys": ["ctrl", "a"]}}

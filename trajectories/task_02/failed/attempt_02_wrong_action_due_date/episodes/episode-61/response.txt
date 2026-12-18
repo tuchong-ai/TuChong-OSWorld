@@ -1,0 +1,8 @@
+{
+  "analysis": "The title has been entered successfully in a blank Writer document. I will continue building the postmortem paragraph by paragraph.",
+  "plan": "Press Return to start the next paragraph.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

@@ -1,0 +1,1 @@
+{"analysis":"Name Box contains K1.","plan":"Press Enter to select K1.","action":{"type":"keypress","keys":["enter"]}}

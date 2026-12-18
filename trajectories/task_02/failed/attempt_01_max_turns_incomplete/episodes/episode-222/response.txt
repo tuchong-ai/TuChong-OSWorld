@@ -1,0 +1,11 @@
+Action 1's owner and due date done. Now ACTION_2.
+
+{
+  "analysis": "DUE_DATE_1 replaced. Next: {{ACTION_2}} = Add a webhook retry-rate alert at 800/min (Priya Nair, due 2025-11-12).",
+  "plan": "Select Find field and type the ACTION_2 placeholder.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 249
+  }
+}

@@ -1,0 +1,10 @@
+Find and Replace dialog is open. I'll replace placeholders one at a time.
+
+{
+  "analysis": "Find and Replace dialog open with Find field focused.",
+  "plan": "Type {{INCIDENT_ID}} in Find, tab to Replace, type INC-2291, click Replace All.",
+  "action": {
+    "type": "type",
+    "text": "{{INCIDENT_ID}}"
+  }
+}

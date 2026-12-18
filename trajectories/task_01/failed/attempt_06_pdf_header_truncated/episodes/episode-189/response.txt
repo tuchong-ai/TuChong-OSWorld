@@ -1,0 +1,3 @@
+Insert menu is open. Click Chart.
+
+{"action":{"type":"click","x":154,"y":95,"button":"left"},"analysis":"Insert menu open with Chart option.","plan":"Click Chart to launch the chart wizard."}

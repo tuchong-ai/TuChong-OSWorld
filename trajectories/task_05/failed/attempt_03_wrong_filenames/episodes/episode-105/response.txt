@@ -1,0 +1,11 @@
+Format dropdown is open. I'll select .zip.
+
+{
+  "analysis": "Format list visible with .zip at the bottom.",
+  "plan": "Click .zip option.",
+  "action": {
+    "type": "click",
+    "x": 762,
+    "y": 545
+  }
+}

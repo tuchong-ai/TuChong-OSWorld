@@ -1,0 +1,8 @@
+{
+  "analysis": "Super key did not visibly open the launcher. I'll use LibreOffice's Open dialog to navigate to the Incident_Review folder and read the source files.",
+  "plan": "Press Ctrl+O to open the file picker, then type the target folder path.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "o"]
+  }
+}

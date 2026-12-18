@@ -1,0 +1,7 @@
+The Tools menu is open and Macros appears highlighted. Let me press Right arrow to expand its submenu.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter name="keys" string="false">["Right"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

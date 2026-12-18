@@ -1,0 +1,3 @@
+I'll use "Open With Archive Manager" to verify the contents.
+
+{"analysis": "Context menu has 'Open With Archive Manager'. Click to view contents.", "plan": "Click Open With Archive Manager.", "action": {"type": "click", "x": 345, "y": 163}}

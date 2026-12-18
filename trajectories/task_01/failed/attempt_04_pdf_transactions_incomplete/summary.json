@@ -1,0 +1,57 @@
+{
+  "task_id": "task_01",
+  "record_type": "failure",
+  "failure_class": "model_capability",
+  "failure_subtype": "pdf_content_incomplete",
+  "failure_label": "attempt_04_pdf_transactions_incomplete",
+  "failure_description": "The exported PDF lacked the complete Transactions detail/header; multiple PDF checks failed; 59/87 checks passed.",
+  "model": "anthropic/deepseek-v4.1-flash",
+  "agent": "computer-1 v1.0.0",
+  "reward": 0.0,
+  "checks_passed": 59,
+  "checks_total": 87,
+  "goal_checks_passed": 56,
+  "goal_checks_total": 84,
+  "partial_score": 0.6667,
+  "early_termination_reason": "task_complete",
+  "trajectory_steps": 123,
+  "screenshot_count": 122,
+  "episode_log_count": 122,
+  "trajectory_sha256": "49da52e4e60ad3d56971ffaf4aeea3f092bb46d3ef08898fd266f4b51231b86b",
+  "failed_checks_preview": [
+    {
+      "name": "pdf_has_transactions_header",
+      "detail": "header_line=''"
+    },
+    {
+      "name": "pdf_transaction_rows_complete",
+      "detail": "order=[] source_errors=[]"
+    },
+    {
+      "name": "pdf_usd_T-1001",
+      "detail": "not evaluated (missing artifact or section)"
+    },
+    {
+      "name": "pdf_usd_T-1002",
+      "detail": "not evaluated (missing artifact or section)"
+    },
+    {
+      "name": "pdf_usd_T-1003",
+      "detail": "not evaluated (missing artifact or section)"
+    },
+    {
+      "name": "pdf_usd_T-1004",
+      "detail": "not evaluated (missing artifact or section)"
+    },
+    {
+      "name": "pdf_usd_T-1005",
+      "detail": "not evaluated (missing artifact or section)"
+    },
+    {
+      "name": "pdf_usd_T-1006",
+      "detail": "not evaluated (missing artifact or section)"
+    }
+  ],
+  "started_at": "2026-12-18T06:06:11.830272Z",
+  "finished_at": "2026-12-18T06:18:36.409581Z"
+}

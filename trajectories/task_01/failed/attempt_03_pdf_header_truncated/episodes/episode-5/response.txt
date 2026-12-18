@@ -1,0 +1,1 @@
+{"analysis":"Save As dialog is open; filename field is the editable control at the bottom.","plan":"Select all current text in filename field and type the reviewed workbook name.","action":{"type":"keypress","keys":["ctrl","a"]}}

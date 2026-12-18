@@ -1,0 +1,1 @@
+{"analysis":"Chart toolbar icon not responding. Use keyboard to open Insert menu.","plan":"Alt+I to open Insert menu, then navigate to Chart.","action":{"type":"keypress","keys":["alt","i"]}}

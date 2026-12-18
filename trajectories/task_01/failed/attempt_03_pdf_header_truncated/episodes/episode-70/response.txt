@@ -1,0 +1,1 @@
+{"analysis":"Insert Sheet dialog is open. Need name the new sheet Reconciliation, likely place it after the current sheet.","plan":"Select 'After current sheet', replace the default name with Reconciliation, then click OK.","action":{"type":"click","x":400,"y":232,"button":"left"}}

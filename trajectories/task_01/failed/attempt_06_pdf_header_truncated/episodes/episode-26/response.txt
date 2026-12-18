@@ -1,0 +1,1 @@
+{"analysis":"Now on J13. Row 14 starts below at about y=404.","plan":"Click J14, shift-click J16, Delete.","action":{"type":"click","x":569,"y":404,"button":"left"}}

@@ -1,0 +1,1 @@
+{"analysis":"Save As dialog still displays the reviewed filename; the previous Save click did not close it.","plan":"Press Enter to confirm the Save As action.","action":{"type":"keypress","keys":["enter"]}}

@@ -1,0 +1,1 @@
+{"analysis":"Direct plus-icon clicks have not created a sheet yet. Use the Sheet menu item explicitly with keyboard navigation.","plan":"Open Sheet menu and click Insert Sheet... at its known menu row, retrying with precise coordinates.","action":{"type":"keypress","keys":["alt","s"]}}

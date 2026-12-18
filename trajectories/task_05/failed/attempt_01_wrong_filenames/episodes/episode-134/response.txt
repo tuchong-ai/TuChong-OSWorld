@@ -1,0 +1,8 @@
+{
+  "analysis": "Five lines are in place (header + 4 data rows). Need scan_contract, vendor_quote, warehouse_door, whiteboard_photo rows.",
+  "plan": "Press Return and type the scan_contract.pdf row.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

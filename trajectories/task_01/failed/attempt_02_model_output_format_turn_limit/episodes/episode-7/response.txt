@@ -1,0 +1,1 @@
+{"analysis":"The Name Box still shows A2; my typing likely went into the cell. I'll click the Name Box explicitly and type the target cell.","plan":"Focus the Name Box, enter I1, then add headers.","action":{"type":"click","x":80,"y":172}}

@@ -1,0 +1,1 @@
+{"analysis":"The cursor is on a new line after the duplicate row.","plan":"Type the notes_client_call.txt report row, then press Return.","action":{"type":"type","text":"notes_client_call.txt,Triage/Reports/notes_client_call.txt,Reports,moved"}}

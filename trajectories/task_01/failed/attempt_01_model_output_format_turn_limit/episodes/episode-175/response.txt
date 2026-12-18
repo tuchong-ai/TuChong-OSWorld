@@ -1,0 +1,8 @@
+The formula is still in edit mode. The "Return" key name may not be working. Let me try the green checkmark to commit.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter="x" string="false">188</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter="y" string="false">93</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

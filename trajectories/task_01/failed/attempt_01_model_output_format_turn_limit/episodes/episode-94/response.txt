@@ -1,0 +1,7 @@
+Let me navigate with arrow keys. I'm at A1; I'll press Right arrow to test movement.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter name="keys" string="false">["Right"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

@@ -1,0 +1,8 @@
+{
+  "analysis": "A2 contains Engineering. Continue down column A.",
+  "plan": "Press Enter, then type Facilities, and repeat for Finance, Sales, TOTAL.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

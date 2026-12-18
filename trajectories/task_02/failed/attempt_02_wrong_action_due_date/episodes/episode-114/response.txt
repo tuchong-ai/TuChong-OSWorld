@@ -1,0 +1,9 @@
+{
+  "analysis": "The File type dropdown is open. The 'Word 2007-365 (.docx)' option appears at the row below Flat XML ODF Text Document.",
+  "plan": "Click the 'Word 2007-365 (.docx)' item precisely, then verify the field before saving.",
+  "action": {
+    "type": "click",
+    "x": 433,
+    "y": 567
+  }
+}

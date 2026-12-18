@@ -1,0 +1,8 @@
+{
+  "analysis": "Editing all placeholders manually via Find & Replace would be slow and error-prone. A Basic macro can perform all replacements plus save DOCX and PDF in one operation.",
+  "plan": "Open the LibreOffice Basic IDE with Alt+F11, paste a macro into a module, and run it.",
+  "action": {
+    "type": "keypress",
+    "keys": ["alt", "f11"]
+  }
+}

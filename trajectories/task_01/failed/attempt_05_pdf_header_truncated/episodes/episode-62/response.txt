@@ -1,0 +1,1 @@
+{"analysis":"B1 selected. Now extend selection to F1 and delete.","plan":"Shift-click F1, then Delete.","action":{"type":"click","x":535,"y":151,"modifier":"shift"}}

@@ -1,0 +1,3 @@
+The cursor appears at the very end after "2025-10-04", suggesting the ".pdf" extension may have been removed. Let me cancel and redo carefully.
+
+{"analysis": "Zoom shows field ends at '2025-10-04|' with cursor at end - .pdf extension may be gone. Safest to cancel and redo ensuring extension is kept.", "plan": "Cancel rename, then re-trigger and select-all then type full name with .pdf.", "action": {"type": "click", "x": 645, "y": 483}}

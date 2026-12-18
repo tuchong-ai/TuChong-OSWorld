@@ -1,0 +1,8 @@
+{
+  "analysis": "Invoices folder created. Need Contracts, Reports, Media, Duplicates.",
+  "plan": "Create the Contracts folder with Ctrl+Shift+N.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "shift", "n"]
+  }
+}

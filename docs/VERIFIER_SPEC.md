@@ -17,7 +17,9 @@ unreadable artifacts fail closed with `reward = 0.0`.
 | Task | Checks | Goal / invariant | Focus |
 |---|---:|---|---|
 | `task_01_vendor_reconciliation` | 87 | 84 / 3 | Workbook structure + values + PDF + original invariants |
+| `task_02_incident_postmortem` | 70 | 70 / 0 | Template completion, policy facts, semantic actions, PDF/DOCX parity |
 | `task_03_order_exceptions` | 48 | 25 / 23 | Exact state + semantic credit reason + segment-aware email |
+| `task_04_workshop_scheduling` | 26 | 15 / 11 | Exact event/invitation state + collateral invariants |
 | `task_05_inbox_triage` | 21 | 20 / 1 | Byte-exact file tree + archive + CSV manifest |
 
 ## task_01 — Vendor Ledger Reconciliation (87 checks)
@@ -35,6 +37,19 @@ unreadable artifacts fail closed with `reward = 0.0`.
 - Reviewed PDF: valid, contains the Transactions header/rows/values/duplicate
   flags, FX table, Reconciliation table, TOTAL, and chart evidence.
 - Original `Vendor_Ledger.xlsx` remains unchanged.
+
+## task_02 — Incident Postmortem Finalization (70 checks)
+
+- Reviewed DOCX and PDF exist, are valid, have no remaining placeholders,
+  have a short descriptive title and required section headings, and satisfy
+  DOCX ↔ PDF parity checks.
+- Required policy facts: severity 1, 28-minute duration, 1,840 failed
+  checkouts, estimated impact EUR 46,000, five chronological UTC timeline rows
+  with time/event/owner, affirmative root-cause explanation with category
+  configuration change and `cfg-4417` / `retry_timeout_ms` / value 50.
+- Exactly three agreed action items with matching type, action text, owner,
+  and due date (including semantic paraphrase/negation handling); unagreed
+  suggestions and contradictions are rejected in both files.
 
 ## task_03 — Order Exception Resolution (48 checks)
 
@@ -57,6 +72,16 @@ unreadable artifacts fail closed with `reward = 0.0`.
 - `ORD-2044` and all unrelated records/state unchanged; no extra messages,
   credits, inventory or charge changes.
 
+## task_04 — Workshop Scheduling (26 checks)
+
+- State file valid JSON; people, rooms, messages, and existing events remain
+  unchanged; the temporary hold is removed.
+- Exactly one new event with the expected title, date, start/end time, 90-minute
+  duration, room, video link, and all four attendees; no duplicate or extra
+  events.
+- Exactly four invitations matching the new event and attendees, with exact
+  people, emails, and `sent` status; unrelated state is preserved.
+
 ## task_05 — Inbox Triage and Archive (21 checks)
 
 - `~/Inbox` empty; `~/Desktop/triage_policy.txt` unchanged.
@@ -76,8 +101,10 @@ During v3 release validation, the verifiers were tested with a
 declaration-driven mutation matrix (Oracle, NOP, positive/negative mutation,
 contradiction, negation, duplicate, missing, extra, cross-file inconsistency,
 adversarial corrupt input, and regression cases). Expected rewards are declared
-by the test cases, not derived from the verifier. Results for the public demo
-tasks are recorded in the Release notes and `RELEASE_AUDIT.md`.
+by the test cases, not derived from the verifier. All five public tasks passed
+104/104 independent cases (task_01 18, task_02 25, task_03 29, task_04 16,
+task_05 16); see the dataset validation records in Release notes and
+`RELEASE_AUDIT.md`.
 
 Semantic boundaries that are intentionally not auto-adjudicated are limited to
 free-form prose quality beyond the required facts, creative synonyms outside

@@ -1,0 +1,6 @@
+The view scrolled. J2 has 1200. Current cell is C3. Let me navigate to J2 with keyboard: Up then 7 Rights.
+
+< <｜DSML｜｜ invoke name="keypress">
+<｜DSML｜｜ parameter="keys" string="false">["Up", "Right", "Right", "Right", "Right", "Right", "Right", "Right"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

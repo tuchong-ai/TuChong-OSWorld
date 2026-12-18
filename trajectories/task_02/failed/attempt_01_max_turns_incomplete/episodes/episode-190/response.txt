@@ -1,0 +1,11 @@
+Replace field shows "Prevent recurrence" correctly. Clicking Replace All.
+
+{
+  "analysis": "Find = the ACTION_TYPE_1 placeholder, Replace = Prevent recurrence.",
+  "plan": "Click Replace All to apply the first action type.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

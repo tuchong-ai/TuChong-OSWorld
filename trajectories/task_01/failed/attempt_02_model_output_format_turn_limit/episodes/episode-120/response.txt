@@ -1,0 +1,1 @@
+{"analysis":"K2 contains the SUMPRODUCT formula showing NO. The Name Box is focused to select the range for filling down.","plan":"Type K2:K13 in the Name Box to select the range, then press Enter and Ctrl+D to fill down.","action":{"type":"type","text":"K2:K13"}}

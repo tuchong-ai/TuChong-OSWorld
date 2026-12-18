@@ -1,0 +1,11 @@
+Find field has {{INCIDENT_ID}}. Now I'll enter the replacement value.
+
+{
+  "analysis": "Find field contains {{INCIDENT_ID}}.",
+  "plan": "Click the Replace field and type INC-2291, then click Replace All.",
+  "action": {
+    "type": "click",
+    "x": 668,
+    "y": 322
+  }
+}

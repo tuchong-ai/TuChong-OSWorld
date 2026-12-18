@@ -1,0 +1,430 @@
+{
+  "reward": 0.0,
+  "checks_passed": 67,
+  "checks_total": 70,
+  "partial_score": 0.9571,
+  "goal_checks_passed": 67,
+  "goal_checks_total": 70,
+  "checks": [
+    {
+      "name": "final_docx_valid",
+      "passed": true,
+      "detail": "paragraphs=21",
+      "weight": 1
+    },
+    {
+      "name": "title_present",
+      "passed": true,
+      "detail": "first='Incident Postmortem: INC-2291 - Checkout API Outage'",
+      "weight": 1
+    },
+    {
+      "name": "short_title_descriptive",
+      "passed": true,
+      "detail": "short_title='Checkout API Outage'",
+      "weight": 1
+    },
+    {
+      "name": "no_placeholders",
+      "passed": true,
+      "detail": "placeholder_match=None",
+      "weight": 1
+    },
+    {
+      "name": "headings_in_order",
+      "passed": true,
+      "detail": "positions={'1. executive summary': 1, '2. severity and impact': 3, '3. timeline (utc)': 8, '4. root cause': 14, '5. action items': 17}",
+      "weight": 1
+    },
+    {
+      "name": "heading_1",
+      "passed": true,
+      "detail": "heading='1. executive summary'",
+      "weight": 1
+    },
+    {
+      "name": "heading_2",
+      "passed": true,
+      "detail": "heading='2. severity and impact'",
+      "weight": 1
+    },
+    {
+      "name": "heading_3",
+      "passed": true,
+      "detail": "heading='3. timeline (utc)'",
+      "weight": 1
+    },
+    {
+      "name": "heading_4",
+      "passed": true,
+      "detail": "heading='4. root cause'",
+      "weight": 1
+    },
+    {
+      "name": "heading_5",
+      "passed": true,
+      "detail": "heading='5. action items'",
+      "weight": 1
+    },
+    {
+      "name": "summary_nonempty",
+      "passed": true,
+      "detail": "words=36",
+      "weight": 1
+    },
+    {
+      "name": "summary_mentions_checkout",
+      "passed": true,
+      "detail": "On 2025-11-03, a payment-service configuration change caused checkout API errors and elevated webhook retries, resulting in failed checkouts across the EU and US. The release was rolled back, recovery",
+      "weight": 1
+    },
+    {
+      "name": "summary_mentions_config",
+      "passed": true,
+      "detail": "On 2025-11-03, a payment-service configuration change caused checkout API errors and elevated webhook retries, resulting in failed checkouts across the EU and US. The release was rolled back, recovery",
+      "weight": 1
+    },
+    {
+      "name": "summary_mentions_resolution",
+      "passed": true,
+      "detail": "On 2025-11-03, a payment-service configuration change caused checkout API errors and elevated webhook retries, resulting in failed checkouts across the EU and US. The release was rolled back, recovery",
+      "weight": 1
+    },
+    {
+      "name": "severity_1",
+      "passed": true,
+      "detail": "Severity: Severity 1 Duration: 28 minutes Failed checkouts: 1,840 Estimated impact: Approximately EUR 46,000 in delayed orders",
+      "weight": 1
+    },
+    {
+      "name": "duration_28_minutes",
+      "passed": true,
+      "detail": "Severity: Severity 1 Duration: 28 minutes Failed checkouts: 1,840 Estimated impact: Approximately EUR 46,000 in delayed orders",
+      "weight": 1
+    },
+    {
+      "name": "failed_checkouts_1840",
+      "passed": true,
+      "detail": "Severity: Severity 1 Duration: 28 minutes Failed checkouts: 1,840 Estimated impact: Approximately EUR 46,000 in delayed orders",
+      "weight": 1
+    },
+    {
+      "name": "estimated_impact_46000_eur",
+      "passed": true,
+      "detail": "Severity: Severity 1 Duration: 28 minutes Failed checkouts: 1,840 Estimated impact: Approximately EUR 46,000 in delayed orders",
+      "weight": 1
+    },
+    {
+      "name": "timeline_five_events",
+      "passed": true,
+      "detail": "count=5 lines=['- 08:42 - Incident opened after checkout API error rate crossed 18% - Priya Nair', '- 08:53 - Root cause identified: bad configuration change in release cfg-4417 - Daniel Okafor', '- 08:58 - Rollback completed for release cfg-4417 - Daniel Okafor', '- 09:07 - Customer impact reported: 1,840 failed checkouts across EU and US - Lena Fischer', '- 09:10 - Incident resolved after checkout error rate fell below 1% - Priya Nair']",
+      "weight": 1
+    },
+    {
+      "name": "timeline_row_1",
+      "passed": true,
+      "detail": "line='- 08:42 - Incident opened after checkout API error rate crossed 18% - Priya Nair' parsed={'time': '08:42', 'event': 'Incident opened after checkout API error rate crossed 18%', 'owner': 'Priya Nair', 'raw': '- 08:42 - Incident opened after checkout API error rate crossed 18% - Priya Nair'}",
+      "weight": 1
+    },
+    {
+      "name": "timeline_row_2",
+      "passed": true,
+      "detail": "line='- 08:53 - Root cause identified: bad configuration change in release cfg-4417 - Daniel Okafor' parsed={'time': '08:53', 'event': 'Root cause identified: bad configuration change in release cfg-4417', 'owner': 'Daniel Okafor', 'raw': '- 08:53 - Root cause identified: bad configuration change in release cfg-4417 - Daniel Okafor'}",
+      "weight": 1
+    },
+    {
+      "name": "timeline_row_3",
+      "passed": true,
+      "detail": "line='- 08:58 - Rollback completed for release cfg-4417 - Daniel Okafor' parsed={'time': '08:58', 'event': 'Rollback completed for release cfg-4417', 'owner': 'Daniel Okafor', 'raw': '- 08:58 - Rollback completed for release cfg-4417 - Daniel Okafor'}",
+      "weight": 1
+    },
+    {
+      "name": "timeline_row_4",
+      "passed": true,
+      "detail": "line='- 09:07 - Customer impact reported: 1,840 failed checkouts across EU and US - Lena Fischer' parsed={'time': '09:07', 'event': 'Customer impact reported: 1,840 failed checkouts across EU and US', 'owner': 'Lena Fischer', 'raw': '- 09:07 - Customer impact reported: 1,840 failed checkouts across EU and US - Lena Fischer'}",
+      "weight": 1
+    },
+    {
+      "name": "timeline_row_5",
+      "passed": true,
+      "detail": "line='- 09:10 - Incident resolved after checkout error rate fell below 1% - Priya Nair' parsed={'time': '09:10', 'event': 'Incident resolved after checkout error rate fell below 1%', 'owner': 'Priya Nair', 'raw': '- 09:10 - Incident resolved after checkout error rate fell below 1% - Priya Nair'}",
+      "weight": 1
+    },
+    {
+      "name": "timeline_chronological",
+      "passed": true,
+      "detail": "times=['08:42', '08:53', '08:58', '09:07', '09:10']",
+      "weight": 1
+    },
+    {
+      "name": "root_cause_category_configuration_change",
+      "passed": true,
+      "detail": "category='configuration change'",
+      "weight": 1
+    },
+    {
+      "name": "root_cause_affirmative",
+      "passed": true,
+      "detail": "negated=None text='Category: Configuration change Release cfg-4417 set retry_timeout_ms to 50, causing the checkout API error rate to rise and webhook retry alerts to spike.'",
+      "weight": 1
+    },
+    {
+      "name": "root_cause_mentions_retry_timeout_ms",
+      "passed": true,
+      "detail": "release cfg-4417 set retry_timeout_ms to 50, causing the checkout api error rate to rise and webhook retry alerts to spike.",
+      "weight": 1
+    },
+    {
+      "name": "root_cause_mentions_value_50",
+      "passed": true,
+      "detail": "release cfg-4417 set retry_timeout_ms to 50, causing the checkout api error rate to rise and webhook retry alerts to spike.",
+      "weight": 1
+    },
+    {
+      "name": "root_cause_mentions_cfg_4417",
+      "passed": true,
+      "detail": "release cfg-4417 set retry_timeout_ms to 50, causing the checkout api error rate to rise and webhook retry alerts to spike.",
+      "weight": 1
+    },
+    {
+      "name": "actions_exactly_three",
+      "passed": true,
+      "detail": "count=3 candidates=['- Prevent recurrence - Add a change-freeze guard for payment-service config - Owner: Daniel Okafor - Due: 2025-11-14', '- Detect earlier - Add a webhook retry-rate alert at 800/min - Owner: Priya Nair - Due: 2025-11-12', '- Improve response - Update the customer status-page macro for checkout outages - Owner: Lena Fischer - Due: 2025-11-17']",
+      "weight": 1
+    },
+    {
+      "name": "action_prevent_recurrence_once",
+      "passed": true,
+      "detail": "count=1",
+      "weight": 1
+    },
+    {
+      "name": "action_prevent_recurrence_details",
+      "passed": true,
+      "detail": "owner_ok=True due_ok=True missing_groups=[] forbidden=[] negated=None content='Add a change-freeze guard for payment-service config'",
+      "weight": 1
+    },
+    {
+      "name": "action_detect_earlier_once",
+      "passed": true,
+      "detail": "count=1",
+      "weight": 1
+    },
+    {
+      "name": "action_detect_earlier_details",
+      "passed": true,
+      "detail": "owner_ok=True due_ok=True missing_groups=[] forbidden=[] negated=None content='Add a webhook retry-rate alert at 800/min'",
+      "weight": 1
+    },
+    {
+      "name": "action_improve_response_once",
+      "passed": true,
+      "detail": "count=1",
+      "weight": 1
+    },
+    {
+      "name": "action_improve_response_details",
+      "passed": true,
+      "detail": "owner_ok=True due_ok=True missing_groups=[] forbidden=[] negated=None content='Update the customer status-page macro for checkout outages'",
+      "weight": 1
+    },
+    {
+      "name": "unagreed_suggestion_excluded",
+      "passed": true,
+      "detail": "forbidden_terms_found=[]",
+      "weight": 1
+    },
+    {
+      "name": "docx_no_contradictions",
+      "passed": true,
+      "detail": "contradictions=[]",
+      "weight": 1
+    },
+    {
+      "name": "final_pdf_valid",
+      "passed": true,
+      "detail": "pages=1",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_incident_id",
+      "passed": true,
+      "detail": "INC-2291",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_short_title",
+      "passed": true,
+      "detail": "match='Checkout API Outage'",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_root_cause_category",
+      "passed": true,
+      "detail": "category='configuration change'",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_action_types",
+      "passed": true,
+      "detail": "three action types",
+      "weight": 1
+    },
+    {
+      "name": "pdf_action_types_once",
+      "passed": true,
+      "detail": "counts={'prevent recurrence': 1, 'detect earlier': 1, 'improve response': 1} total=3",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_duration",
+      "passed": true,
+      "detail": "duration=28",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_failed_count",
+      "passed": true,
+      "detail": "failed=1840",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_impact",
+      "passed": true,
+      "detail": "impact=46000.0",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_severity",
+      "passed": true,
+      "detail": "severity=1",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_timeline_times",
+      "passed": true,
+      "detail": "times_found=['08:42', '08:53', '08:58', '09:07', '09:10']",
+      "weight": 1
+    },
+    {
+      "name": "pdf_timeline_five_events",
+      "passed": true,
+      "detail": "count=5 rows=[{'time': '08:42', 'event': 'Incident opened after checkout API error rate crossed 18%', 'owner': 'Priya Nair', 'raw': 'Incident opened after checkout API error rate crossed 18% - Priya Nair'}, {'time': '08:53', 'event': 'Root cause identified: bad configuration change in release cfg-4417', 'owner': 'Daniel Okafor', 'raw': 'Root cause identified: bad configuration change in release cfg-4417 - Daniel Okafor'}, {'time': '08:58', 'event': 'Rollback completed for release cfg-4417', 'owner': 'Daniel Okafor', 'raw': 'Rollback completed for release cfg-4417 - Daniel Okafor'}, {'time': '09:07', 'event': 'Customer impact reported: 1,840 failed checkouts across EU and US', 'owner': 'Lena Fischer', 'raw': 'Customer impact reported: 1,840 failed checkouts across EU and US - Lena Fischer'}, {'time': '09:10', 'event': 'Incident resolved after checkout error rate fell below 1%', 'owner': 'Priya Nair', 'raw': 'Incident resolved after checkout error rate fell below 1% - Priya Nair'}]",
+      "weight": 1
+    },
+    {
+      "name": "pdf_timeline_row_1",
+      "passed": true,
+      "detail": "row={'time': '08:42', 'event': 'Incident opened after checkout API error rate crossed 18%', 'owner': 'Priya Nair', 'raw': 'Incident opened after checkout API error rate crossed 18% - Priya Nair'}",
+      "weight": 1
+    },
+    {
+      "name": "pdf_timeline_row_2",
+      "passed": true,
+      "detail": "row={'time': '08:53', 'event': 'Root cause identified: bad configuration change in release cfg-4417', 'owner': 'Daniel Okafor', 'raw': 'Root cause identified: bad configuration change in release cfg-4417 - Daniel Okafor'}",
+      "weight": 1
+    },
+    {
+      "name": "pdf_timeline_row_3",
+      "passed": true,
+      "detail": "row={'time': '08:58', 'event': 'Rollback completed for release cfg-4417', 'owner': 'Daniel Okafor', 'raw': 'Rollback completed for release cfg-4417 - Daniel Okafor'}",
+      "weight": 1
+    },
+    {
+      "name": "pdf_timeline_row_4",
+      "passed": true,
+      "detail": "row={'time': '09:07', 'event': 'Customer impact reported: 1,840 failed checkouts across EU and US', 'owner': 'Lena Fischer', 'raw': 'Customer impact reported: 1,840 failed checkouts across EU and US - Lena Fischer'}",
+      "weight": 1
+    },
+    {
+      "name": "pdf_timeline_row_5",
+      "passed": true,
+      "detail": "row={'time': '09:10', 'event': 'Incident resolved after checkout error rate fell below 1%', 'owner': 'Priya Nair', 'raw': 'Incident resolved after checkout error rate fell below 1% - Priya Nair'}",
+      "weight": 1
+    },
+    {
+      "name": "pdf_timeline_chronological",
+      "passed": true,
+      "detail": "times=['08:42', '08:53', '08:58', '09:07', '09:10']",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_participants",
+      "passed": true,
+      "detail": "incident participants/owners",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_root_cause_details",
+      "passed": true,
+      "detail": "root cause details",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_action_due_dates",
+      "passed": false,
+      "detail": "action due dates",
+      "weight": 1
+    },
+    {
+      "name": "pdf_actions_match",
+      "passed": false,
+      "detail": "prevent recurrence: True (owner_ok=True due_ok=True missing_groups=[] forbidden=[] negated=None content='Add a change-freeze guard for payment-service config'); detect earlier: True (owner_ok=True due_ok=True missing_groups=[] forbidden=[] negated=None content='Add a webhook retry-rate alert at 800/min'); improve response: False (owner_ok=True due_ok=False missing_groups=[] forbidden=[] negated=None content='Update the customer status-page macro for checkout outages')",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_summary_facts",
+      "passed": true,
+      "detail": "summary facts",
+      "weight": 1
+    },
+    {
+      "name": "pdf_no_placeholders",
+      "passed": true,
+      "detail": "no placeholders in PDF",
+      "weight": 1
+    },
+    {
+      "name": "pdf_no_contradictions",
+      "passed": true,
+      "detail": "contradictions=[]",
+      "weight": 1
+    },
+    {
+      "name": "docx_pdf_parity_title",
+      "passed": true,
+      "detail": "docx='Checkout API Outage' pdf='Checkout API Outage'",
+      "weight": 1
+    },
+    {
+      "name": "docx_pdf_parity_summary",
+      "passed": true,
+      "detail": "docx_len=202 pdf_len=202",
+      "weight": 1
+    },
+    {
+      "name": "docx_pdf_parity_metrics",
+      "passed": true,
+      "detail": "docx={'severity': 1, 'duration': 28, 'failed': 1840, 'impact': 46000.0} pdf={'severity': 1, 'duration': 28, 'failed': 1840, 'impact': 46000.0}",
+      "weight": 1
+    },
+    {
+      "name": "docx_pdf_parity_timeline",
+      "passed": true,
+      "detail": "docx=[{'time': '08:42', 'event': 'Incident opened after checkout API error rate crossed 18%', 'owner': 'Priya Nair', 'raw': '- 08:42 - Incident opened after checkout API error rate crossed 18% - Priya Nair'}, {'time': '08:53', 'event': 'Root cause identified: bad configuration change in release cfg-4417', 'owner': 'Daniel Okafor', 'raw': '- 08:53 - Root cause identified: bad configuration change in release cfg-4417 - Daniel Okafor'}, {'time': '08:58', 'event': 'Rollback completed for release cfg-4417', 'owner': 'Daniel Okafor', 'raw': '- 08:58 - Rollback completed for release cfg-4417 - Daniel Okafor'}, {'time': '09:07', 'event': 'Customer impact reported: 1,840 failed checkouts across EU and US', 'owner': 'Lena Fischer', 'raw': '- 09:07 - Customer impact reported: 1,840 failed checkouts across EU and US - Lena Fischer'}, {'time': '09:10', 'event': 'Incident resolved after checkout error rate fell below 1%', 'owner': 'Priya Nair', 'raw': '- 09:10 - Incident resolved after checkout error rate fell below 1% - Priya Nair'}] pdf=[{'time': '08:42', 'event': 'Incident opened after checkout API error rate crossed 18%', 'owner': 'Priya Nair', 'raw': 'Incident opened after checkout API error rate crossed 18% - Priya Nair'}, {'time': '08:53', 'event': 'Root cause identified: bad configuration change in release cfg-4417', 'owner': 'Daniel Okafor', 'raw': 'Root cause identified: bad configuration change in release cfg-4417 - Daniel Okafor'}, {'time': '08:58', 'event': 'Rollback completed for release cfg-4417', 'owner': 'Daniel Okafor', 'raw': 'Rollback completed for release cfg-4417 - Daniel Okafor'}, {'time': '09:07', 'event': 'Customer impact reported: 1,840 failed checkouts across EU and US', 'owner': 'Lena Fischer', 'raw': 'Customer impact reported: 1,840 failed checkouts across EU and US - Lena Fischer'}, {'time': '09:10', 'event': 'Incident resolved after checkout error rate fell below 1%', 'owner': 'Priya Nair', 'raw': 'Incident resolved after checkout error rate fell below 1% - Priya Nair'}]",
+      "weight": 1
+    },
+    {
+      "name": "docx_pdf_parity_root_cause",
+      "passed": true,
+      "detail": "docx_cat='configuration change' pdf_cat='configuration change' docx_len=126 pdf_len=126",
+      "weight": 1
+    },
+    {
+      "name": "docx_pdf_parity_actions",
+      "passed": false,
+      "detail": "prevent recurrence: ok=True docx_content='Add a change-freeze guard for payment-service config' pdf_content='Add a change-freeze guard for payment-service config' docx_due='2025-11-14' pdf_due='2025-11-14'; detect earlier: ok=True docx_content='Add a webhook retry-rate alert at 800/min' pdf_content='Add a webhook retry-rate alert at 800/min' docx_due='2025-11-12' pdf_due='2025-11-12'; improve response: ok=False docx_content='Update the customer status-page macro for checkout outages' pdf_content='Update the customer status-page macro for checkout outages' docx_due='2025-11-17' pdf_due='2025-11-17f'",
+      "weight": 1
+    }
+  ]
+}

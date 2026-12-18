@@ -1,0 +1,11 @@
+Find = DUE_DATE_2. Updating the Replace field to the due date.
+
+{
+  "analysis": "Find = {{DUE_DATE_2}}, Replace = Priya Nair (needs update to 2025-11-12).",
+  "plan": "Triple-click Replace field, Delete to clear, type '2025-11-12'.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 320
+  }
+}

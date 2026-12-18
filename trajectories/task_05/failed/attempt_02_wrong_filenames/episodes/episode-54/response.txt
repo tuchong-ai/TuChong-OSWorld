@@ -1,0 +1,1 @@
+{"analysis":"The Rename dialog is open with the base filename selected.","plan":"Type the invoice's policy-compliant name, keeping the .pdf extension, then confirm the rename.","action":{"type":"type","text":"INVOICE_NORTHWIND_PAPER_2025-10-04"}}

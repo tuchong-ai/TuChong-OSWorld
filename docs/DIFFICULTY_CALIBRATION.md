@@ -2,8 +2,8 @@
 
 **Status: NOT RUN / NOT VERIFIED (rubric-based labels only).**
 
-The difficulty labels in this release (`task_01`: L3, `task_03`: L4,
-`task_05`: L3) are rubric-based complexity labels derived from task
+The difficulty labels in this release (`task_01`: L3, `task_02`: L3,
+`task_03`: L4, `task_04`: L4, `task_05`: L3) are rubric-based complexity labels derived from task
 instructions, step counts, constraints, and verifier structure. They are not
 empirically calibrated pass-rate labels, and no multi-model evaluation campaign
 was run for this release.
@@ -14,9 +14,10 @@ was run for this release.
   distribution, ceiling-effect freedom, or suitability for leaderboard
   ranking.
 - L3/L4 are orientation labels only. They describe relative task complexity
-  within this small demo set.
-- Historical or internal evaluation numbers, if any, are not part of this
-  release and must not be attributed to the public demo.
+  within the five-task release.
+- The single-model trajectory collection in this repository is not a
+  multi-model difficulty calibration campaign; its success and failure counts
+  must not be presented as calibrated pass rates.
 
 ## Calibration experiment design (for a future campaign)
 

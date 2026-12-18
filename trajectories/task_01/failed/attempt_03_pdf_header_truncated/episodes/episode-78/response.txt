@@ -1,0 +1,1 @@
+{"analysis":"The Name field text is selected.","plan":"Type Reconciliation to replace it entirely.","action":{"type":"type","text":"Reconciliation"}}

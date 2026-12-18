@@ -1,0 +1,8 @@
+{
+  "analysis": "The Timeline heading is entered and the cursor is on a blank paragraph beneath it.",
+  "plan": "Enter the first milestone as a bullet-style line, then repeat for the remaining four milestones.",
+  "action": {
+    "type": "type",
+    "text": "08:42 UTC - Incident opened by Priya Nair after checkout API error rate crossed 18%."
+  }
+}

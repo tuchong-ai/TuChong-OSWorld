@@ -1,0 +1,8 @@
+{
+  "analysis": "The template is open with the incident ID and title already filled. I will use the Basic IDE to replace all remaining placeholders, save the DOCX, and export the PDF.",
+  "plan": "Open Tools > Macros and choose Edit Macros from the submenu.",
+  "action": {
+    "type": "keypress",
+    "keys": ["alt", "t"]
+  }
+}

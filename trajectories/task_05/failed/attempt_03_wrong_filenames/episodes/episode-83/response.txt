@@ -1,0 +1,8 @@
+{
+  "analysis": "invoice_draft.pdf is cut to clipboard.",
+  "plan": "Open location bar with Ctrl+L.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "l"]
+  }
+}

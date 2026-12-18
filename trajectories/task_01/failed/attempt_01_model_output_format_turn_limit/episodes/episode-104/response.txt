@@ -1,0 +1,7 @@
+I'm back at A1. The manual formula approach is viable but the chart/PDF parts are hard. Let me make a solid attempt to open the Basic IDE via the menu. First, open Tools.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter name="keys" string="false">["alt", "t"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

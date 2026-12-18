@@ -1,0 +1,9 @@
+{
+  "analysis": "Tools menu is open and Development Tools is visible.",
+  "plan": "Click Development Tools to open the Basic IDE.",
+  "action": {
+    "type": "click",
+    "x": 395,
+    "y": 465
+  }
+}

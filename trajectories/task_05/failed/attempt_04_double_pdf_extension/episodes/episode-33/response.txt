@@ -1,0 +1,3 @@
+Inside Triage. Create first subfolder "Invoices".
+
+{"analysis": "Inside Triage (empty). Create subfolders. Start with Invoices.", "plan": "Right-click empty area, Create Folder, name Invoices.", "action": {"type": "right_click", "x": 459, "y": 300}}

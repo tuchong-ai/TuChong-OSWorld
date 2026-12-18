@@ -1,0 +1,8 @@
+{
+  "analysis": "The template remains difficult to edit via menu dialogs, so a clean Writer document will be created with the finalized content, then saved to the required DOCX and PDF paths.",
+  "plan": "Create a new Writer document with Ctrl+N.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "n"]
+  }
+}

@@ -1,0 +1,11 @@
+TIME_5 done. Now filling events and owners. Starting EVENT_1.
+
+{
+  "analysis": "All 5 times filled. Next: {{EVENT_1}} = Incident opened.",
+  "plan": "Select Find field and type the EVENT_1 placeholder.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 249
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "analysis": "Transactions is active. I will populate the new columns using direct cell navigation in the Name Box.",
+  "plan": "Select J1, enter the Amount (USD) header, then select K1 and enter Duplicate?. After that, enter formulas in J2 and K2 and fill down.",
+  "action": {
+    "type": "click",
+    "x": 86,
+    "y": 172
+  }
+}

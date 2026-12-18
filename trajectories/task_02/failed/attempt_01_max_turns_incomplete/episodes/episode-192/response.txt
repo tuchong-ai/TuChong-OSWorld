@@ -1,0 +1,8 @@
+{
+  "analysis": "Find field has ACTION_TYPE_1 placeholder selected.",
+  "plan": "Type the ACTION_TYPE_2 placeholder to replace the Find selection.",
+  "action": {
+    "type": "type",
+    "text": "{{ACTION_TYPE_2}}"
+  }
+}

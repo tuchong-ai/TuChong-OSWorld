@@ -1,0 +1,10 @@
+The text was appended to the Find field instead of Replace. I'll fix Find first, then click directly into Replace.
+
+{
+  "analysis": "Find field now reads '{{SEVERITY}}Severity 1' — the type went to the wrong field.",
+  "plan": "Select all in Find field and retype the placeholder.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "a"]
+  }
+}

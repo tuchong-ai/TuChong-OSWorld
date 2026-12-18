@@ -1,0 +1,8 @@
+Clicking Macros isn't expanding the submenu. Let me close the menu and use Alt+F8 to open the Macro dialog directly.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter name="keys" string="false">["Escape"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜>

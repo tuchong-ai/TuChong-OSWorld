@@ -1,0 +1,3 @@
+Path typed. Press Enter.
+
+{"analysis": "Reports path shown. Press Enter.", "plan": "Press Enter to navigate to Reports.", "action": {"type": "keypress", "keys": ["Return"]}}

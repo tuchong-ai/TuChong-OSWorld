@@ -1,0 +1,3 @@
+Now let me open invoice_draft.pdf to check it.
+
+{"analysis": "Back in Inbox. a_invoice_scan.pdf shows selected (1.8 KiB). Now open invoice_draft.pdf.", "plan": "Double-click invoice_draft.pdf to inspect content and check if duplicate of a_invoice_scan.pdf.", "action": {"type": "double_click", "x": 390, "y": 143}}

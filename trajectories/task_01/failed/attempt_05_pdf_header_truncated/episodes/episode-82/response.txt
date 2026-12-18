@@ -1,0 +1,1 @@
+{"analysis":"B3 selected. Enter the formula referencing A3.","plan":"Type the Facilities SUMPRODUCT formula in B3 and commit.","action":{"type":"type","text":"=ROUND(SUMPRODUCT((Transactions.$D$2:$D$13=A3)*((Transactions.$H$2:$H$13=\"Paid\")+(Transactions.$H$2:$H$13=\"Approved\"))*(Transactions.$K$2:$K$13=\"NO\"),Transactions.$J$2:$J$13),2)"}}

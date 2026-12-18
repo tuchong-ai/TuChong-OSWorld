@@ -1,0 +1,9 @@
+{
+  "analysis": "Find & Replace is open with the severity replacement ready. Before committing to many manual operations, I will try once more to access LibreOffice Basic via Organize Macros to automate all replacements and exports.",
+  "plan": "Close Find & Replace, open Tools > Macros > Organize Macros, and select Basic.",
+  "action": {
+    "type": "click",
+    "x": 874,
+    "y": 535
+  }
+}

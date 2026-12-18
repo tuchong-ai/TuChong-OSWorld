@@ -1,0 +1,8 @@
+The menu item positions shifted. Macros is at y=377. Let me hover there.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="mouse_move">
+<｜｜DSML｜｜ parameter name="x" string="false">420</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter name="y" string="false">377</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

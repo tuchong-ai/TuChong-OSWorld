@@ -1,0 +1,10 @@
+Contract renamed correctly. Now I'll cut and move it to the Contracts folder.
+
+{
+  "analysis": "CONTRACT_BLUE_HARBOR_LLC_2025-11-01.pdf is created and selected.",
+  "plan": "Cut with Ctrl+X, navigate to Triage/Contracts, and paste.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "x"]
+  }
+}

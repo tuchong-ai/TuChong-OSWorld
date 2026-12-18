@@ -1,0 +1,1 @@
+{"analysis":"scan_contract.pdf is selected in the Inbox.","plan":"Rename it to CONTRACT_BLUE_HARBOR_LLC_2025-11-01.pdf using the F2 rename dialog.","action":{"type":"keypress","keys":["F2"]}}

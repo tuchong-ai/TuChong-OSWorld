@@ -1,0 +1,1 @@
+{"analysis":"Name Box has 'K1' typed.","plan":"Press Enter to navigate to K1, then enter the Duplicate? header.","action":{"type":"keypress","keys":["Return"]}}

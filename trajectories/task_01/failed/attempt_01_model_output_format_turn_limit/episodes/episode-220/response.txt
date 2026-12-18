@@ -1,0 +1,1 @@
+{"analysis": "Navigating to J2 to fill down the amount formula.", "plan": "Navigate from C3 to J2 with Up+7 Rights, then verify.", "action": {"type": "keypress", "keys": ["Up", "Right", "Right", "Right", "Right", "Right", "Right", "Right"]}}

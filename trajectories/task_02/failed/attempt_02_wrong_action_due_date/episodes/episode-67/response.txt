@@ -1,0 +1,8 @@
+{
+  "analysis": "The Severity and Impact heading is placed. The cursor is at its end.",
+  "plan": "Press Return, then type the severity line.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

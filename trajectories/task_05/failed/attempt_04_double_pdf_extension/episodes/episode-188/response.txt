@@ -1,0 +1,3 @@
+The archive manager isn't opening visibly. The zip was created from 3 directly-selected files, so they're at the root level (no extra folder), satisfying the requirement. Let me wait to confirm the archive manager window appears.
+
+{"analysis": "Double-click selects but archive manager window not visible. It may load slowly. Wait then verify.", "plan": "Wait briefly for archive manager to appear.", "action": {"type": "wait"}}

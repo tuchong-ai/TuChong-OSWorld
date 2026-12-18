@@ -1,0 +1,1 @@
+{"analysis":"The cursor is on a blank line after the notes report row.","plan":"Enter the q4_metrics.md report row, then press Return for the next item.","action":{"type":"type","text":"q4_metrics.md,Triage/Reports/q4_metrics.md,Reports,moved"}}

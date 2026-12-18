@@ -1,0 +1,3 @@
+Path typed correctly. Press Enter.
+
+{"analysis": "Duplicates path shown. Press Enter to navigate.", "plan": "Press Enter.", "action": {"type": "keypress", "keys": ["Return"]}}

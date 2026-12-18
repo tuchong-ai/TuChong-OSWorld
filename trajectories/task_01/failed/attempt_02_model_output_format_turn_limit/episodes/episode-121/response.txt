@@ -1,0 +1,6 @@
+The text went into cell K2 instead of the Name Box. I'll press Escape, then properly use the Name Box.
+
+<｜｜DSML｜｜invoke name="keypress">
+<｜｜DSML｜｜parameter name="keys" string="false">["Escape"]</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+</｜｜DSML｜｜calls>

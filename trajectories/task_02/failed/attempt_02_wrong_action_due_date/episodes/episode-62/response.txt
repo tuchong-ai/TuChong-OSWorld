@@ -1,0 +1,8 @@
+{
+  "analysis": "The title is in place with the cursor on a new paragraph.",
+  "plan": "Type the Executive Summary heading, then continue building the document paragraph by paragraph.",
+  "action": {
+    "type": "type",
+    "text": "1. Executive Summary"
+  }
+}

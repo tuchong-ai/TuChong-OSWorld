@@ -1,0 +1,9 @@
+{
+  "analysis": "Column A labels are complete with TOTAL in A6. Now add the Approved USD header in B1.",
+  "plan": "Click B1, type 'Approved USD', then add SUMIFS formulas in B2:B5 and a sum total in B6.",
+  "action": {
+    "type": "click",
+    "x": 168,
+    "y": 155
+  }
+}

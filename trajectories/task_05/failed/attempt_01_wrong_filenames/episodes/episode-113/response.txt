@@ -1,0 +1,8 @@
+{
+  "analysis": "The policy text is visible, confirming the CSV format. I will create a new document in Mousepad.",
+  "plan": "Press Ctrl+N to open a new empty document, type the CSV content, then save it as ~/Desktop/triage_report.csv.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "n"]
+  }
+}

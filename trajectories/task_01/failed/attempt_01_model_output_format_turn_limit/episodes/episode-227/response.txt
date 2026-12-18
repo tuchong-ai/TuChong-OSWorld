@@ -1,0 +1,7 @@
+Let me zoom into the Name Box to find exact coordinates for reliable clicking.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="zoom">
+<｜｜DSML｜｜ parameter="zoom_region" string="false">[0, 160, 200, 190]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

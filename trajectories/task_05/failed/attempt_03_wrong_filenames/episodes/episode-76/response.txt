@@ -1,0 +1,10 @@
+Contracts folder is empty. I'll paste the contract here.
+
+{
+  "analysis": "Inside Triage/Contracts which is empty.",
+  "plan": "Paste the cut contract file with Ctrl+V.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "v"]
+  }
+}

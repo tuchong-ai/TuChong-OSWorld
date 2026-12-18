@@ -1,0 +1,9 @@
+{
+  "analysis": "The Save As dialog is open in Incident_Review. I need to set the filename and choose Word DOCX format.",
+  "plan": "Select the current filename, replace it with Postmortem_INC-2291, then change the file type to Word 2007-365 (.docx).",
+  "action": {
+    "type": "click",
+    "x": 500,
+    "y": 482
+  }
+}

@@ -1,0 +1,9 @@
+source_filename,destination_relative_path,category,action
+a_invoice_scan.pdf,Triage/Invoices/INVOICE_NORTHWINDPAPER_2025-10-04.pdf,Invoices,moved
+invoice_draft.pdf,Triage/Duplicates/invoice_draft.pdf,Duplicates,duplicate_moved
+notes_client_call.txt,Triage/Reports/notes_client_call.txt,Reports,moved
+q4_metrics.md,Triage/Reports/q4_metrics.md,Reports,moved
+scan_contract.pdf,Triage/Contracts/CONTRACT_BLUEHARBORLLC_2025-11-01.pdf,Contracts,moved
+vendor_quote.txt,Triage/Reports/vendor_quote.txt,Reports,moved
+warehouse_door.jpg,Triage/Media/warehouse_door.jpg,Media,moved
+whiteboard_photo.png,Triage/Media/whiteboard_photo.png,Media,moved

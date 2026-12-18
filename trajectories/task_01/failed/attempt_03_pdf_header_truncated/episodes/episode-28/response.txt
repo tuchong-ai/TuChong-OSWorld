@@ -1,0 +1,1 @@
+{"analysis":"Name Box is focused showing J3.","plan":"Type range J2:J13 and press Enter to select it for fill-down.","action":{"type":"type","text":"J2:J13"}}

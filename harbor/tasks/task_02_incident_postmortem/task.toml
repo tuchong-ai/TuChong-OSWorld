@@ -1,0 +1,45 @@
+schema_version = "1.4"
+artifacts = [
+  "/home/oai/Documents/Incident_Review/Postmortem_INC-2291.docx",
+  "/home/oai/Documents/Incident_Review/Postmortem_INC-2291.pdf",
+]
+
+[task]
+name = "tuchong-ai-lab/osw-02-incident-postmortem"
+version = "3.0.0"
+description = "Finalize an incident postmortem in LibreOffice Writer from noisy raw notes and a policy excerpt, applying severity rules, completing a UTC timeline and classifying agreed follow-up actions."
+authors = [{ name = "Tuchong AI Lab" }]
+keywords = ["gui", "computer-use", "libreoffice-writer", "document-authoring", "policy-reasoning", "osworld-native"]
+
+[metadata]
+category = "libreoffice_writer"
+track = "gui_computer_use"
+task_type = "osworld_task"
+difficulty = "L3"
+related_apps = ["libreoffice writer", "mousepad"]
+osworld_category = "libreoffice_writer"
+osworld_snapshot = "incident_review_v2"
+osworld_related_apps = ["libreoffice writer", "mousepad"]
+osworld_source = "authors"
+osworld_proxy = false
+osworld_fixed_ip = false
+osworld_possibility_of_env_change = "low"
+osworld_evaluator_analog = "custom verifier (template/content/semantic action checks)"
+osworld_native_task = "osworld/evaluation_examples/examples/libreoffice_writer/task_02.json"
+estimated_actions = 80
+process_guard = "landlock+ptrace-seccomp-guard"
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[agent]
+user = "oai"
+timeout_sec = 3600.0
+
+[environment]
+docker_image = "osw-v3-task_02:latest"
+build_timeout_sec = 3600.0
+cpus = 2
+memory_mb = 4096
+network_mode = "no-network"

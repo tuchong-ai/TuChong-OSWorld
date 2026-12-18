@@ -1,0 +1,8 @@
+{
+  "analysis": "Find & Replace is open with {{SEVERITY}} in the Find field and the stale replacement text selected.",
+  "plan": "Replace the selection with Severity 1 and click Replace All.",
+  "action": {
+    "type": "type",
+    "text": "Severity 1"
+  }
+}

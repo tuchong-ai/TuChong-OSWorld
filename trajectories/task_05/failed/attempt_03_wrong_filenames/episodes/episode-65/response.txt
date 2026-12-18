@@ -1,0 +1,10 @@
+Invoice filed successfully. Now I'll process the contract. Returning to the Inbox.
+
+{
+  "analysis": "Invoice is filed in Triage/Invoices. Next, rename and file the contract.",
+  "plan": "Navigate back to /home/oai/Inbox via Ctrl+L.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "l"]
+  }
+}

@@ -1,0 +1,1 @@
+{"analysis":"The first data row is correctly entered on its own line.","plan":"Press Return to begin the next row, then enter the duplicate invoice row.","action":{"type":"keypress","keys":["Return"]}}

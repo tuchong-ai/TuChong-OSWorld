@@ -1,0 +1,8 @@
+{
+  "analysis": "The kept invoice PDF is renamed to INVOICE_NORTHWIND_PAPER_2025-10-04.pdf. Now I'll move it into Triage/Invoices using cut and paste.",
+  "plan": "Cut the selected file, navigate to Documents/Triage/Invoices, and paste it there.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "x"]
+  }
+}

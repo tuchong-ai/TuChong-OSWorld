@@ -1,0 +1,3 @@
+Duplicate column fixed. Earlier COUNTIF "NO" failed because K was empty. Now rebuild the Reconciliation formulas.
+
+{"analysis":"K column now correctly populated. Earlier SUMIFS failures were because K was empty. Return to Reconciliation and rebuild formulas.","plan":"Switch to Reconciliation, re-enter B2 SUMIFS, fill down, add TOTAL row.","action":{"type":"keypress","keys":["ctrl","PageDown"]}}

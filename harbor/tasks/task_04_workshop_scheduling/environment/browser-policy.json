@@ -1,0 +1,13 @@
+{
+  "URLBlocklist": [
+    "data:*",
+    "javascript:*",
+    "file:*",
+    "view-source:*",
+    "chrome:*",
+    "chrome://*"
+  ],
+  "DeveloperToolsAvailability": 2,
+  "IncognitoModeAvailability": 1,
+  "DownloadRestrictions": 2
+}

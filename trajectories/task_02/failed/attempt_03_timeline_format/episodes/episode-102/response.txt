@@ -1,0 +1,9 @@
+{
+  "analysis": "The Macros menu item is highlighted but the submenu has not appeared. The submenu arrow is at the right edge of the item.",
+  "plan": "Move to the submenu arrow and click to expand Macros.",
+  "action": {
+    "type": "mouse_move",
+    "x": 557,
+    "y": 475
+  }
+}

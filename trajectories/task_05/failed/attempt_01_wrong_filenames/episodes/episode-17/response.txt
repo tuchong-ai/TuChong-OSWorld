@@ -1,0 +1,8 @@
+{
+  "analysis": "The New Folder dialog is open again in Triage.",
+  "plan": "Create the Contracts folder.",
+  "action": {
+    "type": "type",
+    "text": "Contracts"
+  }
+}

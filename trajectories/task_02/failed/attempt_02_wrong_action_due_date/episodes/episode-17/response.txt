@@ -1,0 +1,9 @@
+{
+  "analysis": "All placeholder names are now known. Manual replacement of ~40 fields would be error-prone, so I will use a terminal script with python-docx if available.",
+  "plan": "Open the Activities overview, search for Terminal, and launch it.",
+  "action": {
+    "type": "click",
+    "x": 25,
+    "y": 12
+  }
+}

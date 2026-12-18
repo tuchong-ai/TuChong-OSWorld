@@ -1,0 +1,8 @@
+{
+  "analysis": "Reports path typed.",
+  "plan": "Press Enter, then paste the three report files.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

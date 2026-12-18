@@ -1,0 +1,1 @@
+{"analysis":"Facilities is being edited in A3 on Reconciliation.","plan":"Commit it and continue entering Finance in A4, Sales in A5, TOTAL in A6.","action":{"type":"keypress","keys":["enter"]}}

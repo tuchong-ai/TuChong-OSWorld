@@ -1,0 +1,8 @@
+{
+  "analysis": "The invoice PDF is now in Triage/Invoices. Next I will rename and move scan_contract.pdf.",
+  "plan": "Navigate back to the Inbox via the location bar, select scan_contract.pdf, rename it to CONTRACT_BLUE_HARBOR_LLC_2025-11-01.pdf, and move it to Triage/Contracts.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "l"]
+  }
+}

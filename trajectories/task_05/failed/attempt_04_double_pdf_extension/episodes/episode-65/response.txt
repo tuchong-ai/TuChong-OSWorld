@@ -1,0 +1,3 @@
+Rename was cancelled. Let me redo it carefully: press F2, then select all and type the full name including extension.
+
+{"analysis": "File is back to a_invoice_scan.pdf. Redo rename selecting all text to include extension explicitly.", "plan": "Press F2, Ctrl+A to select all, type full name with .pdf, then Rename.", "action": {"type": "keypress", "keys": ["F2"]}}

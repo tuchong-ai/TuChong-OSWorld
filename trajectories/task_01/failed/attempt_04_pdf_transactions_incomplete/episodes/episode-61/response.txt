@@ -1,0 +1,10 @@
+{
+  "analysis": "A1 is selected. I'll select A1:F1 and clear it, then enter the data vertically.",
+  "plan": "Shift-click F1 to select A1:F1, press Delete, then enter headers and department names in column A.",
+  "action": {
+    "type": "click",
+    "x": 503,
+    "y": 155,
+    "modifier": "shift"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "analysis": "The template content and policy details are clear. I will replace the entire template body with the finalized postmortem content, preserving all required sections and excluding the unagreed suggestion.",
+  "plan": "Select all document text in Writer, then type the completed postmortem content.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "a"]
+  }
+}

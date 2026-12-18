@@ -1,0 +1,8 @@
+{
+  "analysis": "Find & Replace is open. I will close it and use the Basic IDE to programmatically fill every placeholder and export the final files.",
+  "plan": "Close Find & Replace, open Tools > Macros, and choose Edit Macros at the correct submenu position.",
+  "action": {
+    "type": "keypress",
+    "keys": ["escape"]
+  }
+}

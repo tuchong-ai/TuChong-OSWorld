@@ -1,0 +1,1 @@
+{"analysis":"Insert Sheet dialog is configured with position after current sheet and name Reconciliation.","plan":"Click OK to create the Reconciliation sheet.","action":{"type":"click","x":854,"y":537,"button":"left"}}

@@ -1,0 +1,11 @@
+I'm on the Desktop. Now I'll create the triage_report.csv file. I'll right-click to create an empty document.
+
+{
+  "analysis": "On Desktop containing triage_policy.txt. Need to create triage_report.csv.",
+  "plan": "Right-click in empty space to open context menu for creating a new document.",
+  "action": {
+    "type": "right_click",
+    "x": 500,
+    "y": 400
+  }
+}

@@ -1,0 +1,11 @@
+Inbox now has 6 files. I'll move the duplicate invoice_draft.pdf to Duplicates.
+
+{
+  "analysis": "Inbox has 6 files: invoice_draft.pdf (duplicate), notes_client_call.txt, q4_metrics.md, vendor_quote.txt, warehouse_door.jpg, whiteboard_photo.png.",
+  "plan": "Click invoice_draft.pdf, cut it, navigate to Duplicates, and paste.",
+  "action": {
+    "type": "click",
+    "x": 235,
+    "y": 143
+  }
+}

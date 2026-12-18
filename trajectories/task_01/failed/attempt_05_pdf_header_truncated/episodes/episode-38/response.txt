@@ -1,0 +1,1 @@
+{"action":{"type":"click","x":644,"y":420},"analysis":"Macros submenu open.","plan":"Click 'Edit Macros...' to open Basic IDE."}

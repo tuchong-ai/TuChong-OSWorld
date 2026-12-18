@@ -1,0 +1,8 @@
+{
+  "analysis": "The clean Writer document contains the title, Executive Summary, full Severity and Impact section, and four of the five required UTC timeline milestones. The cursor is on a blank line after the customer impact milestone.",
+  "plan": "Enter the fifth milestone (incident resolved), then add the Root Cause and Action Items sections.",
+  "action": {
+    "type": "type",
+    "text": "09:10 UTC - Incident resolved by Priya Nair; checkout error rate fell below 1%."
+  }
+}

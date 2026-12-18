@@ -1,0 +1,11 @@
+The context menu on FX Rates opened; I'll insert a new sheet via this menu.
+
+{
+  "analysis": "Right-click context menu appeared on the FX Rates tab. I'll use Insert Sheet to create the Reconciliation sheet.",
+  "plan": "Click Insert Sheet, then in the dialog set the name to Reconciliation and confirm.",
+  "action": {
+    "type": "click",
+    "x": 307,
+    "y": 553
+  }
+}

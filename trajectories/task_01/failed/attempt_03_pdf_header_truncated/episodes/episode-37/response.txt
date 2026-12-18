@@ -1,0 +1,1 @@
+{"analysis":"Duplicate formula is being edited in K2 with mixed absolute/relative ranges.","plan":"Commit the formula and verify K2 shows NO.","action":{"type":"keypress","keys":["enter"]}}

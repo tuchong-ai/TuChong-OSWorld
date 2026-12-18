@@ -1,0 +1,7 @@
+On Transactions, data looks correct: Department in D, Status in H, Amount in J. Both SUMIFS and SUMPRODUCT returned 0, which is odd. Let me run a diagnostic on the Reconciliation sheet.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter name="keys" string="false">["ctrl", "PageDown"]</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

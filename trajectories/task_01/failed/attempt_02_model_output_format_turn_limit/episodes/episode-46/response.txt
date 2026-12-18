@@ -1,0 +1,1 @@
+{"analysis":"Range K2:K13 selected with K2 copied. Paste to fill the Duplicate? formula down.","plan":"Press Ctrl+V and confirm overwrite if prompted.","action":{"type":"keypress","keys":["ctrl","v"]}}

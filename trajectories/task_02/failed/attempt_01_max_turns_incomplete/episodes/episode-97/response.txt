@@ -1,0 +1,11 @@
+TIME_3 done. Continuing with TIME_4 = 09:07.
+
+{
+  "analysis": "TIME_3 replaced. Next: {{TIME_4}} = 09:07.",
+  "plan": "Select Find field, type the TIME_4 placeholder.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 249
+  }
+}

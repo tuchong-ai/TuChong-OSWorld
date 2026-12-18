@@ -1,0 +1,8 @@
+{
+  "analysis": "The original template is open and the Find and Replace dialog is active with the incident ID find text selected.",
+  "plan": "Replace the short-title placeholder with the four-word checkout incident title.",
+  "action": {
+    "type": "type",
+    "text": "{{SHORT_TITLE}}"
+  }
+}

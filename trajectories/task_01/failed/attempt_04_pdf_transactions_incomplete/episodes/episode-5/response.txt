@@ -1,0 +1,8 @@
+{
+  "analysis": "Transactions sheet is active and currently cell A2 is selected. I will navigate to A1 and then across to J1 using keyboard shortcuts.",
+  "plan": "Press Ctrl+Home to go to A1, then use the Name Box or repeated Right key presses to reach J1.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "home"]
+  }
+}

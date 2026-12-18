@@ -1,0 +1,8 @@
+{
+  "analysis": "Root cause is complete. Remaining content is the three agreed action items, then save and export.",
+  "plan": "Press Return and add the Action Items heading.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

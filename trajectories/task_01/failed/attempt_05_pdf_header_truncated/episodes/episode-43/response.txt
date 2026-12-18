@@ -1,0 +1,1 @@
+{"action":{"type":"click","x":264,"y":257},"analysis":"Sheet menu open with Insert Sheet option.","plan":"Click Insert Sheet, then use Down arrow to select After current sheet and set the name."}

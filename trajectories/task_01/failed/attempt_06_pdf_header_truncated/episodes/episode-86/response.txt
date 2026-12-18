@@ -1,0 +1,3 @@
+Department rows and TOTAL header in place. Now add the formula in B2.
+
+{"analysis":"Need formula in B2 summing Amount for matching department, Paid/Approved status, Duplicate=NO.","plan":"Select B2, type SUMPRODUCT formula, fill down to B5, then B6=SUM.","action":{"type":"click","x":165,"y":200,"button":"left"}}

@@ -1,0 +1,8 @@
+{
+  "analysis": "The persistent template requires exact field replacement. I will open the Macros submenu and inspect it before selecting Edit Macros.",
+  "plan": "Open Tools with Alt+T, click Macros to reveal its submenu, then click Edit Macros carefully.",
+  "action": {
+    "type": "keypress",
+    "keys": ["alt", "t"]
+  }
+}

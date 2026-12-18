@@ -1,0 +1,1 @@
+{"analysis":"Headers are in place. Now I'll enter the Amount (USD) formula in J2 referencing the FX Rates sheet.","plan":"Click J2, enter the conversion formula, then fill down to J13.","action":{"type":"click","x":977,"y":221}}

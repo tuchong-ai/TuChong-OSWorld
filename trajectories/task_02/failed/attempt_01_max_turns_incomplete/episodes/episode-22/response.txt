@@ -1,0 +1,9 @@
+{
+  "analysis": "Find field now has {{SHORT_TITLE}}. Need to update the Replace field.",
+  "plan": "Triple-click the Replace field to select all, then type 'Checkout API Outage'.",
+  "action": {
+    "type": "triple_click",
+    "x": 668,
+    "y": 322
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "analysis": "invoice_draft.pdf has identical content to a_invoice_scan.pdf (same invoice number, date, vendor, and total). It is a duplicate. The kept copy is a_invoice_scan.pdf since it sorts first alphabetically; invoice_draft.pdf will go to Duplicates.",
+  "plan": "Close this PDF and inspect scan_contract.pdf next.",
+  "action": {
+    "type": "click",
+    "x": 789,
+    "y": 775
+  }
+}

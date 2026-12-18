@@ -1,0 +1,8 @@
+{
+  "analysis": "Find & Replace dialog is open. Find field shows {{SHORT_TITLE}} selected; earlier word count increase was just from replacing SHORT_TITLE with 3 words. No stray text.",
+  "plan": "Type {{EXECUTIVE_SUMMARY}} to overwrite Find, then fill Replace field with the executive summary and Replace All.",
+  "action": {
+    "type": "type",
+    "text": "{{EXECUTIVE_SUMMARY}}"
+  }
+}

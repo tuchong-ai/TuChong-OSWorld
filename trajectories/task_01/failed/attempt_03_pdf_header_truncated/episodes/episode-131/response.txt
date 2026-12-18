@@ -1,0 +1,1 @@
+{"analysis":"Chart Wizard is open with Column chart type selected by default, matching the requested column chart.","plan":"Click Finish to close the wizard, then save and export the reviewed workbook to PDF.","action":{"type":"click","x":863,"y":505,"button":"left"}}

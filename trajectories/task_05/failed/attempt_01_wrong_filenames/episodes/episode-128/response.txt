@@ -1,0 +1,1 @@
+<{"analysis": "Line breaks are working correctly now. Cursor is on line 3.", "plan": "Type the duplicate invoice data row.", "action": {"type": "type", "text": "invoice_draft.pdf,Triage/Duplicates/invoice_draft.pdf,Duplicates,duplicate_moved"}}

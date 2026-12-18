@@ -1,0 +1,10 @@
+The three report files are cut. Now navigating to the Reports folder.
+
+{
+  "analysis": "3 report files cut to clipboard.",
+  "plan": "Open location bar and navigate to Triage/Reports.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "l"]
+  }
+}

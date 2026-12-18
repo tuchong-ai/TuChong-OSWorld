@@ -1,0 +1,3 @@
+The Tools menu opened an import submenu instead. Let me close this and inspect K2 directly.
+
+{"analysis":"Wrong submenu opened. Need to close it and check K2's actual value/formula.","plan":"Press Escape, then go to Transactions and click K2 to see its content in the formula bar.","action":{"type":"keypress","keys":["Escape"]}}

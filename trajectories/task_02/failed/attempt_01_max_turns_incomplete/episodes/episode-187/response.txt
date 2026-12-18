@@ -1,0 +1,11 @@
+Find = ACTION_TYPE_1. Updating the Replace field.
+
+{
+  "analysis": "Find = {{ACTION_TYPE_1}}, Replace = old explanation (needs update to 'Prevent recurrence').",
+  "plan": "Triple-click Replace field, Delete to clear, type 'Prevent recurrence', Replace All.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 320
+  }
+}

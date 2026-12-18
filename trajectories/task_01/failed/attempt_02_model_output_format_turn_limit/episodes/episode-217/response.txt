@@ -1,0 +1,6 @@
+K11 is now YES. K12 is selected showing NO; set it to YES.
+
+<｜｜DSML｜｜invoke name="type">
+<｜｜DSML｜｜parameter name="text">YES</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+<｜｜DSML｜｜calls>

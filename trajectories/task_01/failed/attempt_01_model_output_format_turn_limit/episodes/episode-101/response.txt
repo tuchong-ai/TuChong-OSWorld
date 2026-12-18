@@ -1,0 +1,7 @@
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="scroll">
+<｜｜DSML｜｜ parameter name="scroll_x" string="false">-400</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter name="x" string="false">600</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter name="y" string="false">479</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

@@ -1,0 +1,3 @@
+Rename dialog open with base name selected. Type the new base name.
+
+{"analysis": "Rename dialog with base name 'a_invoice_scan' selected. Type new base name keeping .pdf.", "plan": "Type INVOICE_NORTHWINDPAPER_2025-10-04 and Rename.", "action": {"type": "type", "text": "INVOICE_NORTHWINDPAPER_2025-10-04"}}

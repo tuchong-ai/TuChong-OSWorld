@@ -1,0 +1,1 @@
+{"analysis":"The Reports folder name is entered in the Create New Folder dialog.","plan":"Create Reports, then add Media and Duplicates.","action":{"type":"click","x":746,"y":484,"button":"left"}}

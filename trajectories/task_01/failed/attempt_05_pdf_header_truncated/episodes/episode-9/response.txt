@@ -1,0 +1,1 @@
+{"analysis":"Name box still shows A2. I'll try triple-clicking the name box to select its contents, then type the cell reference.","plan":"Triple-click name box, type J1, press Enter to jump to J1.","action":{"type":"triple_click","x":95,"y":172}}

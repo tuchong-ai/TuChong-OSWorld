@@ -1,0 +1,3 @@
+The field shows "Triage". Click Create.
+
+{"analysis": "Name field shows Triage. Click Create.", "plan": "Click Create to make the Triage folder.", "action": {"type": "click", "x": 747, "y": 483}}

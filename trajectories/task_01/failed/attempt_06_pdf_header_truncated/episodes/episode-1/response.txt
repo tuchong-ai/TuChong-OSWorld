@@ -1,0 +1,2 @@
+{"analysis":"Still on Transactions sheet; FX Rates tab is near x=256, y=730.","plan":"Click the FX Rates tab again.","action":{"type":"click","x":256,"y":730,"button":"left"}}
+

@@ -1,0 +1,8 @@
+{
+  "analysis": "Macros are grayed out in this LibreOffice build, so manual Find & Replace is the reliable path. The document already has ID, title, summary, and likely severity filled.",
+  "plan": "Close the menu, reopen Find & Replace, and systematically replace all remaining placeholders, verifying each step.",
+  "action": {
+    "type": "keypress",
+    "keys": ["escape"]
+  }
+}

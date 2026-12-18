@@ -1,0 +1,1 @@
+{"analysis":"Name Box now in edit mode with G2 selected.","plan":"Type J2:J13 and Enter to select the range, then Ctrl+D to fill down.","action":{"type":"type","text":"J2:J13"}}

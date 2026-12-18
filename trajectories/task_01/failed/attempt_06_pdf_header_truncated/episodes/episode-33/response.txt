@@ -1,0 +1,1 @@
+{"analysis":"I mistakenly clicked at y=171 which is the row area, not the Name Box (which is at y~107). G2 cell got overwritten with 'K1'. Need to undo.","plan":"Press Escape to exit edit mode, then Ctrl+Z to restore G2's original 'USD' value.","action":{"type":"keypress","keys":["Escape"]}}

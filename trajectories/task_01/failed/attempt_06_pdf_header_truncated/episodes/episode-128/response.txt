@@ -1,0 +1,1 @@
+{"analysis":"Selected K2:K17 (4 extra rows). Fill down then clear extras K14:K17.","plan":"Ctrl+D to fill, then clear K14:K17.","action":{"type":"keypress","keys":["ctrl","d"]}}

@@ -1,0 +1,8 @@
+{
+  "analysis": "Verified in the Documents/Incident_Review folder that both Postmortem_INC-2291.docx and Postmortem_INC-2291.pdf exist. The document contains all required sections, five UTC milestones, correct severity and impact, root cause, and exactly the three agreed action items with types, owners, and due dates. No template placeholders or unagreed suggestions remain.",
+  "plan": "Task is complete; provide the final result.",
+  "action": {
+    "type": "done",
+    "result": "Completed incident INC-2291 postmortem and saved/exported both Postmortem_INC-2291.docx and Postmortem_INC-2291.pdf in Documents/Incident_Review."
+  }
+}

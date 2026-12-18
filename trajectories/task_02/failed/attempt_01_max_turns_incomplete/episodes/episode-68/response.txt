@@ -1,0 +1,10 @@
+The double-click didn't produce a visible selection. I'll use Find & Replace with careful focus control instead.
+
+{
+  "analysis": "Direct double-click on FAILED_CHECKOUTS placed cursor without selecting whole placeholder. I'll use Find & Replace but verify focus before typing.",
+  "plan": "Open Ctrl+H, set Find to FAILED_CHECKOUTS placeholder, then click once into Replace field and confirm focus via screenshot before typing.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "h"]
+  }
+}

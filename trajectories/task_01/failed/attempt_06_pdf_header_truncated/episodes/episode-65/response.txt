@@ -1,0 +1,1 @@
+{"analysis":"'After current sheet' selected. Need to set name.","plan":"Triple-click Name field, type Reconciliation, click OK.","action":{"type":"triple_click","x":699,"y":367,"button":"left"}}

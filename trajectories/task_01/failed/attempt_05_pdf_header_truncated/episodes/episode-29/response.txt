@@ -1,0 +1,3 @@
+The click hit "From file" and opened a file picker. I'll cancel it.
+
+{"action":{"type":"click","x":921,"y":489},"analysis":"File picker opened because 'From file' was selected. Cancel it and retry.","plan":"Cancel the file dialog, then redo Insert Sheet with the correct radio button."}

@@ -1,0 +1,8 @@
+{
+  "analysis": "The rename dialog is open with 'scan_contract' selected.",
+  "plan": "Type the new base name CONTRACT_BLUE_HARBOR_LLC_2025-11-01 and confirm.",
+  "action": {
+    "type": "type",
+    "text": "CONTRACT_BLUE_HARBOR_LLC_2025-11-01"
+  }
+}

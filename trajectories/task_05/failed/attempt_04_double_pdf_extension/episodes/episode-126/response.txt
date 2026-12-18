@@ -1,0 +1,3 @@
+The text "Reports" is highlighted in the field. Let me type the new name to replace it.
+
+{"analysis": "Filename field has 'Reports' highlighted/selected. Type new name.", "plan": "Type 2025-Q4-reports to replace the selection.", "action": {"type": "type", "text": "2025-Q4-reports"}}

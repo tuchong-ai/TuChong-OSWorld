@@ -1,0 +1,3 @@
+Duplicate column filled correctly for rows 2-13; rows 14-17 have extra NO values to clear.
+
+{"analysis":"Rows 14-17 have stray NO values that need clearing.","plan":"Select K14:K17 and delete contents.","action":{"type":"click","x":1017,"y":404,"button":"left"}}

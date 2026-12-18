@@ -1,0 +1,10 @@
+Rename dialog is open with the base name selected. I'll type the contract naming convention.
+
+{
+  "analysis": "Rename dialog open for scan_contract.pdf.",
+  "plan": "Type CONTRACT_BLUE_HARBOR_LLC_2025-11-01 as the base name.",
+  "action": {
+    "type": "type",
+    "text": "CONTRACT_BLUE_HARBOR_LLC_2025-11-01"
+  }
+}

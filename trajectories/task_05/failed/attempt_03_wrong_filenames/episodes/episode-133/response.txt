@@ -1,0 +1,10 @@
+The newlines weren't inserted—all content appears on one line. I'll clear the file and retype line by line using Enter keypresses.
+
+{
+  "analysis": "All text ended up on one line; newlines were not inserted by the type action.",
+  "plan": "Select all (Ctrl+A) and delete the content, then retype with explicit Return keypresses between lines.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "a"]
+  }
+}

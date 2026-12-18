@@ -1,0 +1,9 @@
+{
+  "analysis": "Replace field shows the impact text (scrolled to end).",
+  "plan": "Click Replace All to apply the estimated impact.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

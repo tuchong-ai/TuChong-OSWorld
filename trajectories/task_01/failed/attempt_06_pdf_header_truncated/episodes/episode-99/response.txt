@@ -1,0 +1,1 @@
+{"analysis":"B2 returns 0; need to verify underlying Transactions data and formula matching.","plan":"Switch to Transactions sheet using Ctrl+PageUp to inspect values.","action":{"type":"keypress","keys":["ctrl","PageUp"]}}

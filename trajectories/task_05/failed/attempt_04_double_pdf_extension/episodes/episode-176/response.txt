@@ -1,0 +1,3 @@
+Line 4 does show "movedd" (typo). First let me add the last row.
+
+{"analysis": "Cursor on line 9 (last data row). Type whiteboard_photo.png. Then fix line 4 typo 'movedd'.", "plan": "Type whiteboard_photo.png row.", "action": {"type": "type", "text": "whiteboard_photo.png,Triage/Media/whiteboard_photo.png,Media,moved"}}

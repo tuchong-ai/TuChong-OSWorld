@@ -1,0 +1,9 @@
+{
+  "analysis": "The new contract name has been typed (field scrolled to show the end of the name).",
+  "plan": "Click Rename to apply.",
+  "action": {
+    "type": "click",
+    "x": 744,
+    "y": 483
+  }
+}

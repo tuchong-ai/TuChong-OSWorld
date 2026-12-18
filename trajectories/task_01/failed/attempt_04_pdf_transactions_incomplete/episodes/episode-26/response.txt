@@ -1,0 +1,9 @@
+{
+  "analysis": "All Amount (USD) values are filled correctly. Now I need the Duplicate? formula in K2.",
+  "plan": "Select K2, enter a COUNTIFS formula checking earlier rows for same Vendor and Invoice #, then fill down to K13.",
+  "action": {
+    "type": "click",
+    "x": 1021,
+    "y": 180
+  }
+}

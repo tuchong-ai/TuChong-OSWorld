@@ -1,0 +1,10 @@
+The Replace field content appears selected. I'll type the owner name to overwrite it.
+
+{
+  "analysis": "Replace field content is selected after Ctrl+A.",
+  "plan": "Type 'Daniel Okafor' to overwrite the entire selection.",
+  "action": {
+    "type": "type",
+    "text": "Daniel Okafor"
+  }
+}

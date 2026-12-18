@@ -1,0 +1,7 @@
+Let me check the current state of the screen after the menu interactions.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="wait">
+
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

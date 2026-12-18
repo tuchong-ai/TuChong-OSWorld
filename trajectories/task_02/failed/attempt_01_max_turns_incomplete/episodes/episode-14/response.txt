@@ -1,0 +1,10 @@
+I've read all inputs. Now I'll fill the template using Find & Replace. Starting with the incident ID.
+
+{
+  "analysis": "Template shows all placeholders: title, summary, severity/impact fields, 5 timeline bullets, root cause category/explanation, and 3 action items. I'll fill them via Find & Replace.",
+  "plan": "Open Find & Replace (Ctrl+H), replace {{INCIDENT_ID}} with INC-2291.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "h"]
+  }
+}

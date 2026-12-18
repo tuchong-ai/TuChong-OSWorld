@@ -1,6 +1,6 @@
 # Task Format
 
-Every public demo task is a self-contained directory under
+Every public task is a self-contained directory under
 `harbor/tasks/<task_id>_<slug>/` that is executable in Harbor and mapped 1:1 to
 an OSWorld task JSON under `osworld/evaluation_examples/examples/<category>/`.
 
@@ -36,7 +36,7 @@ Key fields (schema version 1.4):
 | `task.name` | Dataset task name (`tuchong-ai-lab/osw-XX-...`). |
 | `task.version` | Dataset version (`3.0.0`). |
 | `task.description` | Short human-readable summary. |
-| `metadata.category` | OSWorld category (`libreoffice_calc`, `chrome`, `os`). |
+| `metadata.category` | OSWorld category (`libreoffice_calc`, `libreoffice_writer`, `chrome`, `os`). |
 | `metadata.difficulty` | Rubric-based complexity label (`L3` or `L4`); not multi-model calibrated. |
 | `metadata.related_apps` | Applications the agent is expected to use. |
 | `metadata.osworld_native_task` | Relative path of the matching OSWorld JSON. |
@@ -54,6 +54,7 @@ Key fields (schema version 1.4):
 | UUID | `osworld_uuid` in `INDEX.jsonl` equals the OSWorld JSON `id`. |
 | Environment | Both formats launch the same Docker image tag (`osw-v3-task_0X:latest`, built from `harbor/tasks/<dir>/environment/Dockerfile`). |
 | Verifier | Both run the same `harbor/tasks/<dir>/tests/verify.py` with the same `ARTIFACT_ROOT` layout. |
+| Trajectories | OSWorld JSON `trajectory` points to `trajectories/task_0X`; see [`TRAJECTORY_FORMAT.md`](TRAJECTORY_FORMAT.md). |
 | Success | `reward == 1.0` iff every fixed check passes. |
 
 `INDEX.jsonl` records instruction, environment-tree, verifier, and
@@ -86,7 +87,7 @@ residual limitations.
   before the agent session.
 - Oracle solutions (`solution/solve.sh`) are programmatic reference solutions
   used to produce the expected deliverables; they are not click-by-click GUI
-  trajectories. Real GUI behavior is separately covered by the OSWorld strict
-  adapter and PyAutoGUI shim tests.
+  trajectories. Real GUI rollouts are published separately under
+  `trajectories/` (see [`TRAJECTORY_FORMAT.md`](TRAJECTORY_FORMAT.md)).
 - Verifiers are fail-closed: missing, unreadable, or malformed artifacts
   produce `reward = 0.0`.

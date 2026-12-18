@@ -1,0 +1,8 @@
+{
+  "analysis": "The contract PDF is renamed to CONTRACT_BLUE_HARBOR_LLC_2025-11-01.pdf and is selected.",
+  "plan": "Cut it and paste into Triage/Contracts.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "x"]
+  }
+}

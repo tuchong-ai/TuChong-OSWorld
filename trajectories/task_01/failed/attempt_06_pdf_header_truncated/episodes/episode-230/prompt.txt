@@ -1,0 +1,4 @@
+Previous response had parsing errors:
+ERROR: Field 'action' must be an object
+
+Please fix these issues and provide a proper JSON response.

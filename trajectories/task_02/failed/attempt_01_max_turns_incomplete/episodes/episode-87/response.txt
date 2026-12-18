@@ -1,0 +1,11 @@
+TIME_1 is now 08:42. Continuing with TIME_2 = 08:53.
+
+{
+  "analysis": "TIME_1 replaced (1 replacement). Next: {{TIME_2}} = 08:53.",
+  "plan": "Select the Find field content, type the TIME_2 placeholder, then update the Replace field.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 249
+  }
+}

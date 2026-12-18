@@ -1,0 +1,11 @@
+Root cause done. Now the action items. Starting with ACTION_TYPE_1.
+
+{
+  "analysis": "Root cause explanation replaced. Next: action items from agreed notes only (Daniel Okafor change-freeze guard due 2025-11-14; Priya Nair webhook retry-rate alert 800/min due 2025-11-12; Lena Fischer status-page macro due 2025-11-17).",
+  "plan": "Select Find field, type {{ACTION_TYPE_1}}, set Replace to 'Prevent recurrence'.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 249
+  }
+}

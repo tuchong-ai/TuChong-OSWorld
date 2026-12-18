@@ -1,0 +1,9 @@
+{
+  "analysis": "I'm in the Desktop folder which contains triage_policy.txt. I need to create triage_report.csv here.",
+  "plan": "Open a new document in Mousepad via right-click menu (or create empty file using the file manager). I'll use the file manager's 'Create New Document' isn't standard; instead I'll open Mousepad through the File>New from a text editor. Simpler: right-click in empty space and choose New Document if available, else use the application launcher. I'll double-click triage_policy.txt to open Mousepad and use File>New to create a new document.",
+  "action": {
+    "type": "double_click",
+    "x": 232,
+    "y": 133
+  }
+}

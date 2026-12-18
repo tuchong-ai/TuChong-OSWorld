@@ -1,0 +1,8 @@
+{
+  "analysis": "I'm in the empty Media folder with both images on the clipboard.",
+  "plan": "Paste with Ctrl+V.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "v"]
+  }
+}

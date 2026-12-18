@@ -1,0 +1,1 @@
+{"analysis":"K2 is selected and K1 header is committed. Need enter formula marking YES only if the same Vendor and Invoice # occurred on an earlier Date.","plan":"Type the duplicate-detection formula in K2, then fill it through K13.","action":{"type":"type","text":"=IF(COUNTIFS($C$2:C2;C2;$E$2:E2;E2;$B$2:B2;\"<\"&B2)>0;\"YES\";\"NO\")"}}

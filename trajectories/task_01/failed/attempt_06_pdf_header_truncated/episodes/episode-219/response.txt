@@ -1,0 +1,3 @@
+Export click didn't register. Let me enable "Whole sheet export" and click Export again.
+
+{"action":{"type":"click","x":720,"y":497,"button":"left"},"analysis":"PDF Options still open. Enable Whole sheet export for complete sheets.","plan":"Check Whole sheet export, then click Export."}

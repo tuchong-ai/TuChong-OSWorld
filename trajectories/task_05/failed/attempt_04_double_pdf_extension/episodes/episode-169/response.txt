@@ -1,0 +1,1 @@
+{"analysis": "5 data rows done. Add scan_contract.pdf row.", "plan": "Press Enter, type scan_contract.pdf row.", "action": {"type": "keypress", "keys": ["Return"]}}

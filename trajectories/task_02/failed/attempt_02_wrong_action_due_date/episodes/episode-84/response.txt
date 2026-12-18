@@ -1,0 +1,8 @@
+{
+  "analysis": "The first three timeline milestones are complete. Need add customer impact reported and incident resolved milestones.",
+  "plan": "Press Return and type the customer impact milestone.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

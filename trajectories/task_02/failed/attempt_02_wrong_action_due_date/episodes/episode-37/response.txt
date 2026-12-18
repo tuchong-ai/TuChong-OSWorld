@@ -1,0 +1,8 @@
+{
+  "analysis": "The Macros submenu is open. I will navigate to Edit Macros and activate it by keyboard.",
+  "plan": "Press Down to highlight Edit Macros, then Enter.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Down", "Return"]
+  }
+}

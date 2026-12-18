@@ -1,0 +1,8 @@
+{
+  "analysis": "A4 contains Finance. Enter Sales and TOTAL next.",
+  "plan": "Press Enter, type Sales, press Enter, type TOTAL.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

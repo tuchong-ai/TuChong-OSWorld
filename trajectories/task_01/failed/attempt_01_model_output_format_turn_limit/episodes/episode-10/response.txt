@@ -1,0 +1,8 @@
+The Name Box is focused. Let me type I1 to navigate there.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="type">
+<｜｜DSML｜｜ parameter name="text" string="true">I1</｜｜DSML｜｜>
+</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

@@ -1,0 +1,1 @@
+{"analysis":"J2 is selected showing the old formula. I'll type the corrected formula with quoted sheet name.","plan":"Type corrected formula and press Enter.","action":{"type":"type","text":"=ROUND(F2*VLOOKUP(G2,$'FX Rates'.$A$2:$B$5,2,0),2)"}}

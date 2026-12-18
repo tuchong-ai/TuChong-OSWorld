@@ -1,0 +1,1 @@
+{"analysis":"A3 contains Facilities. Move to B3 for its formula.","plan":"Tab to B3, type the formula referencing A3.","action":{"type":"keypress","keys":["Tab"]}}

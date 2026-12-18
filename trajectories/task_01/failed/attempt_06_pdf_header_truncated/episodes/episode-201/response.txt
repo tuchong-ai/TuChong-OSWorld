@@ -1,0 +1,3 @@
+The chart is created and the file exited chart edit mode. Now save as Vendor_Ledger_Reviewed.xlsx.
+
+{"action":{"type":"keypress","keys":["ctrl","shift","s"]},"analysis":"Reconciliation sheet complete with table and column chart.","plan":"Ctrl+Shift+S for Save As, save as Vendor_Ledger_Reviewed.xlsx in Documents."}

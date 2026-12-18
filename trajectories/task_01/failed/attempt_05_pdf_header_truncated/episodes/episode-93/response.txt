@@ -1,0 +1,1 @@
+{"analysis":"B5 Sales formula in edit mode.","plan":"Enter to commit B5, then enter TOTAL in A6 and =SUM(B2:B5) in B6.","action":{"type":"keypress","keys":["Return"]}}

@@ -1,0 +1,8 @@
+{
+  "analysis": "The policy details are sufficient. I will close the source text windows and edit the template directly using Find & Replace.",
+  "plan": "Close policy_excerpt.txt, then raw_notes.txt, revealing the original template document.",
+  "action": {
+    "type": "keypress",
+    "keys": ["alt", "f4"]
+  }
+}

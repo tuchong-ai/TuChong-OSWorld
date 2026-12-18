@@ -1,0 +1,6 @@
+The SUMPRODUCT formula is now in K2's edit mode. Commit it with Enter.
+
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter name="keys" string="false">["Return"]</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

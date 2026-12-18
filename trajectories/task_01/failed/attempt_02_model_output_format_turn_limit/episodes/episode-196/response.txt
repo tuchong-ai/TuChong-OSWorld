@@ -1,0 +1,6 @@
+K12 is selected; K11 still shows NO (my YES didn't commit). I'll set K12 to YES first, then return to K11.
+
+<｜｜DSML｜｜invoke name="type">
+<｜｜DSML｜｜parameter name="text">YES</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+<｜｜DSML｜｜calls>

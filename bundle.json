@@ -1,34 +1,122 @@
 {
   "schema_version": 1,
-  "name": "Tuchong-OSWorld v3.0.0 Public Demo",
+  "name": "Tuchong-OSWorld v3.1.0 Public Release",
   "dataset": "tuchong-ai-lab/tuchong-osworld-demo-v3",
-  "version": "3.0.0",
-  "release_tag": "v3.0.0",
-  "created_at": "2026-12-18T02:15:43Z",
-  "description": "Public demo subset of Tuchong-OSWorld 3.0.0: three independently runnable, verifier-checked OSWorld-compatible GUI tasks, each provided in a guarded Harbor-native package and an OSWorld task JSON, with a strict/compat adapter.",
-  "task_count": 3,
+  "version": "3.1.0",
+  "task_version": "3.0.0",
+  "release_tag": "v3.1.0",
+  "created_at": "2026-12-18T08:29:54Z",
+  "description": "Public release of Tuchong-OSWorld 3.0.0: all five independently runnable, verifier-checked OSWorld-compatible GUI tasks, each provided in a guarded Harbor-native package and an OSWorld task JSON, with a strict/compat adapter and a real-model trajectory dataset containing success and curated model-failure rollouts.",
+  "task_count": 5,
   "selected_task_ids": [
     "task_01",
+    "task_02",
     "task_03",
+    "task_04",
     "task_05"
   ],
   "categories": [
     "chrome",
     "libreoffice_calc",
+    "libreoffice_writer",
     "os"
   ],
   "category_counts": {
-    "chrome": 1,
+    "chrome": 2,
     "libreoffice_calc": 1,
+    "libreoffice_writer": 1,
     "os": 1
   },
   "difficulty_counts": {
-    "L3": 2,
-    "L4": 1
+    "L3": 3,
+    "L4": 2
   },
-  "total_verifier_checks": 156,
-  "total_verifier_goal_checks": 129,
-  "estimated_actions_total": 240,
+  "total_verifier_checks": 252,
+  "total_verifier_goal_checks": 214,
+  "estimated_actions_total": 380,
+  "trajectories": {
+    "path": "trajectories/",
+    "manifest": "trajectories/MANIFEST.json",
+    "readme": "trajectories/README.md",
+    "format_doc": "docs/TRAJECTORY_FORMAT.md",
+    "task_summary": {
+      "task_01": {
+        "trajectory_dir": "task_01",
+        "success_trajectories": 0,
+        "failure_trajectories": 6,
+        "total_trajectories": 6,
+        "success_paths": [],
+        "failure_paths": [
+          "task_01/failed/attempt_01_model_output_format_turn_limit",
+          "task_01/failed/attempt_02_model_output_format_turn_limit",
+          "task_01/failed/attempt_03_pdf_header_truncated",
+          "task_01/failed/attempt_04_pdf_transactions_incomplete",
+          "task_01/failed/attempt_05_pdf_header_truncated",
+          "task_01/failed/attempt_06_pdf_header_truncated"
+        ]
+      },
+      "task_02": {
+        "trajectory_dir": "task_02",
+        "success_trajectories": 0,
+        "failure_trajectories": 3,
+        "total_trajectories": 3,
+        "success_paths": [],
+        "failure_paths": [
+          "task_02/failed/attempt_01_max_turns_incomplete",
+          "task_02/failed/attempt_02_wrong_action_due_date",
+          "task_02/failed/attempt_03_timeline_format"
+        ]
+      },
+      "task_03": {
+        "trajectory_dir": "task_03",
+        "success_trajectories": 1,
+        "failure_trajectories": 0,
+        "total_trajectories": 1,
+        "success_paths": [
+          "task_03/success"
+        ],
+        "failure_paths": []
+      },
+      "task_04": {
+        "trajectory_dir": "task_04",
+        "success_trajectories": 1,
+        "failure_trajectories": 0,
+        "total_trajectories": 1,
+        "success_paths": [
+          "task_04/success"
+        ],
+        "failure_paths": []
+      },
+      "task_05": {
+        "trajectory_dir": "task_05",
+        "success_trajectories": 1,
+        "failure_trajectories": 4,
+        "total_trajectories": 5,
+        "success_paths": [
+          "task_05/success"
+        ],
+        "failure_paths": [
+          "task_05/failed/attempt_01_wrong_filenames",
+          "task_05/failed/attempt_02_wrong_filenames",
+          "task_05/failed/attempt_03_wrong_filenames",
+          "task_05/failed/attempt_04_double_pdf_extension"
+        ]
+      }
+    },
+    "success_trajectories": 3,
+    "failure_trajectories": 13,
+    "total_trajectories": 16,
+    "screenshots": 2232,
+    "failure_subtypes": {
+      "incomplete_within_turn_limit": 1,
+      "model_output_format": 2,
+      "pdf_content_incomplete": 1,
+      "pdf_formatting": 3,
+      "wrong_document_content": 1,
+      "wrong_document_format": 1,
+      "wrong_filename_or_extension": 4
+    }
+  },
   "formats": {
     "harbor": {
       "path": "harbor/",
@@ -43,39 +131,28 @@
   "architecture": "linux/arm64",
   "base_image": "osworld-v3-base:1.0.0",
   "image_archive": {
-    "path": "images/TuChong-OSWorld-v3.0.0-demo-images-arm64.tar.zst",
-    "sha256": "d0a61891e73a39938647ce1e487c920b0142094285faf5a3d463c3c56f37ae5b",
-    "size_bytes": 422385845,
+    "path": "images/TuChong-OSWorld-v3.1.0-images-arm64.tar.zst",
+    "sha256": "442ce7e8fd33c02b4b1eb23a396255d7464dec41728ba2d468e526434da95a20",
+    "size_bytes": 815041051,
     "platform": "linux/arm64",
-    "image_count": 4,
+    "image_count": 6,
     "images": [
       "osworld-v3-base:1.0.0",
       "osw-v3-task_01:latest",
+      "osw-v3-task_02:latest",
       "osw-v3-task_03:latest",
+      "osw-v3-task_04:latest",
       "osw-v3-task_05:latest"
     ],
     "format": "zstd-compressed docker save tar"
   },
   "release_assets": {
-    "images/TuChong-OSWorld-v3.0.0-demo-images-arm64.tar.zst": "d0a61891e73a39938647ce1e487c920b0142094285faf5a3d463c3c56f37ae5b"
+    "images/TuChong-OSWorld-v3.1.0-images-arm64.tar.zst": "442ce7e8fd33c02b4b1eb23a396255d7464dec41728ba2d468e526434da95a20"
   },
   "upstream_osworld_commit": "824274da89357f35f0be3d2dcb5c1f568c0ebf80",
   "harbor_version_tested": "0.27.0",
   "python_min": "3.11",
-  "license": "Tuchong-OSWorld Demo Dataset License",
+  "license": "Tuchong-OSWorld 3.0 Public Demo Dataset License",
   "license_path": "LICENSE",
-  "full_benchmark": {
-    "availability": "commercial license",
-    "includes_public_demo": true,
-    "additional_tasks": "The full Tuchong-OSWorld 3.0 benchmark contains additional tasks and application scenarios not included in this public repository.",
-    "contact": "zhangjinpeng@mail.tuchong.com"
-  },
-  "selection_criteria": {
-    "description": "Selected from the acceptance-verified Tuchong-OSWorld 3.0 final release, not by directory order: distinct application families (spreadsheet, browser-based ERP, desktop file manager), multi-step GUI workflows, deterministic verifiers, complete environments, and reproducible Oracle/NOP results.",
-    "selected_task_ids": [
-      "task_01",
-      "task_03",
-      "task_05"
-    ]
-  }
+  "contact": "zhangjinpeng@mail.tuchong.com"
 }

@@ -1,0 +1,7 @@
+I'm in edit mode in J1 typing "Amount (USD)". Let me confirm with Enter and move to J2.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter="keys" string="false">["Return"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

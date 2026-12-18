@@ -1,0 +1,8 @@
+{
+  "analysis": "Find field has ROOT_CAUSE_EXPLANATION placeholder selected. I will replace it with the ACTION_TYPE_1 placeholder.",
+  "plan": "Type {{ACTION_TYPE_1}} into the selected Find field.",
+  "action": {
+    "type": "type",
+    "text": "{{ACTION_TYPE_1}}"
+  }
+}

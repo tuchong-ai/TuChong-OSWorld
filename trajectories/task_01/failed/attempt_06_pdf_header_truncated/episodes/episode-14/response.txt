@@ -1,0 +1,1 @@
+{"analysis":"J2 formula evaluated to 1200; cursor moved to J3. I'll select J2:J13 and fill down.","plan":"Use Name Box to select J2:J13, then Ctrl+D to fill the formula down.","action":{"type":"click","x":78,"y":171,"button":"left"}}

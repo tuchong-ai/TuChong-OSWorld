@@ -1,0 +1,1 @@
+{"analysis": "Need to verify current cell position through the Name Box.", "plan": "Zoom into the Name Box region to read the current cell reference.", "action": {"type": "zoom", "zoom_region": [0, 155, 320, 200]}}

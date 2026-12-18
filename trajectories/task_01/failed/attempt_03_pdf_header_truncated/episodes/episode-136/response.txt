@@ -1,0 +1,1 @@
+{"analysis":"Chart is no longer in edit mode and the Reconciliation sheet is active. Need save current changes, then export the full workbook as PDF.","plan":"Press Ctrl+S, handle any Excel-format confirmation, then use File > Export as PDF.","action":{"type":"keypress","keys":["ctrl","s"]}}

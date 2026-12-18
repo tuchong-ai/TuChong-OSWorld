@@ -1,0 +1,8 @@
+The whole sheet appears selected (status bar shows all rows/columns). Let me click an empty cell to reset to a single cell.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">84</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter name="y" string="false">512</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

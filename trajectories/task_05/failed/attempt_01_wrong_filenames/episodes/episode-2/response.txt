@@ -1,0 +1,9 @@
+{
+  "analysis": "a_invoice_scan.pdf is an invoice from NORTHWIND PAPER dated 2025-10-04. It belongs in Invoices and will need renaming to INVOICE_NORTHWIND_PAPER_2025-10-04.pdf unless it is a duplicate.",
+  "plan": "Close the PDF viewer and inspect invoice_draft.pdf.",
+  "action": {
+    "type": "click",
+    "x": 789,
+    "y": 775
+  }
+}

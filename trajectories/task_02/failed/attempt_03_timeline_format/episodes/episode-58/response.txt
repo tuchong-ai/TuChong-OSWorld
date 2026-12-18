@@ -1,0 +1,8 @@
+{
+  "analysis": "INC-2291 and the short title are now filled in. The template still has many placeholders for summary, severity, timeline, root cause, and action items.",
+  "plan": "Open Find & Replace once and use it repeatedly for each remaining placeholder.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "h"]
+  }
+}

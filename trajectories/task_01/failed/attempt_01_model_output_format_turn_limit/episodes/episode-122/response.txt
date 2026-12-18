@@ -1,0 +1,3 @@
+Let me verify keyboard navigation works. I'll press the Right arrow once and check the cursor position.
+
+{"analysis": "Mouse clicks appear not to register (clicks on tabs/cells/menus had no effect, while keyboard Ctrl+PageDown worked). I'll rely on keyboard navigation. Currently A1 is selected. Testing arrow navigation.", "plan": "Press Right arrow once, then verify Name Box shows B1.", "action": {"type": "keypress", "keys": ["Right"]}}

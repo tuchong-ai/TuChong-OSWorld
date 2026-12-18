@@ -1,0 +1,1 @@
+{"analysis":"K2 is the active cell with the Duplicate? formula. I need to extend selection to K13 to fill down.","plan":"Shift-click K13 to select K2:K13, then press Ctrl+D to fill down.","action":{"type":"click","x":1038,"y":392,"modifier":"shift"}}

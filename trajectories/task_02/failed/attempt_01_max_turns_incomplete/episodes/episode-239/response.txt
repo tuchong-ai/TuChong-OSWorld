@@ -1,0 +1,10 @@
+The Replace field is empty. Typing the due date.
+
+{
+  "analysis": "Replace field is clear for DUE_DATE_2.",
+  "plan": "Type 2025-11-12, then click Replace All.",
+  "action": {
+    "type": "type",
+    "text": "2025-11-12"
+  }
+}

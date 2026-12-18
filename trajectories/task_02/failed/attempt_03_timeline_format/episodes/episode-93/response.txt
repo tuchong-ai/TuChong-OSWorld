@@ -1,0 +1,8 @@
+{
+  "analysis": "Most key fields are filled, but many placeholders remain. I will use Find & Replace one placeholder at a time, starting with {{DURATION}}.",
+  "plan": "Open Find & Replace, set Find to {{DURATION}}, set Replace to 28 minutes, and replace all.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "h"]
+  }
+}

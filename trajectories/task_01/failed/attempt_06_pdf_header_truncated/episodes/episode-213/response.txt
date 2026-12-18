@@ -1,0 +1,3 @@
+The menu is open but clicks aren't triggering the item. Let me use the keyboard to navigate to Export as PDF.
+
+{"action":{"type":"keypress","keys":["Down"]},"analysis":"File menu open. Clicks on Export as PDF not registering.","plan":"Arrow down to Export as PDF then Enter."}

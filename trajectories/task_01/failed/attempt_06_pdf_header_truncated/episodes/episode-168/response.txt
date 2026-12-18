@@ -1,0 +1,3 @@
+A3 selected. Enter Facilities.
+
+{"action":{"type":"type","text":"Facilities"},"analysis":"A3 selected.","plan":"Fill Facilities, Finance, Sales downward."}

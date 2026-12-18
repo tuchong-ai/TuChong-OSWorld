@@ -1,0 +1,8 @@
+{
+  "analysis": "The template is clean again. I will fill each placeholder using Find & Replace, starting with the incident ID.",
+  "plan": "Open Find & Replace with Ctrl+H, then enter the first placeholder and its replacement.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "h"]
+  }
+}

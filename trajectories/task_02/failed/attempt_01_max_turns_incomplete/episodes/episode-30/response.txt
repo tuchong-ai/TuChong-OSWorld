@@ -1,0 +1,12 @@
+The title now shows correctly. But word count suggests possible stray text from earlier typing. Let me scroll through the document to check.
+
+{
+  "analysis": "Title shows 'Incident Postmortem: INC-2291 - Checkout API Outage'. I need to verify no stray text was inserted and continue filling placeholders.",
+  "plan": "Scroll down to inspect the rest of the document for anomalies.",
+  "action": {
+    "type": "scroll",
+    "x": 640,
+    "y": 600,
+    "scroll_y": 400
+  }
+}

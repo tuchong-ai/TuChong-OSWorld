@@ -1,0 +1,1 @@
+{"analysis": "The Name Box shows 'I1'. Pressing Enter should navigate to cell I1.", "plan": "Press Enter to navigate to I1, then type the header Amount (USD).", "action": {"type": "keypress", "keys": ["Return"]}}

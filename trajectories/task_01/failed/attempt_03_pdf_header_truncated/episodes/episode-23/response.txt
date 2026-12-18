@@ -1,0 +1,1 @@
+{"analysis":"J1 is selected. Need enter the new Amount (USD) header here, then Duplicate? in K1.","plan":"Type Amount (USD) into J1.","action":{"type":"type","text":"Amount (USD)"}}

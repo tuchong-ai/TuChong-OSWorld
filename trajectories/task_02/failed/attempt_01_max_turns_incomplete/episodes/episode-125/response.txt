@@ -1,0 +1,10 @@
+The Replace field text is selected. Typing 'Daniel Okafor'.
+
+{
+  "analysis": "Replace field EVENT_2 text is selected.",
+  "plan": "Type 'Daniel Okafor' then click Replace All.",
+  "action": {
+    "type": "type",
+    "text": "Daniel Okafor"
+  }
+}

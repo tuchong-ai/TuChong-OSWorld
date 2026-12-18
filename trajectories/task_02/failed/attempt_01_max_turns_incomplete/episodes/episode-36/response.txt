@@ -1,0 +1,10 @@
+Find field text is selected. Now I'll type the placeholder to replace it.
+
+{
+  "analysis": "Find field contains the mistaken summary text, now fully selected.",
+  "plan": "Type {{EXECUTIVE_SUMMARY}} to restore the Find placeholder.",
+  "action": {
+    "type": "type",
+    "text": "{{EXECUTIVE_SUMMARY}}"
+  }
+}

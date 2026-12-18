@@ -1,0 +1,1 @@
+{"analysis":"The FX Rates tab is at the bottom of the window. My earlier click didn't switch tabs; the screen still shows the Transactions sheet.","plan":"Click the FX Rates sheet tab to view the exchange rates.","action":{"type":"click","x":251,"y":661}}

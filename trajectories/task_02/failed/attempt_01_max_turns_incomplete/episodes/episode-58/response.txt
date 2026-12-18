@@ -1,0 +1,10 @@
+The document structure is correct so far. Let me reopen Find & Replace and continue with Duration.
+
+{
+  "analysis": "Dialog closed. Document shows Exec Summary and Severity filled; Duration placeholder remains selected. Reopen Find & Replace to continue.",
+  "plan": "Press Ctrl+H to reopen the dialog and replace {{DURATION}}.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "h"]
+  }
+}

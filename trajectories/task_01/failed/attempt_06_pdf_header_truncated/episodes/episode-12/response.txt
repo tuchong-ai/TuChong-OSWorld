@@ -1,0 +1,1 @@
+{"analysis":"J2 selected; ready to enter the conversion formula.","plan":"Type ROUND/VLOOKUP formula in J2 converting via FX Rates and rounding to 2 decimals.","action":{"type":"type","text":"=ROUND(F2*VLOOKUP(G2,'FX Rates'.$A$2:$B$5,2,0),2)"}}

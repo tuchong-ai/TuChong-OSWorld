@@ -1,0 +1,8 @@
+{
+  "analysis": "The clean report contains all required sections except the remaining two action items. The cursor is on a blank line after the first action item.",
+  "plan": "Add the Detect earlier action and the Improve response action, then save the DOCX and export the PDF.",
+  "action": {
+    "type": "type",
+    "text": "Detect earlier - Add a webhook retry-rate alert at 800/min - Owner: Priya Nair - Due: 2025-11-12"
+  }
+}

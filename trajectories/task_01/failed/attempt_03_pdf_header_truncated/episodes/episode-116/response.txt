@@ -1,0 +1,1 @@
+{"analysis":"Reconciliation department totals are filled; B6 is the remaining TOTAL cell.","plan":"Go to B6 via the Name Box, enter the SUM formula, then create the column chart.","action":{"type":"keypress","keys":["ctrl","a"]}}

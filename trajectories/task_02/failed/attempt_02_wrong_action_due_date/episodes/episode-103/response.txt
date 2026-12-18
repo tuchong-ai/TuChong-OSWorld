@@ -1,0 +1,8 @@
+{
+  "analysis": "All required postmortem content is now entered, including the three agreed action items. The document must be saved to the exact DOCX path and exported as PDF.",
+  "plan": "Use Save As to store the document as Postmortem_INC-2291.docx in Documents/Incident_Review.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "shift", "s"]
+  }
+}

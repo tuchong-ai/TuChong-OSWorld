@@ -1,0 +1,1 @@
+{"analysis":"Current selection moved to B4, not B2. Use the Name Box for a reliable range selection.","plan":"Focus Name Box, select all, type B2:B5, press Enter, then Ctrl+D.","action":{"type":"click","x":94,"y":121,"button":"left"}}

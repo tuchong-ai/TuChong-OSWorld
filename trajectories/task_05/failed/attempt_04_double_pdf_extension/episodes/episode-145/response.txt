@@ -1,0 +1,3 @@
+Path shows Inbox. Press Enter to verify it's empty.
+
+{"analysis": "Inbox path typed. Press Enter.", "plan": "Press Enter to view Inbox.", "action": {"type": "keypress", "keys": ["Return"]}}

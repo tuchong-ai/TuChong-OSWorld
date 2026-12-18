@@ -1,0 +1,8 @@
+{
+  "analysis": "Autocomplete appended the old EVENT_5 text as a selected remainder after 'Priya Nair'.",
+  "plan": "Press Delete to remove the selected remainder, leaving 'Priya Nair', then Replace All.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Delete"]
+  }
+}

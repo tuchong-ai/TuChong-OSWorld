@@ -1,0 +1,1 @@
+{"analysis":"FX Rates read: CAD 0.75, EUR 1.10, GBP 1.25, USD 1.00. Need return to Transactions and add J/K columns.","plan":"Switch back to Transactions, then use the Name Box to enter headers and formulas.","action":{"type":"keypress","keys":["ctrl","pageup"]}}

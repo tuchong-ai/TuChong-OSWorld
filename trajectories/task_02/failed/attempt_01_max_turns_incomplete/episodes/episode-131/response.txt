@@ -1,0 +1,10 @@
+The autocomplete appended the old text as a selected suggestion. Pressing Delete will remove the selected completion part.
+
+{
+  "analysis": "Replace field shows 'Daniel Okafor ' followed by an autocomplete-selected remainder of old text.",
+  "plan": "Press Delete to remove the selected autocomplete remainder, leaving 'Daniel Okafor'.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Delete"]
+  }
+}

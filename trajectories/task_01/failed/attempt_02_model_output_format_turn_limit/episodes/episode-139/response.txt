@@ -1,0 +1,7 @@
+K4 committed as YES. Now set K6 to YES (duplicate of row 3 HC-8841).
+
+<｜｜DSML｜｜invoke name="click">
+<｜｜DSML｜｜parameter name="x" string="false">1038</｜｜DSML｜｜parameter>
+<｜｜DSML｜｜parameter name="y" string="false">261</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+</｜｜DSML｜｜calls>

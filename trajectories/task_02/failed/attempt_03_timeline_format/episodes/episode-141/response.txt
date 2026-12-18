@@ -1,0 +1,8 @@
+{
+  "analysis": "The new report contains title, summary, severity/impact, and the first timeline milestone. The cursor is at the end of that milestone.",
+  "plan": "Add the remaining four timeline milestones one paragraph at a time, then add Root Cause and Action Items.",
+  "action": {
+    "type": "keypress",
+    "keys": ["enter"]
+  }
+}

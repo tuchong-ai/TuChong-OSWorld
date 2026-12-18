@@ -1,0 +1,1 @@
+{"analysis":"Workbook is saved or saving in xlsx. Next need export the entire reviewed workbook to Documents/Vendor_Ledger_Reviewed.pdf.","plan":"Open the File menu and choose Export As > Export as PDF.","action":{"type":"keypress","keys":["alt","f"]}}

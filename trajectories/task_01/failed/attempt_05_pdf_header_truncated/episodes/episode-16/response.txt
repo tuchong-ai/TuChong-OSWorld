@@ -1,0 +1,1 @@
+{"analysis":"K2 has the duplicate formula in edit mode, but the AutoCorrect capitalized COUNTIFS to COUNTIFs? The screen shows =IF(COUNTIFS($C$2:C1,C2,$E$2:E1,E2)>0,\"YES\",\"NO\") which is valid. Need to confirm and verify J2 value (1200).","plan":"Press Enter to confirm K2, then select J2:K13 and fill down.","action":{"type":"keypress","keys":["Return"]}}

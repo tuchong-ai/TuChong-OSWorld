@@ -1,0 +1,10 @@
+Find field text is selected. Typing the TIME_3 placeholder.
+
+{
+  "analysis": "Find field {{TIME_2}} is selected.",
+  "plan": "Type {{TIME_3}} to replace the Find selection.",
+  "action": {
+    "type": "type",
+    "text": "{{TIME_3}}"
+  }
+}

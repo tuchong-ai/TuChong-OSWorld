@@ -1,0 +1,1 @@
+{"analysis":"The Inbox path is entered in the location bar while the Reports folder is still displayed.","plan":"Open the Inbox, then select both remaining image files.","action":{"type":"keypress","keys":["Return"]}}

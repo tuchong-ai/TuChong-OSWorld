@@ -1,0 +1,8 @@
+{
+  "analysis": "The final document is saved as Postmortem_INC-2291.docx and appears complete. Before finishing, I will verify that both the DOCX and PDF exist in the Incident_Review folder.",
+  "plan": "Open the file picker to inspect the folder contents, then close it and report completion.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "o"]
+  }
+}

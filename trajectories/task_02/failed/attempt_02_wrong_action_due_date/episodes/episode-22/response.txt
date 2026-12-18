@@ -1,0 +1,8 @@
+{
+  "analysis": "The entered text did not preserve line breaks and inherited large title/list formatting. I need to restore or rebuild the document with proper formatting. A terminal/python-docx approach is the most reliable.",
+  "plan": "Attempt to launch a terminal with Ctrl+Alt+T from the current Writer window.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "alt", "t"]
+  }
+}

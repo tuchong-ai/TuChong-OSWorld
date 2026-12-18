@@ -1,0 +1,8 @@
+{
+  "analysis": "The Macros entry is highlighted but its submenu is not visibly open.",
+  "plan": "Press Right to open the submenu, then Down once to select Edit Macros and press Enter.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Right", "Down", "Return"]
+  }
+}

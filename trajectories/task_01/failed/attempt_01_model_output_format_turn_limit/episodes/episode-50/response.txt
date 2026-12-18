@@ -1,0 +1,8 @@
+Let me click directly on the Macros menu item to expand its submenu.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">382</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter name="y" string="false">377</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

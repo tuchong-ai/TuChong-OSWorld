@@ -1,0 +1,8 @@
+{
+  "analysis": "Contracts, Invoices, and Reports folders exist in Triage. Need Media and Duplicates.",
+  "plan": "Create Media folder next.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "shift", "n"]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "analysis": "The clean report is complete except for the third agreed action item. The cursor is on a blank line after the second action, ready to enter the final action.",
+  "plan": "Type the Improve response action item, then save the document as the specified DOCX and export the PDF.",
+  "action": {
+    "type": "type",
+    "text": "Improve response - Update the customer status-page macro for checkout outages - Owner: Lena Fischer - Due: 2025-11-17"
+  }
+}

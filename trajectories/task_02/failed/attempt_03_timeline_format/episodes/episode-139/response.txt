@@ -1,0 +1,8 @@
+{
+  "analysis": "The timeline heading is entered. The cursor is at the end of it.",
+  "plan": "Insert a paragraph break and enter the first of the five required UTC milestones.",
+  "action": {
+    "type": "keypress",
+    "keys": ["enter"]
+  }
+}

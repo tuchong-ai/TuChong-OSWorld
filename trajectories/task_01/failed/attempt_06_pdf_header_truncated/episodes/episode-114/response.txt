@@ -1,0 +1,1 @@
+{"analysis":"Formula entered; confirm to see count.","plan":"Press Return to evaluate COUNTIF.","action":{"type":"keypress","keys":["Return"]}}

@@ -1,0 +1,6 @@
+The dialog persists. I'll press Escape to close it.
+
+<|DSML|invoke name="keypress">
+<|DSML|parameter name="keys">["Escape"]</|DSML|parameter>
+</|DSML|invoke>
+</|DSML|calls>

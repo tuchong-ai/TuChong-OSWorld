@@ -1,0 +1,8 @@
+{
+  "analysis": "Severity and impact section is complete and the cursor is on a new paragraph.",
+  "plan": "Add the Timeline heading and then each of the five milestones on separate lines.",
+  "action": {
+    "type": "type",
+    "text": "3. Timeline (UTC)"
+  }
+}

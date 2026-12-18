@@ -1,0 +1,8 @@
+{
+  "analysis": "K1 is in edit mode with Duplicate? text. Commit it and start entering row 2 formulas.",
+  "plan": "Press Enter to commit K1. Then move left to J2 and type the conversion formula.",
+  "action": {
+    "type": "keypress",
+    "keys": ["enter"]
+  }
+}

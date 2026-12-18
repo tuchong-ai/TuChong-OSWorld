@@ -1,0 +1,11 @@
+ACTION_OWNER_1 done. Now DUE_DATE_1 = 2025-11-14.
+
+{
+  "analysis": "First action owner set. Next placeholder: {{DUE_DATE_1}} = 2025-11-14.",
+  "plan": "Select Find field, type the DUE_DATE_1 placeholder, then set Replace to 2025-11-14.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 249
+  }
+}

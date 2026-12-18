@@ -1,0 +1,6 @@
+Range K2:K13 is selected with the SUMPRODUCT formula in K2. Fill down now.
+
+<｜｜DSML｜｜invoke>
+<｜｜DSML｜｜parameter name="keys">["ctrl", "d"]</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+</｜｜DSML｜｜calls>

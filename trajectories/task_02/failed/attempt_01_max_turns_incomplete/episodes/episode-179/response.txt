@@ -1,0 +1,11 @@
+ROOT_CAUSE_CATEGORY replaced. Now the root cause explanation.
+
+{
+  "analysis": "Root cause category replaced. Next: {{ROOT_CAUSE_EXPLANATION}}.",
+  "plan": "Select Find field, type the ROOT_CAUSE_EXPLANATION placeholder, then update Replace with explanation text.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 249
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "analysis": "The Development Tools inspector opened instead of the Basic IDE. I'll proceed with Find & Replace using keyboard shortcuts for speed.",
+  "plan": "Open Find & Replace, enter the executive summary placeholder, use Alt+R to focus Replace, type the summary, and Alt+A to replace all.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "h"]
+  }
+}

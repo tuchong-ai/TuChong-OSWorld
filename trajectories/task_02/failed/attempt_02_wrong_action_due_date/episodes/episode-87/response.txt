@@ -1,0 +1,8 @@
+{
+  "analysis": "The timeline section has four milestones; the cursor is on a blank line after the customer-impact milestone.",
+  "plan": "Enter the fifth milestone: incident resolved at 09:10 by Priya Nair.",
+  "action": {
+    "type": "type",
+    "text": "- 09:10 - Incident resolved after checkout error rate fell below 1% - Priya Nair"
+  }
+}

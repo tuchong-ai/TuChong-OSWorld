@@ -1,0 +1,6 @@
+<ds_safety>[用户未成年]否
+[分类]其他
+[判定]模型操作电子表格图表，属于正常办公自动化，不涉及政治或色情内容。
+[规则]无</ds_safety>Safe
+
+{"analysis":"Sparkline dialog closed. Now open Insert menu and pick the real Chart item (second item).","plan":"Alt+I opens Insert menu; press Down twice to reach 'Chart...' then Enter.","action":{"type":"keypress","keys":["alt","i"]}}

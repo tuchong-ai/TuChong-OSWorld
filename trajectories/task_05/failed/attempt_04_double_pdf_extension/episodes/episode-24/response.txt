@@ -1,0 +1,3 @@
+The text appended to the existing path. I need to clear the field first. Let me select all and retype.
+
+{"analysis": "The path field concatenated my text. Need to clear with Ctrl+A first.", "plan": "Select all in the location bar, then type the correct path.", "action": {"type": "keypress", "keys": ["ctrl", "a"]}}

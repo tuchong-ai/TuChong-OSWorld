@@ -1,0 +1,8 @@
+{
+  "analysis": "Replace field contains the action 2 text, which is selected.",
+  "plan": "Press Delete to clear the Replace field, then type Priya Nair.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Delete"]
+  }
+}

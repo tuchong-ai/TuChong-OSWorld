@@ -1,0 +1,3 @@
+The whole-sheet selection issue is tricky to manage manually. The most robust way to do all of this (adding columns with conversions, duplicate detection, Reconciliation sheet, chart, save, and PDF export) is via a LibreOffice Basic macro. Let me open the Tools menu.
+
+{"analysis": "Manually building columns, computing duplicates, creating a reconciliation sheet with chart, and exporting to PDF by hand is error-prone. A Basic macro is far more reliable. Data noted: 9 columns A-I (Tx ID, Date, Vendor, Department, Invoice#, Amount, Currency, Payment Status, Notes), 12 rows (2-13). FX: CAD=0.75, EUR=1.10, GBP=1.25, USD=1.00.", "plan": "Open Tools menu to access Macros > Basic Macros / Basic IDE.", "action": {"type": "click", "x": 265, "y": 43}}

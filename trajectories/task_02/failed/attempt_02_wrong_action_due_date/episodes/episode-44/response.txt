@@ -1,0 +1,8 @@
+{
+  "analysis": "The cursor appears just after the stray 'tm' at the start of the title line.",
+  "plan": "Press Home to move to the beginning of the paragraph, then Delete twice to remove the stray characters.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Home", "Delete", "Delete"]
+  }
+}

@@ -1,0 +1,3 @@
+Formula entered. Confirm and check the result.
+
+{"analysis":"SUMIFS formula entered with straight quotes; K column now populated.","plan":"Press Return, verify B2 result matches expected Engineering non-dup Paid/Approved.","action":{"type":"keypress","keys":["Return"]}}

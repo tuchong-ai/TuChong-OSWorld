@@ -1,0 +1,3 @@
+The dialog closed. Retrying Insert Sheet.
+
+{"action":{"type":"keypress","keys":["alt","s"]},"analysis":"File dialog closed; back on Transactions. Retrying insert sheet via keyboard menu.","plan":"Alt+S opens Sheet menu; then I'll choose Insert Sheet."}

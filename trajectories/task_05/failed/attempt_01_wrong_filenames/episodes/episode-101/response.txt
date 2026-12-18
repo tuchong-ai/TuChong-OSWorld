@@ -1,0 +1,8 @@
+{
+  "analysis": "Both image files are selected.",
+  "plan": "Cut them, navigate to Triage/Media, and paste.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "x"]
+  }
+}

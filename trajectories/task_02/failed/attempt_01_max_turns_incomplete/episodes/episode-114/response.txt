@@ -1,0 +1,11 @@
+Find = OWNER_1. Updating Replace field to the owner name.
+
+{
+  "analysis": "Find = {{OWNER_1}}, Replace = old EVENT_1 text.",
+  "plan": "Triple-click Replace field to select its content.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 320
+  }
+}

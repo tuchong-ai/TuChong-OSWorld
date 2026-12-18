@@ -1,0 +1,430 @@
+{
+  "reward": 0.0,
+  "checks_passed": 0,
+  "checks_total": 70,
+  "partial_score": 0.0,
+  "goal_checks_passed": 0,
+  "goal_checks_total": 70,
+  "checks": [
+    {
+      "name": "final_docx_valid",
+      "passed": false,
+      "detail": "missing /home/oai/Documents/Incident_Review/Postmortem_INC-2291.docx",
+      "weight": 1
+    },
+    {
+      "name": "title_present",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "short_title_descriptive",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "no_placeholders",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "headings_in_order",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "heading_1",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "heading_2",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "heading_3",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "heading_4",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "heading_5",
+      "passed": false,
+      "detail": "not evaluated (missing artifact or section)",
+      "weight": 1
+    },
+    {
+      "name": "summary_nonempty",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "summary_mentions_checkout",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "summary_mentions_config",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "summary_mentions_resolution",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "severity_1",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "duration_28_minutes",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "failed_checkouts_1840",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "estimated_impact_46000_eur",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "timeline_five_events",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "timeline_row_1",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "timeline_row_2",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "timeline_row_3",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "timeline_row_4",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "timeline_row_5",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "timeline_chronological",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "root_cause_category_configuration_change",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "root_cause_affirmative",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "root_cause_mentions_retry_timeout_ms",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "root_cause_mentions_value_50",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "root_cause_mentions_cfg_4417",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "actions_exactly_three",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "action_prevent_recurrence_once",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "action_prevent_recurrence_details",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "action_detect_earlier_once",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "action_detect_earlier_details",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "action_improve_response_once",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "action_improve_response_details",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "unagreed_suggestion_excluded",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "docx_no_contradictions",
+      "passed": false,
+      "detail": "DOCX missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "final_pdf_valid",
+      "passed": false,
+      "detail": "missing /home/oai/Documents/Incident_Review/Postmortem_INC-2291.pdf",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_incident_id",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_short_title",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_root_cause_category",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_action_types",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "pdf_action_types_once",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_duration",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_failed_count",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_impact",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_severity",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_timeline_times",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "pdf_timeline_five_events",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "pdf_timeline_row_1",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "pdf_timeline_row_2",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "pdf_timeline_row_3",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "pdf_timeline_row_4",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "pdf_timeline_row_5",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "pdf_timeline_chronological",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_participants",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_root_cause_details",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_action_due_dates",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "pdf_actions_match",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "pdf_has_summary_facts",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "pdf_no_placeholders",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "pdf_no_contradictions",
+      "passed": false,
+      "detail": "PDF missing or invalid",
+      "weight": 1
+    },
+    {
+      "name": "docx_pdf_parity_title",
+      "passed": false,
+      "detail": "docx='' pdf=''",
+      "weight": 1
+    },
+    {
+      "name": "docx_pdf_parity_summary",
+      "passed": false,
+      "detail": "docx_len=0 pdf_len=0",
+      "weight": 1
+    },
+    {
+      "name": "docx_pdf_parity_metrics",
+      "passed": false,
+      "detail": "docx={} pdf={}",
+      "weight": 1
+    },
+    {
+      "name": "docx_pdf_parity_timeline",
+      "passed": false,
+      "detail": "docx=[] pdf=[]",
+      "weight": 1
+    },
+    {
+      "name": "docx_pdf_parity_root_cause",
+      "passed": false,
+      "detail": "docx_cat='' pdf_cat='' docx_len=0 pdf_len=0",
+      "weight": 1
+    },
+    {
+      "name": "docx_pdf_parity_actions",
+      "passed": false,
+      "detail": "prevent recurrence: missing docx=False pdf=False; detect earlier: missing docx=False pdf=False; improve response: missing docx=False pdf=False",
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+B6 selected. Enter the total sum.
+
+{"analysis":"B6 selected for TOTAL sum.","plan":"Type =SUM(B2:B5).","action":{"type":"type","text":"=SUM(B2:B5)"}}

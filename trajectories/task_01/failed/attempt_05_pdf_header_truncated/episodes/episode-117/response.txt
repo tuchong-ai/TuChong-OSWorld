@@ -1,0 +1,6 @@
+<ds_safety>[用户未成年]否
+[分类]其他
+[判定]模型描述办公软件保存操作，不涉及政治或色情内容。
+[规则]无</ds_safety>Safe
+
+{"analysis":"Clicked outside chart but entered drawing mode (toolbar changed). I'll press Escape to exit edit/draw mode.","plan":"Escape to exit drawing/edit mode, then save with Ctrl+Shift+S.","action":{"type":"keypress","keys":["escape"]}}

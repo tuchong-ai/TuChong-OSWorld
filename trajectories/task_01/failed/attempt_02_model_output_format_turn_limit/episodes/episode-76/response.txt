@@ -1,0 +1,8 @@
+All values show NO, but rows with earlier duplicates (e.g., row 4 NW-2201) should be YES. The COUNTIFS date criterion likely fails. I'll replace with a SUMPRODUCT-based formula.
+
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">1038</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">180</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

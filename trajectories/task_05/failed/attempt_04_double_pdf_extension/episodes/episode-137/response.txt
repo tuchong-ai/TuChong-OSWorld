@@ -1,0 +1,3 @@
+warehouse_door.jpg selected. Now Ctrl+click the png.
+
+{"analysis": "warehouse_door.jpg selected. Add whiteboard_photo.png.", "plan": "Ctrl+click whiteboard_photo.png.", "action": {"type": "click", "x": 379, "y": 143, "modifier": "ctrl"}}

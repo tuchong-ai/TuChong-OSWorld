@@ -1,0 +1,5 @@
+<|DSML|function_calls>
+<|DSML|invoke name="action">
+{"type": "type", "text": "a_invoice_scan.pdf,Triage/Invoices/INVOICE_NORTHWIND_PAPER_2025-10-04.pdf,Invoices,moved"}
+</|DSML|invoke>
+</|DSML|function_calls>

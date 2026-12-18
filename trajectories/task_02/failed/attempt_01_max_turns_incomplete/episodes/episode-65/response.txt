@@ -1,0 +1,10 @@
+Tab moved focus to the Match case checkbox rather than Replace. I'll abandon Find & Replace and edit the document directly by selecting placeholders.
+
+{
+  "analysis": "Tab focus goes to checkboxes/buttons, not the Replace field. Existing placeholders select as single tokens when double-clicked in the document, so direct editing is more reliable.",
+  "plan": "Close the dialog with Escape, then double-click the DURATION placeholder in the document and type the replacement.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Escape"]
+  }
+}

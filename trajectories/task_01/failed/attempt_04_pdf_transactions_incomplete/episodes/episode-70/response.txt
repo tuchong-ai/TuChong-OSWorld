@@ -1,0 +1,8 @@
+{
+  "analysis": "A3 is selected. Enter the remaining department labels.",
+  "plan": "Type Facilities, Return; Finance, Return; Sales, Return; TOTAL, Return.",
+  "action": {
+    "type": "type",
+    "text": "Facilities"
+  }
+}

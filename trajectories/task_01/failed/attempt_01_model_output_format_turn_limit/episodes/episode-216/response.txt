@@ -1,0 +1,7 @@
+Let me reset and navigate cleanly with keyboard. First Ctrl+Home to A1.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter="keys" string="false">["ctrl", "Home"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

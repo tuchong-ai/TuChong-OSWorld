@@ -1,0 +1,10 @@
+Both media files are selected.
+
+{
+  "analysis": "Both warehouse_door.jpg and whiteboard_photo.png are selected.",
+  "plan": "Cut with Ctrl+X, navigate to Triage/Media, and paste.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "x"]
+  }
+}

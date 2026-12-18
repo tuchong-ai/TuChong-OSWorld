@@ -1,0 +1,8 @@
+{
+  "analysis": "raw_notes.txt opened in Writer, but the text is not visibly rendered (possibly white text). The status bar indicates 189 words and 1,137 characters exist.",
+  "plan": "Select all text in raw_notes.txt and copy it to inspect it elsewhere, or change the view to reveal it.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "a"]
+  }
+}

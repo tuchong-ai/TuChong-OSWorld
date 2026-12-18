@@ -1,0 +1,8 @@
+{
+  "analysis": "A stray 'tm' remains at the start of the title. I will remove it precisely from the document start.",
+  "plan": "Move to the document start, extend selection over two characters, and delete them.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "Home", "shift", "Right", "Right", "Delete"]
+  }
+}

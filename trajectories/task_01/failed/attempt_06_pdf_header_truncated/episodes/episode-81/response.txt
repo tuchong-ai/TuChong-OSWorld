@@ -1,0 +1,1 @@
+{"analysis":"A4 selected.","plan":"Enter Finance, then Sales, then TOTAL.","action":{"type":"type","text":"Finance"}}

@@ -1,0 +1,8 @@
+{
+  "analysis": "The root cause category line is clean and the cursor is on the next blank paragraph. I will add the explanation, then proceed to Action Items.",
+  "plan": "Type the root cause explanation exactly as sourced from the notes.",
+  "action": {
+    "type": "type",
+    "text": "Release cfg-4417 set retry_timeout_ms to 50, causing the checkout API error rate to rise and webhook retry alerts to spike."
+  }
+}

@@ -1,0 +1,6 @@
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">785</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">219</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

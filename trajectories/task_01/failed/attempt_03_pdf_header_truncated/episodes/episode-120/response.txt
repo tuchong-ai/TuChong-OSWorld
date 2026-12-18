@@ -1,0 +1,1 @@
+{"analysis":"TOTAL formula is entered in B6. Need build a column chart using department totals, then save and export.","plan":"Commit the total, select A1:B5 for the chart, then use Insert > Chart and choose column chart.","action":{"type":"keypress","keys":["enter"]}}

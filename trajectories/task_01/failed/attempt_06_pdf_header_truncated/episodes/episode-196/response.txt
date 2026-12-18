@@ -1,0 +1,3 @@
+Chart Wizard shows Column type selected. Click Finish to complete.
+
+{"action":{"type":"click","x":867,"y":505,"button":"left"},"analysis":"Chart Wizard open with Column type selected and chart preview visible in background.","plan":"Click Finish to place the column chart."}

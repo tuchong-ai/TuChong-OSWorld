@@ -1,0 +1,8 @@
+{
+  "analysis": "J2:J13 is selected. Fill the conversion formula down the column.",
+  "plan": "Press Ctrl+D to fill the formula into J3:J13.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "d"]
+  }
+}

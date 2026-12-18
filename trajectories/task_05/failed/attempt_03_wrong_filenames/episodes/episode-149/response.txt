@@ -1,0 +1,10 @@
+Row 7 correct. Two rows remaining.
+
+{
+  "analysis": "Rows 1-7 complete (through vendor_quote).",
+  "plan": "Press Return, then type warehouse_door.jpg row.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

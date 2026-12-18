@@ -1,0 +1,8 @@
+{
+  "analysis": "The Tools menu did not open from the click. Alt+T previously worked to open it.",
+  "plan": "Open Tools with Alt+T, then navigate to Macros.",
+  "action": {
+    "type": "keypress",
+    "keys": ["alt", "t"]
+  }
+}

@@ -1,0 +1,11 @@
+Replace field now shows just "Daniel Okafor". Clicking Replace All.
+
+{
+  "analysis": "Find = {{OWNER_3}}, Replace = Daniel Okafor (clean).",
+  "plan": "Click Replace All to apply.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

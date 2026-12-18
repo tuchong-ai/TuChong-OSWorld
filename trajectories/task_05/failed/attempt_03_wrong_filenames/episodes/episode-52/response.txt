@@ -1,0 +1,8 @@
+{
+  "analysis": "a_invoice_scan.pdf is selected in the Inbox.",
+  "plan": "Press F2 to open the rename dialog for the selected file.",
+  "action": {
+    "type": "keypress",
+    "keys": ["F2"]
+  }
+}

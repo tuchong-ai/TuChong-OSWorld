@@ -1,0 +1,1 @@
+{"analysis":"notes_client_call.txt and q4_metrics.md are selected. vendor_quote.txt is the third report and still needs to be added to the selection.","plan":"Ctrl-click vendor_quote.txt, then cut all three selected reports and paste them into Triage/Reports.","action":{"type":"click","x":520,"y":130,"button":"left","modifier":"ctrl"}}

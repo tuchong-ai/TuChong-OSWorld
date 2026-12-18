@@ -1,0 +1,7 @@
+Let me check the current state after pressing Right arrow.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="wait">
+
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

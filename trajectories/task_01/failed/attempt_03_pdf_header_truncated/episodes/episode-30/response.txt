@@ -1,0 +1,1 @@
+{"analysis":"Range J2:J13 is selected, with J2 containing the Amount formula.","plan":"Fill the formula down through J13 using Ctrl+D.","action":{"type":"keypress","keys":["ctrl","d"]}}

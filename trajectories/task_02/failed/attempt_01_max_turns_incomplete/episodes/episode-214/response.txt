@@ -1,0 +1,8 @@
+{
+  "analysis": "Autocomplete appended 'rolled back release cfg-4417' after 'Daniel Okafor' as a selected remainder.",
+  "plan": "Press Delete to remove the selected remainder, leaving just 'Daniel Okafor', then click Replace All.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Delete"]
+  }
+}

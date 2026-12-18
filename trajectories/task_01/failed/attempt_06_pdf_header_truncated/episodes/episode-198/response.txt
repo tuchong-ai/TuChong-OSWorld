@@ -1,0 +1,3 @@
+The Finish button clicks aren't registering. I'll press Enter since Finish is likely the default button.
+
+{"action":{"type":"keypress","keys":["Return"]},"analysis":"Chart Wizard open, Finish clicks not registering.","plan":"Press Return to activate default Finish button."}

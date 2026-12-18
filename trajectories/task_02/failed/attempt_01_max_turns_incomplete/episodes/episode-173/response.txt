@@ -1,0 +1,11 @@
+OWNER_5 done; timeline complete. Now the root cause category.
+
+{
+  "analysis": "All 5 timeline bullets filled. Next: {{ROOT_CAUSE_CATEGORY}} = Configuration change.",
+  "plan": "Select Find field and type the ROOT_CAUSE_CATEGORY placeholder.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 249
+  }
+}

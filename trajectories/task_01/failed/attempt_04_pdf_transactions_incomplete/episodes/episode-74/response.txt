@@ -1,0 +1,8 @@
+{
+  "analysis": "A5 is selected. Enter Sales and TOTAL.",
+  "plan": "Type Sales, Enter, then TOTAL.",
+  "action": {
+    "type": "type",
+    "text": "Sales"
+  }
+}

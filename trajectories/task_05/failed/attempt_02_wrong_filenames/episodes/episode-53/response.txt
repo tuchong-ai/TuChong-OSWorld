@@ -1,0 +1,1 @@
+{"analysis":"a_invoice_scan.pdf is selected. The invoice needs to be renamed per policy before filing.","plan":"Press F2 to rename the selected PDF, then type the policy-compliant invoice filename.","action":{"type":"keypress","keys":["F2"]}}

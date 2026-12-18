@@ -1,0 +1,8 @@
+{
+  "analysis": "Severity and Impact section is complete with all four fields.",
+  "plan": "Press Return, then add the Timeline heading and five milestone lines.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

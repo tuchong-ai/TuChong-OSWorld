@@ -1,0 +1,8 @@
+{
+  "analysis": "Root Cause heading is in place. I will add the category and explanation on separate lines.",
+  "plan": "Press Return and type the root cause category.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

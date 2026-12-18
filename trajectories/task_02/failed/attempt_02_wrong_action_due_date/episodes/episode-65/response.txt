@@ -1,0 +1,8 @@
+{
+  "analysis": "The executive summary paragraph is complete.",
+  "plan": "Press Return to start the next section.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

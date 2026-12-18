@@ -1,0 +1,1 @@
+{"analysis":"Selection is J2:J16 (overshot by 3 rows). Fill down then clear the extra rows.","plan":"Ctrl+D to fill formulas, then select J14:J16 and delete contents.","action":{"type":"keypress","keys":["ctrl","d"]}}

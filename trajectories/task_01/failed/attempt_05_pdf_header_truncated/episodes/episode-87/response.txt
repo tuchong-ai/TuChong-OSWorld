@@ -1,0 +1,1 @@
+{"analysis":"B4 selected. Enter Finance formula referencing A4.","plan":"Type formula in B4 and commit.","action":{"type":"type","text":"=ROUND(SUMPRODUCT((Transactions.$D$2:$D$13=A4)*((Transactions.$H$2:$H$13=\"Paid\")+(Transactions.$H$2:$H$13=\"Approved\"))*(Transactions.$K$2:$K$13=\"NO\"),Transactions.$J$2:$J$13),2)"}}

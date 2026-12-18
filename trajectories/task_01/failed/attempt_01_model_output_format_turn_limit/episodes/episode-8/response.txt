@@ -1,0 +1,8 @@
+I'm on the Transactions sheet. Now I'll add headers in I1 and J1. Let me navigate to I1 using the Name Box.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">80</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">172</｜｜DSML｜｜>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

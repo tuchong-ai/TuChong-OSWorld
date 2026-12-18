@@ -1,0 +1,8 @@
+{
+  "analysis": "Replace field 'Daniel Okafor' is selected.",
+  "plan": "Press Delete to clear the Replace field, then type the customer impact event.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Delete"]
+  }
+}

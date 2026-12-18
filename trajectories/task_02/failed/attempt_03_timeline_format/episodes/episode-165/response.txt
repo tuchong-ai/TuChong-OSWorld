@@ -1,0 +1,9 @@
+{
+  "analysis": "Save As dialog is open in /home/oai/Documents/Incident_Review with the filename field showing Untitled 2 and file type ODF Text Document.",
+  "plan": "Set the filename, then change the file type to Word 2007-365 (.docx) before saving.",
+  "action": {
+    "type": "click",
+    "x": 431,
+    "y": 482
+  }
+}

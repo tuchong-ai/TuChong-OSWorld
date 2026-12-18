@@ -1,0 +1,8 @@
+The status bar shows a full-sheet selection but the Name Box shows A1. Let me clear the Name Box properly by triple-clicking it and typing the target.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="triple_click">
+<｜｜DSML｜｜ parameter name="x" string="false">82</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter name="y" string="false">172</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

@@ -1,0 +1,8 @@
+The Tools menu didn't open. Let me click it again.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">263</｜｜DSML｜｜ parameter name="y" string="false">43</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜>

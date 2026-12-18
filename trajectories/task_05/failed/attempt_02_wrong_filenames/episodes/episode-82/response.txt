@@ -1,0 +1,1 @@
+{"analysis":"The contract is filed in Contracts. Remaining Inbox files are three reports and two media images.","plan":"Return to the Inbox, select the three report files together, and move them unchanged to Reports.","action":{"type":"keypress","keys":["ctrl","l"]}}

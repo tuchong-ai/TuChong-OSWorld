@@ -1,0 +1,1 @@
+{"analysis":"Export click still isn't closing the PDF Options dialog. Need verify the exact button location.","plan":"Zoom into the bottom-right button area of the PDF Options dialog.","action":{"type":"zoom","zoom_region":[770,500,990,570]}}

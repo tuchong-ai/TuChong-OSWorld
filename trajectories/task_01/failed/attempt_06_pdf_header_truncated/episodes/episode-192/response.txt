@@ -1,0 +1,3 @@
+The Sparkline dialog was closed. Reopen Insert menu and click "Chart..." at the top.
+
+{"analysis":"No chart inserted yet. Reopen Insert menu and click Chart (first item).","plan":"Alt+I, click Chart at y~80.","action":{"type":"keypress","keys":["alt","i"]}}

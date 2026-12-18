@@ -1,0 +1,1 @@
+{"analysis":"Formula entered, confirm C3. The A2 reference tests Engineering+Paid.","plan":"Press Return to evaluate.","action":{"type":"keypress","keys":["Return"]}}

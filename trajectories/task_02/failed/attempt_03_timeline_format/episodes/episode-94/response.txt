@@ -1,0 +1,8 @@
+{
+  "analysis": "Find & Replace is open with the previous find text selected.",
+  "plan": "Replace {{DURATION}} with 28 minutes, then continue with {{FAILED_CHECKOUTS}}.",
+  "action": {
+    "type": "type",
+    "text": "{{DURATION}}"
+  }
+}

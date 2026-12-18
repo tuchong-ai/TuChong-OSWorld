@@ -1,0 +1,10 @@
+Autocomplete appended the old text as a selection. Pressing Delete to remove it.
+
+{
+  "analysis": "Replace field shows 'Daniel Okafor ' with autocomplete-selected remainder 'rolled back release cfg-4417'.",
+  "plan": "Press Delete to remove the selected autocomplete remainder.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Delete"]
+  }
+}

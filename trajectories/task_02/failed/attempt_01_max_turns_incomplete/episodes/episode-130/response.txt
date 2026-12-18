@@ -1,0 +1,10 @@
+The Replace field is now empty. Typing the owner name.
+
+{
+  "analysis": "Replace field is empty.",
+  "plan": "Type 'Daniel Okafor' then click Replace All.",
+  "action": {
+    "type": "type",
+    "text": "Daniel Okafor"
+  }
+}

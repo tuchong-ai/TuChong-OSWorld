@@ -1,0 +1,1 @@
+{"analysis":"Fill-down produced NO in all rows, likely because COUNTIFS cannot compare ISO date text with <. Need replace with a SUMPRODUCT formula that detects same Vendor+Invoice on an earlier text date.","plan":"Go to K2, overwrite the duplicate formula, then fill K2:K13 again.","action":{"type":"click","x":104,"y":121,"button":"left"}}

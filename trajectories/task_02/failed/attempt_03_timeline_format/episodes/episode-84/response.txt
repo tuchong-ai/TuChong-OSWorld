@@ -1,0 +1,9 @@
+{
+  "analysis": "Find & Replace remains open. I'll proceed with the bulk replacements using this dialog, which is working reliably.",
+  "plan": "Click Replace All for severity, then update Find/Replace for each remaining placeholder.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

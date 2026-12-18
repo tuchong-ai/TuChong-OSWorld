@@ -1,0 +1,11 @@
+Inbox now has 7 files. I'll rename and file the contract next.
+
+{
+  "analysis": "Back in Inbox with 7 files. Next, rename scan_contract.pdf per contract convention.",
+  "plan": "Click scan_contract.pdf to select it, then press F2.",
+  "action": {
+    "type": "click",
+    "x": 665,
+    "y": 143
+  }
+}

@@ -1,0 +1,7 @@
+Let me click directly on cell J2 (row 2, which shows 1200) at approximately x=1188, y=156.
+
+< <｜DSML｜｜ invoke name="click">
+<｜DSML｜｜ parameter="x" string="false">1185</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter="y" string="false">156</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

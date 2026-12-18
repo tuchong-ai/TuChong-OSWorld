@@ -1,0 +1,1 @@
+{"analysis": "Attempting to open Tools menu again with Alt+T to access Macros.", "plan": "Open Tools menu, then hover over Macros to expand submenu.", "action": {"type": "keypress", "keys": ["alt", "t"]}}

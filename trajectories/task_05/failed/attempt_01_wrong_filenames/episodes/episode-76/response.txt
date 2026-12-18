@@ -1,0 +1,8 @@
+{
+  "analysis": "Duplicates path typed.",
+  "plan": "Press Enter to navigate, then paste the duplicate invoice.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

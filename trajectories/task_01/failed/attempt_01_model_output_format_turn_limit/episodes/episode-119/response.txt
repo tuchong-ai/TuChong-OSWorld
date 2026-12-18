@@ -1,0 +1,7 @@
+Let me observe the screen to see if the Basic IDE opened.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="wait">
+
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

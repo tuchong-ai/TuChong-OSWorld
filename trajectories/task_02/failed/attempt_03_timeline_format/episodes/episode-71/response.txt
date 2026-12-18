@@ -1,0 +1,9 @@
+{
+  "analysis": "Find & Replace is open with {{EXECUTIVE_SUMMARY}} in the Find field. I will fill the Replace field and replace all, then continue through the remaining placeholders.",
+  "plan": "Click the Replace field, type a concise executive summary, click Replace All, and proceed to the next placeholder.",
+  "action": {
+    "type": "click",
+    "x": 664,
+    "y": 320
+  }
+}

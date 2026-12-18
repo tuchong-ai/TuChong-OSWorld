@@ -1,0 +1,1 @@
+{"analysis":"B1 is selected. Need enter the Approved USD header before completing the department rows.","plan":"Type Approved USD in B1 and press Enter.","action":{"type":"type","text":"Approved USD"}}

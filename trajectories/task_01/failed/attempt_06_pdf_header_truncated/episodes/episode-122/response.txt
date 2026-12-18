@@ -1,0 +1,3 @@
+Scrolled too far right. Let me scroll back left to reach J/K columns.
+
+{"analysis":"Scrolled past J/K columns to P+. Need to scroll left to see J and K.","plan":"Scroll left to bring J/K columns into view.","action":{"type":"scroll","scroll_x":-400,"scroll_y":0}}

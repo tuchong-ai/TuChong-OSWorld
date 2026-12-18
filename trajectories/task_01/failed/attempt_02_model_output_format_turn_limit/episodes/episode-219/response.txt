@@ -1,0 +1,6 @@
+K12 still shows NO but should be YES (BT-5512 duplicate of row 5). K13 is selected; I'll press Up to reach K12.
+
+<｜DSML｜｜invoke name="keypress">
+<｜｜DSML｜｜parameter name="keys">["Up"]</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+<｜｜DSML｜｜calls>

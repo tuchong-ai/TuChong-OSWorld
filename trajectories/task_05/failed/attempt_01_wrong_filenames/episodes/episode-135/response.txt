@@ -1,0 +1,8 @@
+{
+  "analysis": "Cursor is on line 6, ready for the next row.",
+  "plan": "Type the scan_contract.pdf row.",
+  "action": {
+    "type": "type",
+    "text": "scan_contract.pdf,Triage/Contracts/CONTRACT_BLUE_HARBOR_LLC_2025-11-01.pdf,Contracts,moved"
+  }
+}

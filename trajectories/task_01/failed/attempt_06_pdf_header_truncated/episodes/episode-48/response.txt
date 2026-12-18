@@ -1,0 +1,1 @@
+{"analysis":"Right-click opened cell context menu, not sheet tab. Need to dismiss and right-click the sheet tab instead.","plan":"Press Escape, then right-click on the sheet tab at bottom (~125,730).","action":{"type":"keypress","keys":["Escape"]}}

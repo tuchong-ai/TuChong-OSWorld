@@ -1,0 +1,1 @@
+{"analysis":"J2 selected, formula shown in formula bar.","plan":"Shift-click J13 to extend selection, then Ctrl+D to fill down.","action":{"type":"click","x":569,"y":467,"button":"left","modifier":"shift"}}

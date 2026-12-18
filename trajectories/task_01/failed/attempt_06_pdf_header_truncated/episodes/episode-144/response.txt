@@ -1,0 +1,3 @@
+B2=1235 correct (Engineering: 935 Paid + 300 Approved, both non-dup). Fill down B2:B5.
+
+{"analysis":"B2=1235 correct. Fill B2:B5, then set B6=SUM.","plan":"Select B2:B5, Ctrl+D, then B6=SUM(B2:B5).","action":{"type":"click","x":165,"y":234,"button":"left","modifier":"shift"}}

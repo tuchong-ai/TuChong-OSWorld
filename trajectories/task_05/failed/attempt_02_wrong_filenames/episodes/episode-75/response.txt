@@ -1,0 +1,1 @@
+{"analysis":"The Rename dialog for scan_contract.pdf is open with the base filename selected.","plan":"Type the policy-compliant contract base name without changing the selected .pdf extension.","action":{"type":"type","text":"CONTRACT_BLUE_HARBOR_LLC_2025-11-01"}}

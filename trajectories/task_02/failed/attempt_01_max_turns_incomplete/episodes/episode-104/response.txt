@@ -1,0 +1,9 @@
+{
+  "analysis": "Find = {{TIME_5}}, Replace = 09:07 (needs update to 09:10).",
+  "plan": "Triple-click Replace field to select its content.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 320
+  }
+}

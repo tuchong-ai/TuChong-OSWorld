@@ -1,0 +1,10 @@
+The formula is still in edit mode. I'll commit it with Enter.
+
+{
+  "analysis": "B2 shows the formula in edit mode (X/✓ visible). The Return keypress may not have committed it yet.",
+  "plan": "Press Return again to commit the formula, then verify the cell value.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

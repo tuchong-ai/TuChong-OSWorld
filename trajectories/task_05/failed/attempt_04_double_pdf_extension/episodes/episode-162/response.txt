@@ -1,0 +1,1 @@
+{"analysis": "Cursor is on line 2 ready for the first data row. Type each row followed by Enter.", "plan": "Type the a_invoice_scan.pdf row.", "action": {"type": "type", "text": "a_invoice_scan.pdf,Triage/Invoices/INVOICE_NORTHWINDPAPER_2025-10-04.pdf,Invoices,moved"}}

@@ -1,0 +1,8 @@
+{
+  "analysis": "Find field has {{SEVERITY}}. Replace field content should be selected after triple-click.",
+  "plan": "Type 'Severity 1' into the selected Replace field.",
+  "action": {
+    "type": "type",
+    "text": "Severity 1"
+  }
+}

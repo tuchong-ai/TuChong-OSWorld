@@ -1,0 +1,10 @@
+All rows are typed correctly and sorted by source filename. Saving the file.
+
+{
+  "analysis": "CSV content complete with header and 8 rows sorted by source_filename.",
+  "plan": "Save with Ctrl+S.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "s"]
+  }
+}

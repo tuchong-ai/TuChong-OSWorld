@@ -1,0 +1,3 @@
+Contracts created. Now create Reports.
+
+{"analysis": "Contracts and Invoices folders exist. Create Reports.", "plan": "Right-click empty area, Create Folder, name Reports.", "action": {"type": "right_click", "x": 459, "y": 300}}

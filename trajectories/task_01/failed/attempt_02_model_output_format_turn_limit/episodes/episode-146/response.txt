@@ -1,0 +1,6 @@
+K5 accidentally contains "YES" — it should be NO. Let me fix K5 first.
+
+<｜｜DSML｜｜invoke name="keypress">
+<｜｜DSML｜｜parameter name="keys" string="false">["Delete"]</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+</｜｜DSML｜｜calls>

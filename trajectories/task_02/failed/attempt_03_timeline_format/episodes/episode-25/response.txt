@@ -1,0 +1,8 @@
+{
+  "analysis": "The attempted clear did not take effect; the document still shows the poorly formatted inserted text.",
+  "plan": "Select all content with Ctrl+A, then press Backspace in a separate action.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "a"]
+  }
+}

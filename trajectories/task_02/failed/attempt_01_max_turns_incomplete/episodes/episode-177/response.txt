@@ -1,0 +1,8 @@
+{
+  "analysis": "Replace field is now clear.",
+  "plan": "Type 'Configuration change', then Replace All.",
+  "action": {
+    "type": "type",
+    "text": "Configuration change"
+  }
+}

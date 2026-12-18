@@ -1,0 +1,8 @@
+{
+  "analysis": "The Basic IDE may have opened behind LibreOffice Writer.",
+  "plan": "Switch windows with Alt+Tab to locate the Basic IDE.",
+  "action": {
+    "type": "keypress",
+    "keys": ["alt", "tab"]
+  }
+}

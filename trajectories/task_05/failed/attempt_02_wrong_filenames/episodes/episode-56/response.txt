@@ -1,0 +1,1 @@
+{"analysis":"The invoice has been renamed to INVOICE_NORTHWIND_PAPER_2025-10-04.pdf and is selected.","plan":"Cut the renamed invoice, navigate to Triage/Invoices, and paste it there.","action":{"type":"keypress","keys":["ctrl","x"]}}

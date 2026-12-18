@@ -1,0 +1,7 @@
+C3 is restored. Now I'll navigate to J2 using keyboard (which works reliably). From C3: Up to row 2, then Right 7 times to J2.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter="keys" string="false">["Up", "Right", "Right", "Right", "Right", "Right", "Right", "Right"]｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

@@ -1,0 +1,1 @@
+{"analysis":"A2 is selected on Reconciliation. Populate alphabetized departments and TOTAL row first.","plan":"Type Engineering in A2, then continue down the list.","action":{"type":"type","text":"Engineering"}}

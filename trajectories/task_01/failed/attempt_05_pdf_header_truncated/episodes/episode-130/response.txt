@@ -1,0 +1,1 @@
+{"analysis":"PDF Options dialog still open with 'All' selected for Range.","plan":"Click Export button to proceed to save dialog.","action":{"type":"click","x":921,"y":533}}

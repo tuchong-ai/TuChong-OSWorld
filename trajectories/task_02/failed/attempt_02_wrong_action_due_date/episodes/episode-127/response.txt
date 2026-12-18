@@ -1,0 +1,9 @@
+{
+  "analysis": "The PDF Options dialog is open with default settings. I will export all pages and choose the required PDF path in the next dialog.",
+  "plan": "Click Export, then set the filename to Postmortem_INC-2291.pdf in Documents/Incident_Review.",
+  "action": {
+    "type": "click",
+    "x": 921,
+    "y": 534
+  }
+}

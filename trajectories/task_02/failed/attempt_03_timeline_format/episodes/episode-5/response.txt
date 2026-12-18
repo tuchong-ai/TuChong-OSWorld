@@ -1,0 +1,9 @@
+{
+  "analysis": "The Incident_Review folder contains policy_excerpt.txt, raw_notes.txt, and template.docx.",
+  "plan": "Open policy_excerpt.txt to read the severity and formatting policy.",
+  "action": {
+    "type": "double_click",
+    "x": 501,
+    "y": 290
+  }
+}

@@ -1,0 +1,3 @@
+Cross-sheet SUM works (11070), so the problem is in the criteria. Let me test with just the department criterion.
+
+{"analysis":"Cross-sheet SUM returns 11070, so J values are numeric. The multi-criteria SUMIFS returns 0; need to isolate which criterion fails. Test SUMIFS with only the department criterion.","plan":"Enter =SUMIFS(Transactions.J2:J13,Transactions.D2:D13,A2) in C2 to test department matching.","action":{"type":"type","text":"=SUMIFS(Transactions.J2:J13,Transactions.D2:D13,A2)"}}

@@ -1,0 +1,8 @@
+{
+  "analysis": "The clean document has the title, Executive Summary, Severity and Impact, all five timeline milestones, and Root Cause. The Action Items heading is entered; the cursor is at the end of it.",
+  "plan": "Insert a paragraph break and enter the three agreed action items, one per paragraph, with their type, action, owner, and due date.",
+  "action": {
+    "type": "keypress",
+    "keys": ["enter"]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "analysis": "Replace field is now empty for ACTION_TYPE_2.",
+  "plan": "Type 'Detect earlier', then click Replace All.",
+  "action": {
+    "type": "type",
+    "text": "Detect earlier"
+  }
+}

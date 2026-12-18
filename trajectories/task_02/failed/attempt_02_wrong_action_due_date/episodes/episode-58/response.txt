@@ -1,0 +1,8 @@
+{
+  "analysis": "A blank Writer document is ready with 12pt default text. I will enter the finalized postmortem paragraph by paragraph, using Enter between paragraphs to avoid line-break issues.",
+  "plan": "Type the title line, press Enter, then continue with each section.",
+  "action": {
+    "type": "type",
+    "text": "Incident Postmortem: INC-2291 - Checkout API Outage"
+  }
+}

@@ -1,0 +1,10 @@
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="analysis">
+  "vendor_quote.txt likely contains report-type notes too. I need to compare text file contents for duplicates and determine PDF text content of invoice PDFs later for inclusion in the report. The invoice PDFs appear to be OCR-based text PDFs that can be read via the PDF viewer.",
+  "plan": "Close notes_client_call.txt, then inspect vendor_quote.txt.",
+  "action": {
+    "type": "click",
+    "x": 1263,
+    "y": 13
+  }
+}

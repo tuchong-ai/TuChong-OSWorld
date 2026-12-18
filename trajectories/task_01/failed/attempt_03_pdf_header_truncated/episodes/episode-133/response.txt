@@ -1,0 +1,1 @@
+{"analysis":"Chart Wizard is open with Column selected; direct Finish clicks have not closed it yet.","plan":"Press Enter to accept the wizard's default Finish action.","action":{"type":"keypress","keys":["enter"]}}

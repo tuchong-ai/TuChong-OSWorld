@@ -1,0 +1,1 @@
+{"analysis":"Name Box is focused with the K2:K13 range selected.","plan":"Replace range with K2 to edit the first duplicate formula.","action":{"type":"type","text":"K2"}}

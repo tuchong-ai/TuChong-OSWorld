@@ -1,0 +1,1 @@
+{"analysis":"Name Box is in edit mode showing G2.","plan":"Type K1 and Enter to navigate to the header cell.","action":{"type":"type","text":"K1"}}

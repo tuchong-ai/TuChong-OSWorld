@@ -1,0 +1,1 @@
+{"analysis":"After current sheet is now selected. Need replace the default name Sheet3 with Reconciliation.","plan":"Click the Name field, select all, type Reconciliation, then click OK.","action":{"type":"click","x":620,"y":369,"button":"left"}}

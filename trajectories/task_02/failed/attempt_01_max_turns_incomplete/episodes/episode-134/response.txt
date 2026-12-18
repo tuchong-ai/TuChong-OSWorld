@@ -1,0 +1,8 @@
+{
+  "analysis": "Find field currently contains the OWNER 2 placeholder and is selected. I need to change it to EVENT 3.",
+  "plan": "Type the EVENT 3 placeholder to replace the selected Find text.",
+  "action": {
+    "type": "type",
+    "text": "{{EVENT_3}}"
+  }
+}

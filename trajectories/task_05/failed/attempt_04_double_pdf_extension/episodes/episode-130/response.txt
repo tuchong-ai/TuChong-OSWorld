@@ -1,0 +1,3 @@
+The archive didn't open. Let me right-click to use "Open With" archive manager.
+
+{"analysis": "Double-click didn't open the archive. The archive manager may need to be invoked differently.", "plan": "Right-click the zip file to find an open option.", "action": {"type": "right_click", "x": 244, "y": 143}}

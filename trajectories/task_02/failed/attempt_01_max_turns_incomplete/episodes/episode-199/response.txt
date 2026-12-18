@@ -1,0 +1,11 @@
+Find = ACTION_TYPE_3. Updating Replace field.
+
+{
+  "analysis": "Find = {{ACTION_TYPE_3}}, Replace = Detect earlier (needs update to 'Improve response').",
+  "plan": "Triple-click Replace field, Delete to clear, type 'Improve response'.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 320
+  }
+}

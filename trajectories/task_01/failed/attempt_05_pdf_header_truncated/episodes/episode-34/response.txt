@@ -1,0 +1,1 @@
+{"action":{"type":"click","x":400,"y":259},"analysis":"Insert Sheet dialog is open with 'Before current sheet' selected and New sheet option.","plan":"Select 'After current sheet' and clear 'From file' selection by ensuring New sheet; then set Name to Reconciliation and OK."}

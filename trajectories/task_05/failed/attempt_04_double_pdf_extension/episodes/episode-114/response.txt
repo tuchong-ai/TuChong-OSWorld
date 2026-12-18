@@ -1,0 +1,3 @@
+3 files cut. Navigate to Reports folder.
+
+{"analysis": "3 report files cut. Navigate to Reports folder.", "plan": "Ctrl+L, type Reports path, Enter, then paste.", "action": {"type": "keypress", "keys": ["ctrl", "l"]}}

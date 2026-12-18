@@ -1,0 +1,1 @@
+{"analysis":"K9 has correct NO. K8 still needs YES (NW-2201 third occurrence with earlier date).","plan":"Click K8, type YES, press Return, then set K11 and K12.","action":{"type":"click","x":1038,"y":281}}

@@ -1,0 +1,10 @@
+No stray text visible. I'll continue with Find & Replace, clicking the Find field directly.
+
+{
+  "analysis": "Document is intact. Continue filling placeholders via Find & Replace.",
+  "plan": "Open Find & Replace, replace each placeholder carefully by clicking the Find field each time.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "h"]
+  }
+}

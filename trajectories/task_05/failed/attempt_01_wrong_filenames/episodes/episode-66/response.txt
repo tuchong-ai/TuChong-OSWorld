@@ -1,0 +1,8 @@
+{
+  "analysis": "Contracts path typed in location bar.",
+  "plan": "Press Enter to navigate, then paste.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

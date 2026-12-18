@@ -1,0 +1,3 @@
+Clicking tabs isn't registering. Let me use keyboard shortcut to go to previous sheet.
+
+{"analysis":"Tab clicks not working; use Ctrl+PageUp to switch from Reconciliation to Transactions.","plan":"Press Ctrl+PageUp to go to Transactions sheet.","action":{"type":"keypress","keys":["ctrl","PageUp"]}}

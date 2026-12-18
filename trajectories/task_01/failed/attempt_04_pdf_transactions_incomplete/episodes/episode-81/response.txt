@@ -1,0 +1,8 @@
+{
+  "analysis": "B2 is active for the department total. I'll enter a formula summing Paid and Approved, non-duplicate USD amounts for the department in A2.",
+  "plan": "Enter the SUMIFS formula in B2, then fill down to B5, and add a SUM total in B6.",
+  "action": {
+    "type": "type",
+    "text": "=SUMIFS(Transactions.$J$2:$J$13,Transactions.$D$2:$D$13,$A2,Transactions.$H$2:$H$13,\"Paid\",Transactions.$K$2:$K$13,\"NO\")+SUMIFS(Transactions.$J$2:$J$13,Transactions.$D$2:$D$13,$A2,Transactions.$H$2:$H$13,\"Approved\",Transactions.$K$2:$K$13,\"NO\")"
+  }
+}

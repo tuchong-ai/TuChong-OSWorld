@@ -1,0 +1,3 @@
+Chart icon click missed. Let me use the Insert menu.
+
+{"analysis":"Chart toolbar button missed. Use Insert menu instead.","plan":"Click Insert menu, choose Chart.","action":{"type":"click","x":122,"y":45,"button":"left"}}

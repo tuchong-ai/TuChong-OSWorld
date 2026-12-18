@@ -1,0 +1,10 @@
+{
+  "analysis": "Template.docx is active. I need to see sections 3, 4, and action items below the visible area.",
+  "plan": "Scroll down in the document to inspect the remaining template placeholders.",
+  "action": {
+    "type": "scroll",
+    "x": 640,
+    "y": 600,
+    "scroll_y": 450
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "analysis": "Tools menu remains open; Development Tools is at y≈465.",
+  "plan": "Click Development Tools precisely.",
+  "action": {
+    "type": "click",
+    "x": 400,
+    "y": 465
+  }
+}

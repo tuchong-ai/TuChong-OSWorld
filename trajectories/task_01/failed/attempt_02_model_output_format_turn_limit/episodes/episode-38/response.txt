@@ -1,0 +1,1 @@
+{"analysis":"The Duplicate? formula is entered in K2 but not yet committed.","plan":"Press Enter to commit the formula.","action":{"type":"keypress","keys":["Return"]}}

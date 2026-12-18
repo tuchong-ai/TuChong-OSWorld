@@ -1,0 +1,1 @@
+{"analysis": "Window controls are near the very top edge. Let me zoom the top strip.", "plan": "Zoom the top-right area at the very top edge to locate window buttons.", "action": {"type": "zoom", "zoom_region": [1150, 0, 1280, 30]}}

@@ -1,0 +1,9 @@
+The Name Box shows A4 with T-1003, so a single cell is selected (status bar text is stale). Now let me click on cell I1.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">1221</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">182</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜>

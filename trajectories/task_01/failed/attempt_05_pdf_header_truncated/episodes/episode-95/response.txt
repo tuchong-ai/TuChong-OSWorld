@@ -1,0 +1,1 @@
+{"analysis":"A6 selected. Entering TOTAL row.","plan":"Type TOTAL in A6, then go to B6 and enter =SUM(B2:B5).","action":{"type":"type","text":"TOTAL"}}

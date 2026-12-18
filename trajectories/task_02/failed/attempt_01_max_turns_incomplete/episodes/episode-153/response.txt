@@ -1,0 +1,11 @@
+EVENT_4 filled. Next OWNER_4 = Lena Fischer.
+
+{
+  "analysis": "EVENT_4 replaced (1 replacement). Next: {{OWNER_4}} = Lena Fischer.",
+  "plan": "Select Find field and type the OWNER_4 placeholder.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 249
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "analysis": "Find field has {{EXECUTIVE_SUMMARY}}. Replace field needs text.",
+  "plan": "Type the executive summary into the focused Replace field.",
+  "action": {
+    "type": "type",
+    "text": "An erroneous configuration change in release cfg-4417 lowered the checkout API retry timeout to 50 ms, causing a checkout error surge and failed customer checkouts. The change was rolled back and the service recovered."
+  }
+}

@@ -1,0 +1,1 @@
+{"analysis":"A format confirmation dialog is shown because saving as xlsx from Calc. Need keep the requested .xlsx format.","plan":"Click Use Excel 2007-365 Format to save the reviewed copy.","action":{"type":"click","x":785,"y":589,"button":"left"}}

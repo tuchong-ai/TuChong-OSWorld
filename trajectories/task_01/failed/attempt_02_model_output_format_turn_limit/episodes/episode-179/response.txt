@@ -1,0 +1,6 @@
+K7 is selected (correct value NO). I'll navigate down to K8 and set it to YES.
+
+<｜｜DSML｜｜invoke>
+<｜｜DSML｜｜parameter name="keys">["Down"]</｜｜DSML｜｜parameter>
+</｜｜DSML｜｜invoke>
+</｜｜DSML｜｜calls>

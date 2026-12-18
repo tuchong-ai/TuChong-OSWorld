@@ -1,0 +1,1 @@
+{"analysis":"B1:F1 selected.","plan":"Press Delete to clear.","action":{"type":"keypress","keys":["delete"]}}

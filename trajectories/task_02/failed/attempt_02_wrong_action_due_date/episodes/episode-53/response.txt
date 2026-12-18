@@ -1,0 +1,8 @@
+{
+  "analysis": "The macro dialog is not opening reliably. I will use LibreOffice's Find & Replace to fill placeholders individually, preserving the template formatting.",
+  "plan": "Close the menu, open Find & Replace, and replace {{INCIDENT_ID}} with INC-2291.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Escape", "ctrl", "h"]
+  }
+}

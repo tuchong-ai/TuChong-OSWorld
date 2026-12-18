@@ -1,0 +1,1 @@
+{"analysis": "J2 is selected with the amount formula. I attempted to extend the selection down with Shift+Down. Need to verify and then fill down.", "plan": "Observe current selection state via zoom of the Name Box.", "action": {"type": "zoom", "zoom_region": [0, 155, 320, 200]}}

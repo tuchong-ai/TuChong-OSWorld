@@ -1,0 +1,9 @@
+{
+  "analysis": "The Macros submenu did not visibly expand. I will move to the Macros menu item to reveal its submenu.",
+  "plan": "Move the mouse over Macros, then select Organize Macros from the submenu.",
+  "action": {
+    "type": "mouse_move",
+    "x": 380,
+    "y": 445
+  }
+}

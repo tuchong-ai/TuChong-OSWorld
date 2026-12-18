@@ -1,0 +1,8 @@
+{
+  "analysis": "Find & Replace is open and has successfully replaced incident ID and short title. Still many placeholders remain; a Basic macro remains faster, so I will try again to launch the Basic IDE.",
+  "plan": "Close Find & Replace, open Tools via Alt+T, then navigate to Macros > Edit Macros using keyboard mnemonics.",
+  "action": {
+    "type": "keypress",
+    "keys": ["escape"]
+  }
+}

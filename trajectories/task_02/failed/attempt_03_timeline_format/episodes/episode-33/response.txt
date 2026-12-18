@@ -1,0 +1,8 @@
+{
+  "analysis": "The Tools menu did not display; the cursor remains in the blank Heading 2 paragraph.",
+  "plan": "Use the keyboard shortcut Alt+F8 to open the Basic Macros dialog.",
+  "action": {
+    "type": "keypress",
+    "keys": ["alt", "f8"]
+  }
+}

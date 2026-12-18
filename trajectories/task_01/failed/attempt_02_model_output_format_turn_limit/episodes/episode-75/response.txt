@@ -1,0 +1,1 @@
+{"analysis":"Range K2:K13 is selected with the formula in K2. Filling down now.","plan":"Press Ctrl+D to fill the Duplicate? formula down to K13, then verify results.","action":{"type":"keypress","keys":["ctrl","d"]}}

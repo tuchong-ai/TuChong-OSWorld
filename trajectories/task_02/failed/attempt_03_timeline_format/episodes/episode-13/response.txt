@@ -1,0 +1,8 @@
+{
+  "analysis": "raw_notes.txt is open but text is not visible in the current view.",
+  "plan": "Select all text to reveal and read the notes.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "a"]
+  }
+}

@@ -1,0 +1,3 @@
+The Name Box shows B3:B5 highlighted. Let me type the full range.
+
+{"analysis":"Name Box appears focused with B3:B5 selected text.","plan":"Type B2:B5 and Enter, then Ctrl+D.","action":{"type":"type","text":"B2:B5"}}

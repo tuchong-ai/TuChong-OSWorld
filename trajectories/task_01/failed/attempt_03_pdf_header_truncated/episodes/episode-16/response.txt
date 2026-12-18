@@ -1,0 +1,1 @@
+{"analysis":"Name Box is selected. Need jump to J1 to enter the Amount (USD) header.","plan":"Type J1 in the Name Box and press Enter.","action":{"type":"type","text":"J1"}}

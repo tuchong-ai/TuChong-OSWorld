@@ -1,0 +1,1 @@
+{"analysis":"The context menu is open for the selected report files, with a Create Archive option available.","plan":"Choose Create Archive to create the required ZIP from the three selected reports.","action":{"type":"click","x":318,"y":346,"button":"left"}}

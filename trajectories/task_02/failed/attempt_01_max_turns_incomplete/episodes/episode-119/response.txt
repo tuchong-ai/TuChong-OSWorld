@@ -1,0 +1,11 @@
+Find = EVENT_2. Updating Replace field with the root cause description.
+
+{
+  "analysis": "Find = {{EVENT_2}}, Replace = Priya Nair (needs update).",
+  "plan": "Triple-click Replace field to select its content.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 320
+  }
+}

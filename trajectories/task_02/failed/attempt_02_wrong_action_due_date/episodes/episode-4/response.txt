@@ -1,0 +1,8 @@
+{
+  "analysis": "The Super key did not visibly open the activity overview; the Writer window is still shown.",
+  "plan": "Use the File > Open dialog to browse Documents/Incident_Review directly.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "o"]
+  }
+}

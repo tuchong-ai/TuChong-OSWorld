@@ -1,0 +1,8 @@
+{
+  "analysis": "Mousepad is active and can create the complete document reliably as HTML, which LibreOffice can open and convert to DOCX/PDF without needing many manual placeholder replacements.",
+  "plan": "Create a new Mousepad file, enter a clean HTML version of the completed postmortem, save it as Postmortem_INC-2291.html, then open it in LibreOffice and export the required DOCX and PDF.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "n"]
+  }
+}

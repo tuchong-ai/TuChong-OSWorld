@@ -1,0 +1,8 @@
+{
+  "analysis": "A direct HTML document can be created in Mousepad and then opened/saved in LibreOffice, avoiding dozens of Find & Replace operations. I will switch to the open Mousepad window.",
+  "plan": "Switch to Mousepad, create a new file, enter complete postmortem HTML with all required sections, save it in Incident_Review, then open and export via LibreOffice.",
+  "action": {
+    "type": "keypress",
+    "keys": ["alt", "tab"]
+  }
+}

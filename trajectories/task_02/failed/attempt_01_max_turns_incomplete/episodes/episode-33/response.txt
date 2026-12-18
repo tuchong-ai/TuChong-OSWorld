@@ -1,0 +1,11 @@
+Find field now correctly has {{EXECUTIVE_SUMMARY}}. Now I'll fill the Replace field.
+
+{
+  "analysis": "Find field correctly shows {{EXECUTIVE_SUMMARY}}, Replace field is empty.",
+  "plan": "Click Replace field and type the executive summary text, then Replace All.",
+  "action": {
+    "type": "click",
+    "x": 668,
+    "y": 322
+  }
+}

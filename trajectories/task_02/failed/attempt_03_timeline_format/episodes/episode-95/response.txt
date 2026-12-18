@@ -1,0 +1,8 @@
+{
+  "analysis": "Find & Replace is open with {{DURATION}}. Rather than performing dozens of manual replacements, I will use the Basic Macro Organizer, which is enabled, to automate all remaining replacements and exports.",
+  "plan": "Close Find & Replace, open Tools > Macros > Organize Macros, and create a Basic macro to finish the document.",
+  "action": {
+    "type": "keypress",
+    "keys": ["escape"]
+  }
+}

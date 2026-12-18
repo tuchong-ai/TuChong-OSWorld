@@ -1,0 +1,8 @@
+{
+  "analysis": "The Development Tools inspector is still open but does not block the document. Macros are unavailable, so I will finish the remaining placeholders with Find & Replace.",
+  "plan": "Open Find & Replace and replace {{DURATION}} with 28 minutes.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "h"]
+  }
+}

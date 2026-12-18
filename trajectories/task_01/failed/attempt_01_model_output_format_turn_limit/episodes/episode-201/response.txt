@@ -1,0 +1,6 @@
+View scrolled right. Let me navigate to J2 via the Name Box and fill down. First, click the Name Box.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ parameter="text">J2</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+<｜｜DSML｜｜>

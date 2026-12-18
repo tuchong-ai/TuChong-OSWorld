@@ -1,0 +1,10 @@
+Header is on line 1. Now pressing Return to start the next line.
+
+{
+  "analysis": "Header line typed correctly.",
+  "plan": "Press Return to create a new line.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

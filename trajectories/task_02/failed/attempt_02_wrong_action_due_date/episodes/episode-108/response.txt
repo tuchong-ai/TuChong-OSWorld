@@ -1,0 +1,8 @@
+{
+  "analysis": "The filename text is selected in the Save As dialog. I will replace it with the exact required filename, then choose the Word document format.",
+  "plan": "Type Postmortem_INC-2291.docx to replace the selected filename, then set the file type dropdown to Word 2007-365 (.docx).",
+  "action": {
+    "type": "type",
+    "text": "Postmortem_INC-2291.docx"
+  }
+}

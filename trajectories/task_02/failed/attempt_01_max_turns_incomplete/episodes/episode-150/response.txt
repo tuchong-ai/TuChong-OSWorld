@@ -1,0 +1,8 @@
+{
+  "analysis": "Replace field is now empty for EVENT_4.",
+  "plan": "Type the customer impact event description, then click Replace All.",
+  "action": {
+    "type": "type",
+    "text": "Lena Fischer reported customer impact: 1,840 failed checkouts across the EU and US, approximately EUR 46,000 in delayed orders"
+  }
+}

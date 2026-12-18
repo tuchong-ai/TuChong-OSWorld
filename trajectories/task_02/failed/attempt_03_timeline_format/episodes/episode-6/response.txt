@@ -1,0 +1,8 @@
+{
+  "analysis": "policy_excerpt.txt opened but the text is not visible, likely because it is white or off-screen. Selecting all should reveal the text boundaries and possibly make it readable.",
+  "plan": "Select all text to inspect its extent.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "a"]
+  }
+}

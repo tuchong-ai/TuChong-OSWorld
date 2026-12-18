@@ -1,0 +1,3 @@
+Cursor is at I2. Let me move right to J2 and enter the amount conversion formula.
+
+{"analysis": "Headers done. Cursor at I2. FX rates: CAD=0.75, EUR=1.10, GBP=1.25, USD=1.00 in 'FX Rates' sheet A2:B5. Need J2 formula = ROUND(F2*VLOOKUP(G2,rates,2,0),2).", "plan": "Move Right to J2, type the amount formula, commit.", "action": {"type": "keypress", "keys": ["Right"]}}

@@ -1,0 +1,8 @@
+{
+  "analysis": "J1 is selected, visible near the right side. I will enter the Amount (USD) header.",
+  "plan": "Type 'Amount (USD)' into J1, press Enter, then enter the Duplicate? header in K1.",
+  "action": {
+    "type": "type",
+    "text": "Amount (USD)"
+  }
+}

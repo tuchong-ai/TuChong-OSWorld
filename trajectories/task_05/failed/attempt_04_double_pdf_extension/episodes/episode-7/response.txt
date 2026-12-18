@@ -1,0 +1,3 @@
+This is an INVOICE from NORTHWIND PAPER dated 2025-10-04. Let me close and check the next PDF.
+
+{"analysis": "a_invoice_scan.pdf: INVOICE, vendor NORTHWIND PAPER, date 2025-10-04. Classify as Invoices. Rename to INVOICE_NORTHWINDPAPER_2025-10-04.pdf.", "plan": "Close this viewer (Quit), then open invoice_draft.pdf to inspect.", "action": {"type": "click", "x": 776, "y": 777}}

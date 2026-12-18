@@ -1,0 +1,8 @@
+{
+  "analysis": "Executive summary is replaced. Find & Replace is still open; I will close it and open Organize Macros, which should provide access to the Basic IDE for bulk replacement.",
+  "plan": "Close Find & Replace, then use Tools > Macros > Organize Macros > Basic.",
+  "action": {
+    "type": "keypress",
+    "keys": ["escape"]
+  }
+}

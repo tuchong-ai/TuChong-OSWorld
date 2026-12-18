@@ -1,0 +1,1 @@
+{"analysis":"The three report files are cut and ready to move together.","plan":"Navigate to Triage/Reports and paste the reports unchanged.","action":{"type":"keypress","keys":["ctrl","l"]}}

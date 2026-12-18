@@ -1,0 +1,11 @@
+The Insert menu is open. I'll click "Chart..." precisely.
+
+{
+  "analysis": "Insert menu is open; Chart... is the second item at approximately y=94.",
+  "plan": "Click Chart... to open the chart wizard.",
+  "action": {
+    "type": "click",
+    "x": 126,
+    "y": 94
+  }
+}

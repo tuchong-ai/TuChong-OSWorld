@@ -1,0 +1,7 @@
+J1 is selected. Let me type the two headers.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="type">
+<｜｜DSML｜｜ parameter="text">Amount (USD)</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

@@ -1,0 +1,11 @@
+Find = EVENT_1, Replace = incident opened description. Clicking Replace All.
+
+{
+  "analysis": "Values ready for EVENT_1 replacement.",
+  "plan": "Click Replace All.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

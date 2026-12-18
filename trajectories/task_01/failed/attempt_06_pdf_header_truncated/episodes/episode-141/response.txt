@@ -1,0 +1,3 @@
+C1 cleared. Now enter the SUMIFS formula in B2.
+
+{"analysis":"C1 cleared. Now enter clean SUMIFS formula in B2.","plan":"Click B2, type SUMIFS combining Paid+Approved with dept and NO duplicate criteria.","action":{"type":"click","x":165,"y":168,"button":"left"}}

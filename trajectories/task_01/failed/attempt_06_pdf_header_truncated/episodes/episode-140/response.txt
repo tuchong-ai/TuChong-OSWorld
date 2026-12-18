@@ -1,0 +1,3 @@
+C1 still has the diagnostic. Delete it first, then enter B2 formula.
+
+{"analysis":"C1 has diagnostic SUM formula. Clear it, then enter SUMIFS in B2.","plan":"Delete C1, then click B2 and enter the SUMIFS formula.","action":{"type":"keypress","keys":["Delete"]}}

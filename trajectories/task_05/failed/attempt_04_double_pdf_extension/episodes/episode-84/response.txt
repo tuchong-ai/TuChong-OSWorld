@@ -1,0 +1,3 @@
+The location bar is active. Let me select all and type the Duplicates path.
+
+{"analysis": "Location bar active. Select all and type Duplicates path.", "plan": "Ctrl+A, type Duplicates path, Enter.", "action": {"type": "keypress", "keys": ["ctrl", "a"]}}

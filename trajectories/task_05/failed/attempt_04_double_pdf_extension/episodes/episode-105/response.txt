@@ -1,0 +1,3 @@
+Path typed correctly. Press Enter.
+
+{"analysis": "Contracts path shown. Press Enter.", "plan": "Press Enter to navigate to Contracts folder.", "action": {"type": "keypress", "keys": ["Return"]}}

@@ -1,0 +1,8 @@
+Clicking individual cells isn't registering reliably. Let me try a double-click on cell I1.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="double_click">
+<｜｜DSML｜｜ parameter name="x" string="false">1130</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter name="y" string="false">133</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

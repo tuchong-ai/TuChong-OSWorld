@@ -1,0 +1,10 @@
+The Invoices folder is empty and ready. I'll paste the cut invoice file here.
+
+{
+  "analysis": "Inside Triage/Invoices which is empty. The invoice file is on the clipboard.",
+  "plan": "Press Ctrl+V to paste the invoice into Invoices.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "v"]
+  }
+}

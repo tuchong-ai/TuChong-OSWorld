@@ -1,0 +1,1 @@
+{"analysis": "I need to reveal columns J/K to the right by scrolling horizontally.", "plan": "Scroll right using shift+scroll to view further columns.", "action": {"type": "scroll", "scroll_x": 800, "x": 600, "y": 479}}

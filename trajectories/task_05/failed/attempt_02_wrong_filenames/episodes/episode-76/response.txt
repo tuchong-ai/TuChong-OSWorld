@@ -1,0 +1,1 @@
+{"analysis":"The contract rename dialog shows the policy-compliant filename ending with _HARBOR_LLC_2025-11-01 while preserving the .pdf extension; the earlier part is scrolled out of view.","plan":"Confirm the rename, cut the renamed contract, and move it into Triage/Contracts.","action":{"type":"click","x":743,"y":484,"button":"left"}}

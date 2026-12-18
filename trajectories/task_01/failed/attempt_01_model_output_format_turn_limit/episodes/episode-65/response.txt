@@ -1,0 +1,8 @@
+The submenu isn't expanding with hover. Let me try clicking on the submenu arrow at the right edge of the Macros row.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">548</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter name="y" string="false">377</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

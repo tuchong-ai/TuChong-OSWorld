@@ -1,0 +1,1 @@
+{"analysis": "Cursor on line 7. Type scan_contract.pdf row.", "plan": "Type the contract row.", "action": {"type": "type", "text": "scan_contract.pdf,Triage/Contracts/CONTRACT_BLUEHARBORLLC_2025-11-01.pdf,Contracts,moved"}}

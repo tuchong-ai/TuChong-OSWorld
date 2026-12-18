@@ -1,0 +1,9 @@
+{
+  "analysis": "The DOCX is correctly saved as Postmortem_INC-2291.docx in Incident_Review. Next, export it as PDF.",
+  "plan": "Click the red Export Directly as PDF toolbar button, then choose the target filename/location in the PDF save dialog.",
+  "action": {
+    "type": "click",
+    "x": 345,
+    "y": 100
+  }
+}

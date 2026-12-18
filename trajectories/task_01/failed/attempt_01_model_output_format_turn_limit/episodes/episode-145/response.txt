@@ -1,0 +1,1 @@
+{"analysis": "I need to check the current screen state. My previous actions had parsing errors due to extra prose. I must output only clean JSON from now on.", "plan": "Wait briefly to observe the current screen state.", "action": {"type": "wait"}}

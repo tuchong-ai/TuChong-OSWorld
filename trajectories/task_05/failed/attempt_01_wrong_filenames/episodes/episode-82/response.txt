@@ -1,0 +1,10 @@
+{
+  "analysis": "notes_client_call.txt is selected.",
+  "plan": "Ctrl+click q4_metrics.md to add it to the selection.",
+  "action": {
+    "type": "click",
+    "x": 391,
+    "y": 151,
+    "modifier": "ctrl"
+  }
+}

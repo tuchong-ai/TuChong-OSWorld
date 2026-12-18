@@ -1,0 +1,3 @@
+Location bar active. Select all and type Contracts path.
+
+{"analysis": "Location bar active. Select all, type Contracts path.", "plan": "Triple-click to select, type Contracts path, Enter.", "action": {"type": "triple_click", "x": 458, "y": 70}}

@@ -1,0 +1,10 @@
+Report files are filed. Now I'll create the 2025-Q4-reports.zip archive containing these files at the root.
+
+{
+  "analysis": "Three report files are in Reports and appear selected. I need to create 2025-Q4-reports.zip in this folder.",
+  "plan": "Select all three files (Ctrl+A), then right-click to use 'Create Archive...'.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "a"]
+  }
+}

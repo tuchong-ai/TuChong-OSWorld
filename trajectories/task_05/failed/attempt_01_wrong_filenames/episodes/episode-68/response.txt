@@ -1,0 +1,8 @@
+{
+  "analysis": "The contract PDF is now filed in Triage/Contracts. Next I'll return to the Inbox to move the duplicate invoice.",
+  "plan": "Navigate to /home/oai/Inbox, cut invoice_draft.pdf, and paste it into Triage/Duplicates.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "l"]
+  }
+}

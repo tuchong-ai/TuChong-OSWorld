@@ -1,0 +1,8 @@
+{
+  "analysis": "The policy confirms Severity 1 criteria, required root cause category list, exact five timeline milestones, and constraints on action items.",
+  "plan": "Open raw_notes.txt from the same folder to gather incident details and agreed follow-ups.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "o"]
+  }
+}

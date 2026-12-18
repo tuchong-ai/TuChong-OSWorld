@@ -1,0 +1,1 @@
+{"analysis":"The Reports folder is open and empty, with the three report files still cut.","plan":"Paste the three report files into Reports, then move the two images into Media.","action":{"type":"keypress","keys":["ctrl","v"]}}

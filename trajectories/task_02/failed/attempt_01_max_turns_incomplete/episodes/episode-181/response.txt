@@ -1,0 +1,11 @@
+Find now shows the root cause explanation placeholder. Updating the Replace field.
+
+{
+  "analysis": "Find = {{ROOT_CAUSE_EXPLANATION}}, Replace = Configuration change (needs update).",
+  "plan": "Triple-click Replace field, Delete to clear, then type the explanation.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 320
+  }
+}

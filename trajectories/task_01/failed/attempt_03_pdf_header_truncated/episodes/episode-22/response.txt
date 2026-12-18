@@ -1,0 +1,1 @@
+{"analysis":"Name Box is active showing J1.","plan":"Press Enter to select J1, then type the Amount (USD) header.","action":{"type":"keypress","keys":["enter"]}}

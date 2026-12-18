@@ -1,0 +1,1 @@
+{"analysis":"On Transactions sheet. Need to verify Department column D and Invoice values match what the formula expects. Scroll left to see columns A-E.","plan":"Scroll left horizontally to reveal columns A through E.","action":{"type":"scroll","scroll_x":-500,"scroll_y":0}}

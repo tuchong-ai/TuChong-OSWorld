@@ -1,0 +1,9 @@
+{
+  "analysis": "Find & Replace is set to {{SHORT_TITLE}}. I will enter the descriptive checkout incident title.",
+  "plan": "Fill the Replace field with the short title and replace all.",
+  "action": {
+    "type": "click",
+    "x": 665,
+    "y": 320
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "analysis": "The cursor is placed in the blank document body. I will enter the postmortem one paragraph at a time, using Return to create proper paragraph breaks.",
+  "plan": "Type the title, then press Return.",
+  "action": {
+    "type": "type",
+    "text": "Incident Postmortem: INC-2291 - Checkout API Outage"
+  }
+}

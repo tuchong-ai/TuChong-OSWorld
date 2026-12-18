@@ -1,0 +1,7 @@
+Let me observe the current state to see where the cursor is after the Tab presses.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="wait">
+
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

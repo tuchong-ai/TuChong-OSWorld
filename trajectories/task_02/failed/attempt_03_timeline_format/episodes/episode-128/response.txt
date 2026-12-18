@@ -1,0 +1,8 @@
+{
+  "analysis": "A blank paragraph follows the Executive Summary. I will add Section 2 as separate paragraphs to preserve formatting.",
+  "plan": "Type the Severity and Impact heading, then add its value lines one by one.",
+  "action": {
+    "type": "type",
+    "text": "2. Severity and Impact"
+  }
+}

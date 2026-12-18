@@ -1,0 +1,3 @@
+Now I'm in Inbox. Let me start processing files. First, rename a_invoice_scan.pdf. Select it and press F2.
+
+{"analysis": "In Inbox with 8 files. Start with a_invoice_scan.pdf: rename then move to Invoices. Select it first.", "plan": "Click a_invoice_scan.pdf, press F2 to rename it to INVOICE_NORTHWINDPAPER_2025-10-04.pdf.", "action": {"type": "click", "x": 237, "y": 143}}

@@ -1,0 +1,10 @@
+{
+  "analysis": "The selection currently covers J2:J11, not through J13. Row 13 is lower than estimated.",
+  "plan": "Shift-click J13 to extend the selection, then press Ctrl+D to fill down.",
+  "action": {
+    "type": "click",
+    "x": 953,
+    "y": 392,
+    "modifier": "shift"
+  }
+}

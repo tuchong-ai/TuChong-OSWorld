@@ -1,0 +1,3 @@
+C4=0 but Engineering+Paid alone gives 935 (which is a non-duplicate). The "NO" criterion is failing. Let me count how many K cells equal "NO".
+
+{"analysis":"The NO duplicate criterion returns 0 unexpectedly. Need to inspect actual K column values on Transactions.","plan":"Test COUNTIF on K column, and check actual displayed values.","action":{"type":"type","text":"=COUNTIF(Transactions.K2:K13,\"NO\")"}}

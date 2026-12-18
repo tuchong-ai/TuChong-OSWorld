@@ -1,0 +1,8 @@
+{
+  "analysis": "Find field should now be fully selected after Ctrl+A.",
+  "plan": "Type the new placeholder {{EXECUTIVE_SUMMARY}} to replace the selection.",
+  "action": {
+    "type": "type",
+    "text": "{{EXECUTIVE_SUMMARY}}"
+  }
+}

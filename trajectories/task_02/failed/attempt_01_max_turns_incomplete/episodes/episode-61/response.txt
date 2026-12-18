@@ -1,0 +1,10 @@
+The type keeps landing in Find instead of Replace. I'll fix Find, then use Tab navigation to reach the Replace field.
+
+{
+  "analysis": "Find field now has '28 minutes' (mistyped again). Replace field remains empty. I'll select all in Find, restore the placeholder, then Tab 3 times to reach Replace field.",
+  "plan": "Ctrl+A to select Find content, type {{DURATION}}, then Tab x3 to focus Replace, then type the value.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "a"]
+  }
+}

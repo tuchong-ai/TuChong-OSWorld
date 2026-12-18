@@ -1,7 +1,77 @@
 # Changelog
 
-All notable changes to the public Tuchong-OSWorld demo dataset are documented
+All notable changes to the public Tuchong-OSWorld dataset are documented
 here. Versions follow the Tuchong-OSWorld dataset release version.
+
+## v3.1.0 — 2026-12-18
+
+Public release expansion: all five Tuchong-OSWorld 3.0 tasks are now public,
+and the real-model GUI trajectory dataset is included.
+
+### Added
+
+- `task_02_incident_postmortem` (LibreOffice Writer + Mousepad, L3, 70 fixed
+  checks) and `task_04_workshop_scheduling` (Chromium + ScheduleHub, L4, 26
+  fixed checks):
+  - Harbor-native packages under `harbor/tasks/`.
+  - OSWorld-compatible task JSONs under
+    `osworld/evaluation_examples/examples/libreoffice_writer/task_02.json` and
+    `osworld/evaluation_examples/examples/chrome/task_04.json`.
+  - Corresponding entries in `osworld/task_index.json`,
+    `osworld/task_images.json`, UUID lists, `harbor/dataset.toml`,
+    `images/images.jsonl`, `INDEX.jsonl`, and `bundle.json`.
+- Real-model trajectory dataset under `trajectories/`:
+  - **16 trajectories total** — **3 success trajectories** (official
+    `reward=1.0`: task_03, task_04, task_05) and **13 curated model-failure
+    trajectories** (validly graded rollouts with `reward<1.0` attributable to
+    model behavior; task_01 6, task_02 3, task_05 4).
+  - **2,232 WebP screenshots**; per-attempt `trajectory.json` (ATIF),
+    `episodes/`, `verifier/`, `artifacts/`, `final_answer.txt`, and `summary.json`.
+  - Per-task layout `trajectories/task_0X/{success,failed/<attempt_label>}/`;
+    each OSWorld task JSON's `trajectory` field points to the matching
+    `trajectories/task_0X` directory.
+  - `trajectories/MANIFEST.json` (counts, paths, per-file hashes),
+    `trajectories/README.md`, and `docs/TRAJECTORY_FORMAT.md` (definitions,
+    field reference, parsing/usage examples, integrity checks).
+- GitHub Release `v3.1.0` with the updated prebuilt `linux/arm64` image archive
+  covering the shared base and all five task images.
+
+### Changed
+
+- Public repository now exposes all five accepted 3.0 tasks (4 categories,
+  252 fixed verifier checks: 87 / 70 / 48 / 26 / 21; 380 estimated GUI actions;
+  difficulty labels L3 ×3, L4 ×2) in both Harbor-native and OSWorld-compatible
+  formats. Task packages keep version `3.0.0`; `v3.1.0` is the public
+  packaging/trajectory release version.
+- Updated `README.md`, `README.zh-CN.md`, `DATA_CARD.md`,
+  `DATA_CARD.zh-CN.md`, format/security/verifier/environment docs,
+  `harbor/README.md`, `osworld/README.md`, `images/README.md`, `NOTICE`,
+  `CITATION.cff`, `tools/verify_dataset.py`, `CHECKSUMS.sha256`, and
+  `bundle.json` for the five-task release and trajectory dataset.
+- `tools/verify_dataset.py` now validates the trajectory manifest, per-task
+  counts, ATIF JSON files, screenshot references, record metadata, and
+  `CHECKSUMS.sha256` coverage in addition to task/OSWorld consistency.
+- Public release evidence records 5/5 Harbor and 5/5 official OSWorld
+  Oracle/NOP checks, 104/104 verifier mutation cases, 14/14 guard security
+  cases, and 12/12 GUI/PyAutoGUI behavior cases on `linux/arm64`.
+
+### Not changed
+
+- Task instructions, environments, verifier code, expected-value files,
+  golden fixtures, and scoring logic for the five tasks are unchanged from the
+  accepted 3.0 artifacts.
+- `LICENSE` was not modified in this release (see the file for the current
+  license terms).
+- Guarded runtime remains verified on `linux/arm64` only; native `x86_64` is
+  NOT CERTIFIED and multi-model difficulty calibration has NOT been run.
+
+### Trajectory limitations
+
+- The trajectory collection is not task-balanced: `task_01` and `task_02` have
+  no official `reward=1.0` success trajectory in this release, and
+  model-failure examples are concentrated in `task_01`, `task_02`, and
+  `task_05`. Environment/tooling failures, aborted runs, and verifier
+  false-negative cases are excluded from `failed/`.
 
 ## v3.0.0 — 2026-12-18
 

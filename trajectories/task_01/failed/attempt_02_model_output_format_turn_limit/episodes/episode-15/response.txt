@@ -1,0 +1,1 @@
+{"analysis":"J1 is the active cell (whole column selected but active cell is J1).","plan":"Type the Amount (USD) header, then Tab to K1 for the Duplicate? header.","action":{"type":"type","text":"Amount (USD)"}}

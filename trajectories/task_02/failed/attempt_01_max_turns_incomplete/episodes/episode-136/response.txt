@@ -1,0 +1,10 @@
+The Replace field shows the previous owner name selected. I'll clear it before typing the new event text.
+
+{
+  "analysis": "Replace field content 'Daniel Okafor' is selected. To avoid autocomplete/prepend issues, clear it first.",
+  "plan": "Press Delete to clear the selected Replace field, then type the rollback description.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Delete"]
+  }
+}

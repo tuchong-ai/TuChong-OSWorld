@@ -1,0 +1,11 @@
+A1:B5 is selected. Now I'll insert a column chart via Insert > Chart.
+
+{
+  "analysis": "A1:B5 is selected (header + 4 departments). Insert a chart.",
+  "plan": "Click Insert menu, then Chart.",
+  "action": {
+    "type": "click",
+    "x": 210,
+    "y": 70
+  }
+}

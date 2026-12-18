@@ -1,0 +1,8 @@
+{
+  "analysis": "On empty line 8.",
+  "plan": "Type the warehouse_door.jpg row.",
+  "action": {
+    "type": "type",
+    "text": "warehouse_door.jpg,Triage/Media/warehouse_door.jpg,Media,moved"
+  }
+}

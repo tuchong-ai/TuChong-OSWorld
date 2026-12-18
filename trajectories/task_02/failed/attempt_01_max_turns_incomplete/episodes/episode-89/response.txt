@@ -1,0 +1,11 @@
+Find shows TIME_2. Now updating the Replace field to 08:53.
+
+{
+  "analysis": "Find = {{TIME_2}}, Replace still 08:42.",
+  "plan": "Triple-click Replace field to select its content.",
+  "action": {
+    "type": "triple_click",
+    "x": 600,
+    "y": 320
+  }
+}

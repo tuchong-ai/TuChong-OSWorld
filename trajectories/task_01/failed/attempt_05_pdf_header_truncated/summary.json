@@ -1,0 +1,29 @@
+{
+  "task_id": "task_01",
+  "record_type": "failure",
+  "failure_class": "model_capability",
+  "failure_subtype": "pdf_formatting",
+  "failure_label": "attempt_05_pdf_header_truncated",
+  "failure_description": "The exported PDF Transactions header was truncated by column width (Amount (UDuplicate?); only pdf_has_transactions_header failed; 86/87 checks passed.",
+  "model": "anthropic/deepseek-v4.1-flash",
+  "agent": "computer-1 v1.0.0",
+  "reward": 0.0,
+  "checks_passed": 86,
+  "checks_total": 87,
+  "goal_checks_passed": 83,
+  "goal_checks_total": 84,
+  "partial_score": 0.9881,
+  "early_termination_reason": "task_complete",
+  "trajectory_steps": 142,
+  "screenshot_count": 131,
+  "episode_log_count": 141,
+  "trajectory_sha256": "28cf3c812d6f71681bb9bfc6aa9fc5a2fa23e4479b07c7474fbe305d8c2e8e5b",
+  "failed_checks_preview": [
+    {
+      "name": "pdf_has_transactions_header",
+      "detail": "header_line='Txn ID Date Vendor Department Invoice # Amount Currency Payment Status Notes Amount (UDuplicate?'"
+    }
+  ],
+  "started_at": "2026-12-18T06:39:26.135051Z",
+  "finished_at": "2026-12-18T06:51:37.538056Z"
+}

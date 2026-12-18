@@ -1,0 +1,1 @@
+{"analysis":"B1 selected for the second header.","plan":"Type 'Approved USD' in B1.","action":{"type":"type","text":"Approved USD"}}

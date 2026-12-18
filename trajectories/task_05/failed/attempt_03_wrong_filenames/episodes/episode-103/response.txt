@@ -1,0 +1,10 @@
+The Compress dialog opened. I need to set the filename to 2025-Q4-reports and change the format to .zip.
+
+{
+  "analysis": "Compress dialog open, filename field has 'Reports' selected, format is .tar.gz. Need to set name to 2025-Q4-reports and format to .zip.",
+  "plan": "Type the new filename, then change the archive type dropdown to .zip.",
+  "action": {
+    "type": "type",
+    "text": "2025-Q4-reports"
+  }
+}

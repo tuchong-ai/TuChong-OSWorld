@@ -1,0 +1,1 @@
+{"analysis":"The Sparkline Properties dialog opened instead of the Chart wizard. Need cancel it and invoke Chart again accurately.","plan":"Close the Sparkline Properties dialog, then reopen Insert > Chart.","action":{"type":"click","x":756,"y":625,"button":"left"}}

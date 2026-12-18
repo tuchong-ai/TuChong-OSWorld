@@ -1,0 +1,8 @@
+{
+  "analysis": "Timeline heading is entered. Need add the five timeline milestone lines next.",
+  "plan": "Press Return, then type the first timeline milestone.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

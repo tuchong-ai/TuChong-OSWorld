@@ -1,0 +1,1 @@
+{"analysis":"Name Box contains A1:B5.","plan":"Confirm range selection, then insert a column chart.","action":{"type":"keypress","keys":["enter"]}}

@@ -1,0 +1,10 @@
+The Replace field shows "Lena Fischer" selected. Clearing it.
+
+{
+  "analysis": "Replace field 'Lena Fischer' is selected.",
+  "plan": "Press Delete to clear the field, then type the resolution event text.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Delete"]
+  }
+}

@@ -1,0 +1,5 @@
+<｜｜DSML｜｜ invoke name="type">
+  <text>/home/oai/Desktop</text>
+</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

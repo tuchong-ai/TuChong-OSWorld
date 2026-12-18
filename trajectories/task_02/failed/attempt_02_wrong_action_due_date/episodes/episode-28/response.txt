@@ -1,0 +1,8 @@
+{
+  "analysis": "The template is reported open (95 words/785 characters), but the Start Center overlay appears to obscure the document area.",
+  "plan": "Press Escape to dismiss any overlay and reveal the document.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Escape"]
+  }
+}

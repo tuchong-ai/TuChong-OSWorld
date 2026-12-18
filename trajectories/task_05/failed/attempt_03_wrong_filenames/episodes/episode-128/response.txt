@@ -1,0 +1,10 @@
+The New Empty File dialog is open with the name selected. I'll type the CSV filename.
+
+{
+  "analysis": "New Empty File dialog open on Desktop.",
+  "plan": "Type triage_report.csv and click Create.",
+  "action": {
+    "type": "type",
+    "text": "triage_report.csv"
+  }
+}

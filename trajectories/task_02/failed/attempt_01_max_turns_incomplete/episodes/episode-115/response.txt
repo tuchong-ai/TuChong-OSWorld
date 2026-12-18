@@ -1,0 +1,10 @@
+The Replace field text is highlighted/selected. Typing 'Priya Nair'.
+
+{
+  "analysis": "Replace field content is selected.",
+  "plan": "Type 'Priya Nair' to overwrite it, then click Replace All.",
+  "action": {
+    "type": "type",
+    "text": "Priya Nair"
+  }
+}

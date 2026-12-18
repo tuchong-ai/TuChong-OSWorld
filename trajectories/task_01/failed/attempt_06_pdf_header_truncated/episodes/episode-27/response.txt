@@ -1,0 +1,1 @@
+{"analysis":"J14 selected. Extend to J16 and clear.","plan":"Shift-click J16, then press Delete.","action":{"type":"click","x":569,"y":437,"button":"left","modifier":"shift"}}

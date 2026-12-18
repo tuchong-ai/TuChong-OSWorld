@@ -1,0 +1,1 @@
+{"analysis":"Sheet menu is open; Insert Sheet... is visible below Delete Page Break.","plan":"Click the Insert Sheet... menu item at the correct row.","action":{"type":"click","x":313,"y":218,"button":"left"}}

@@ -1,0 +1,1 @@
+{"analysis":"The duplicate invoice is now stored unchanged in Triage/Duplicates. Next is the contract, which needs renaming before moving to Contracts.","plan":"Return to the Inbox, select scan_contract.pdf, rename it to CONTRACT_BLUE_HARBOR_LLC_2025-11-01.pdf, then move it into Contracts.","action":{"type":"keypress","keys":["ctrl","l"]}}

@@ -1,0 +1,8 @@
+The click didn't switch tabs. Let me click directly on the FX Rates tab.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">261</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">757</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

@@ -1,0 +1,1 @@
+{"analysis":"Amount (USD) header is being entered in J1.","plan":"Commit it, then enter the conversion formula in J2.","action":{"type":"keypress","keys":["enter"]}}

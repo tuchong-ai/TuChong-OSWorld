@@ -1,0 +1,3 @@
+The text didn't change. Let me click into the field first, select all, and retype.
+
+{"analysis": "Filename field still shows 'Reports'. My type didn't register. Click into the field first.", "plan": "Click the filename field, Ctrl+A, type new name.", "action": {"type": "triple_click", "x": 588, "y": 339}}

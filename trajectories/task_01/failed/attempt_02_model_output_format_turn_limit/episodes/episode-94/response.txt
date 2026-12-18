@@ -1,0 +1,1 @@
+{"analysis":"K2 now uses the SUMPRODUCT formula showing NO. Rows K3:K13 still contain the old COUNTIFS formulas. I need to fill the new formula down.","plan":"Click K2, shift-click K13 to select K2:K13, then press Ctrl+D to fill down, then verify duplicate rows show YES.","action":{"type":"click","x":1038,"y":180}}

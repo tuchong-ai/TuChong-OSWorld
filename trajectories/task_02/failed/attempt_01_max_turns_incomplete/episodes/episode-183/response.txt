@@ -1,0 +1,10 @@
+The Replace field is now empty. Typing the root cause explanation.
+
+{
+  "analysis": "Replace field is clear for ROOT_CAUSE_EXPLANATION.",
+  "plan": "Type the root cause explanation text, then click Replace All.",
+  "action": {
+    "type": "type",
+    "text": "Release cfg-4417 contained a bad configuration change that set retry_timeout_ms to 50, causing the checkout API error rate to surge. The change was rolled back to restore service."
+  }
+}

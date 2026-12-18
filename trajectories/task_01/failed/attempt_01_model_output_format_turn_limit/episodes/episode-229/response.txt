@@ -1,0 +1,1 @@
+{"analysis": "J2 is selected with the working formula =ROUND(F2*VLOOKUP(G2,'FX Rates'.$A$2:$B$5,2,0),2). I'll copy it and fill down to J13.", "plan": "Copy J2 with Ctrl+C.", "action": {"type": "keypress", "keys": ["ctrl", "c"]}}

@@ -1,0 +1,10 @@
+Find field correct. I'll use Alt+R to focus the Replace field reliably.
+
+{
+  "analysis": "Find = {{DURATION}}, Replace = 'Severity 1'. Alt+R should focus Replace field.",
+  "plan": "Press Alt+R to focus the Replace field.",
+  "action": {
+    "type": "keypress",
+    "keys": ["alt", "r"]
+  }
+}

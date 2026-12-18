@@ -1,0 +1,11 @@
+Find = TIME_5, Replace = 09:10. Clicking Replace All.
+
+{
+  "analysis": "Values ready for TIME_5 replacement.",
+  "plan": "Click Replace All.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

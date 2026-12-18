@@ -1,0 +1,8 @@
+{
+  "analysis": "The new document contains the completed title. I will build the report in clean paragraphs, starting with the Executive Summary heading.",
+  "plan": "Insert paragraph breaks and type the Executive Summary heading.",
+  "action": {
+    "type": "keypress",
+    "keys": ["enter", "enter"]
+  }
+}

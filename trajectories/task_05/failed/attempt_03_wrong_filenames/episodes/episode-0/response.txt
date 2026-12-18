@@ -1,0 +1,8 @@
+{
+  "analysis": "Policy is visible. I need to inspect the Inbox contents and organize them according to the instructions. I will open the file manager.",
+  "plan": "Open the GNOME application overview and launch the Files application.",
+  "action": {
+    "type": "keypress",
+    "keys": ["super"]
+  }
+}

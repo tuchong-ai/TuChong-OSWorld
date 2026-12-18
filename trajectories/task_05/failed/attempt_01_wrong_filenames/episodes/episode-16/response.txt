@@ -1,0 +1,8 @@
+{
+  "analysis": "The Invoices folder has been created inside Triage.",
+  "plan": "Create the Contracts folder next.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "shift", "n"]
+  }
+}

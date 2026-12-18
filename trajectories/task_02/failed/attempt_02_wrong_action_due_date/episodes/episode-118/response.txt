@@ -1,0 +1,9 @@
+{
+  "analysis": "The file type dropdown is open; the correct Word 2007-365 (.docx) entry is at y≈573.",
+  "plan": "Click precisely on 'Word 2007-365 (.docx)' at y=573, verify the field shows it, then click Save.",
+  "action": {
+    "type": "click",
+    "x": 445,
+    "y": 573
+  }
+}

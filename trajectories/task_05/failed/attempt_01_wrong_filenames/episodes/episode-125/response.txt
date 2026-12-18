@@ -1,0 +1,8 @@
+{
+  "analysis": "The cursor is on the second line of the CSV document.",
+  "plan": "Type the first data row for a_invoice_scan.pdf.",
+  "action": {
+    "type": "type",
+    "text": "a_invoice_scan.pdf,Triage/Invoices/INVOICE_NORTHWIND_PAPER_2025-10-04.pdf,Invoices,moved"
+  }
+}

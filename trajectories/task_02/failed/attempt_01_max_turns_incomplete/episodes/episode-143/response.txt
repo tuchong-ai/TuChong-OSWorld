@@ -1,0 +1,10 @@
+The Replace field is now empty. Typing the owner name.
+
+{
+  "analysis": "Replace field is clear for OWNER_3.",
+  "plan": "Type 'Daniel Okafor', then press Delete to clear any autocomplete remainder, then Replace All.",
+  "action": {
+    "type": "type",
+    "text": "Daniel Okafor"
+  }
+}

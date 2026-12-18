@@ -1,0 +1,7 @@
+The FX Rates are: CAD=0.75, EUR=1.10, GBP=1.25, USD=1.00. Now I'll return to the Transactions sheet to add the new columns.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="keypress">
+<｜｜DSML｜｜ parameter name="keys" string="false">["ctrl", "Page_Up"]</｜｜DSML｜｜>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

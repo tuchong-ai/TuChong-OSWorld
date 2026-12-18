@@ -1,0 +1,1 @@
+{"analysis": "Location bar active in Duplicates folder.", "plan": "Type Inbox path and press Enter.", "action": {"type": "type", "text": "/home/oai/Inbox"}}

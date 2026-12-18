@@ -1,0 +1,9 @@
+{
+  "analysis": "A save confirmation dialog is shown for the modified template. The changes should be discarded to restore the clean template.",
+  "plan": "Click 'Don't Save', then reopen the original template.docx.",
+  "action": {
+    "type": "click",
+    "x": 626,
+    "y": 450
+  }
+}

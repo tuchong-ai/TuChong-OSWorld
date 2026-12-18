@@ -1,0 +1,9 @@
+{
+  "analysis": "warehouse_door.jpg is a distinct warehouse sign image. All 8 files inspected: no other duplicates besides the two invoice PDFs. Now I will close the viewer and begin renaming the kept invoice PDF.",
+  "plan": "Close image viewer, select a_invoice_scan.pdf, rename it to INVOICE_NORTHWIND_PAPER_2025-10-04.pdf via F2, then move it to Triage/Invoices.",
+  "action": {
+    "type": "click",
+    "x": 1263,
+    "y": 13
+  }
+}

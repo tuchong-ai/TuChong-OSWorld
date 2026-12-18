@@ -1,0 +1,3 @@
+The toolbar changed (chart editing mode). A chart may be in progress. Let me check the current state by pressing Escape and re-examining.
+
+{"analysis":"Toolbar switched to drawing/chart editing tools—possibly a chart got inserted. Need to verify.","plan":"Click outside to deselect, look for any inserted chart object.","action":{"type":"keypress","keys":["Escape"]}}

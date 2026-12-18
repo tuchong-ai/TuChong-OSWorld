@@ -1,0 +1,8 @@
+{
+  "analysis": "Mouse clicks near the menu bar are toggling the header instead of the menu. I will open the Tools menu with the keyboard.",
+  "plan": "Press Alt+T to open the Tools menu, then choose Macros.",
+  "action": {
+    "type": "keypress",
+    "keys": ["alt", "t"]
+  }
+}

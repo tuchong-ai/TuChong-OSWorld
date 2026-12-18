@@ -1,0 +1,8 @@
+K2 contains "NO". Now shift-click K13 to select the fill range.
+
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter name="x" string="false">1038</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="y" string="false">392</｜｜DSML｜｜ parameter>
+<｜｜DSML｜｜ parameter name="modifier" string="true">shift</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

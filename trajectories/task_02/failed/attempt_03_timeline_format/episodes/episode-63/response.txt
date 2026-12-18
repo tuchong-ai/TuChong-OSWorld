@@ -1,0 +1,9 @@
+{
+  "analysis": "The Tools menu is open, showing the Macros submenu entry.",
+  "plan": "Click Macros to open the submenu, then select Edit Macros.",
+  "action": {
+    "type": "click",
+    "x": 395,
+    "y": 445
+  }
+}

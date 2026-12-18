@@ -1,0 +1,1 @@
+{"analysis":"Now on J1. I'll enter the Amount (USD) header, then the Duplicate? header, followed by formulas.","plan":"Type header in J1, move to K1, enter Duplicate? header, then populate J2/K2 and fill down.","action":{"type":"type","text":"Amount (USD)"}}

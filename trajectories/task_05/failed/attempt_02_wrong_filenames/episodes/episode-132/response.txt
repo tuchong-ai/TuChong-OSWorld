@@ -1,0 +1,1 @@
+{"analysis":"The cursor is on a blank line after the contract row.","plan":"Type the vendor_quote.txt report row, then press Return for the first media row.","action":{"type":"type","text":"vendor_quote.txt,Triage/Reports/vendor_quote.txt,Reports,moved"}}

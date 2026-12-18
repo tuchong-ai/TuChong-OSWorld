@@ -1,0 +1,18 @@
+{
+  "task_id": "task_03",
+  "record_type": "success",
+  "model": "anthropic/deepseek-v4.1-flash",
+  "agent": "computer-1 v1.0.0",
+  "reward": 1.0,
+  "checks_passed": 48,
+  "checks_total": 48,
+  "goal_checks_passed": 25,
+  "goal_checks_total": 25,
+  "partial_score": 1.0,
+  "early_termination_reason": "task_complete",
+  "trajectory_steps": 52,
+  "screenshot_count": 52,
+  "trajectory_sha256": "ae729c2c1767ff14a631491a6170d89bbf556d1f1eff22467ec00f4730bf4219",
+  "started_at": "2026-12-18T06:39:26.183913Z",
+  "finished_at": "2026-12-18T06:42:31.044983Z"
+}

@@ -1,0 +1,8 @@
+The formula is stuck in edit mode. Let me click on a different cell to force commit.
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="click">
+<｜｜DSML｜｜ parameter="x" string="false">300</｜｜DSML｜｜>
+<｜｜DSML｜｜ parameter="y" string="false">300</｜｜DSML｜｜>
+</｜｜DSML｜｜>
+</｜｜DSML｜｜>

@@ -1,0 +1,5 @@
+<｜｜DSML｜｜function_calls>
+<｜｜DSML｜｜invoke name="action">
+{"type": "type", "text": "source_filename,destination_relative_path,category,action"}
+</｜｜DSML｜｜invoke>
+</｜｜DSML｜｜function_calls>

@@ -1,0 +1,8 @@
+{
+  "analysis": "All three report files are selected (notes_client_call.txt, q4_metrics.md, vendor_quote.txt).",
+  "plan": "Cut them, navigate to Triage/Reports, and paste.",
+  "action": {
+    "type": "keypress",
+    "keys": ["ctrl", "x"]
+  }
+}

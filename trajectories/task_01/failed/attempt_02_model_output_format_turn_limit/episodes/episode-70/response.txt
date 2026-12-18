@@ -1,0 +1,1 @@
+{"analysis":"K3:K13 was selected without the source cell. I need to select K2:K13 including K2 which has the formula.","plan":"Click K2, then shift-click K13 to select the full range, then Ctrl+D to fill down.","action":{"type":"click","x":1038,"y":180}}

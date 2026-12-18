@@ -1,0 +1,1 @@
+{"analysis":"A2 unchanged. I'll use keyboard navigation: Ctrl+Home, then nine Right presses to reach J1.","plan":"Ctrl+Home to A1, press Right 9 times to J1.","action":{"type":"keypress","keys":["ctrl","home"]}}

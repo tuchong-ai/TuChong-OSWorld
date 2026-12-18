@@ -1,0 +1,1 @@
+{"analysis":"Click landed on B4; need B2.","plan":"Click B2, enter the SUMPRODUCT formula, then fill down.","action":{"type":"click","x":165,"y":168,"button":"left"}}

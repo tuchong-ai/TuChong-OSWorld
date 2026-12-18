@@ -1,0 +1,11 @@
+Find = OWNER_1, Replace = Priya Nair. Clicking Replace All.
+
+{
+  "analysis": "Values ready for OWNER_1 replacement.",
+  "plan": "Click Replace All.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

@@ -1,0 +1,11 @@
+The PDF Options dialog is open with All range selected. I'll click Export.
+
+{
+  "analysis": "PDF Options dialog open; Range is set to All which exports the entire workbook.",
+  "plan": "Click Export, then set destination filename to Vendor_Ledger_Reviewed.pdf in Documents.",
+  "action": {
+    "type": "click",
+    "x": 920,
+    "y": 534
+  }
+}

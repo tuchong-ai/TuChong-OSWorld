@@ -1,0 +1,3 @@
+Let me test with a simple cross-sheet sum in D1 to diagnose.
+
+{"analysis":"B2 returns 0. Testing simple cross-sheet SUM in D1 to isolate whether cross-sheet refs work.","plan":"Click D1, enter =SUM(Transactions.J2:J13), check result.","action":{"type":"click","x":268,"y":152,"button":"left"}}

@@ -1,0 +1,8 @@
+{
+  "analysis": "The Macros submenu is open with Run Macro highlighted. One Down should select Edit Macros.",
+  "plan": "Press Down to move to Edit Macros, then Return.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Down", "Return"]
+  }
+}

@@ -1,0 +1,3 @@
+A4 = Finance. Continue to A5 for Sales.
+
+{"action":{"type":"keypress","keys":["Return"]},"analysis":"A4 Finance set, A5 next.","plan":"Enter Sales in A5. TOTAL already at A6."}

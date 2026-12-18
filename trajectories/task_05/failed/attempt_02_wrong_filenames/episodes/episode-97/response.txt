@@ -1,0 +1,1 @@
+{"analysis":"The archive-format dropdown is open with .zip at the bottom of the list.","plan":"Select .zip so the archive is named 2025-Q4-reports.zip.","action":{"type":"click","x":766,"y":544,"button":"left"}}

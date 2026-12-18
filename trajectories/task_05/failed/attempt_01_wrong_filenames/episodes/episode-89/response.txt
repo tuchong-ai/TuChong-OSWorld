@@ -1,0 +1,9 @@
+{
+  "analysis": "The three report files are pasted in Triage/Reports and still selected. I need to create 2025-Q4-reports.zip containing these files while keeping the originals.",
+  "plan": "Right-click the selection to open the context menu and choose the Compress option.",
+  "action": {
+    "type": "right_click",
+    "x": 239,
+    "y": 151
+  }
+}

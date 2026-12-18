@@ -1,0 +1,1 @@
+{"analysis":"The insert-sheet plus icon appears at about y=771 within the zoom crop, not 786. Need click the icon directly.","plan":"Click the plus icon at x=104,y=771 to insert a new sheet.","action":{"type":"click","x":104,"y":771,"button":"left"}}

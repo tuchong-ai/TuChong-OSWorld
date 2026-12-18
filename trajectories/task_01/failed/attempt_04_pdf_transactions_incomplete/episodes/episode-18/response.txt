@@ -1,0 +1,8 @@
+{
+  "analysis": "K2 is active. Move to J2 to enter the USD conversion formula.",
+  "plan": "Press Left to J2, type the ROUND/VLOOKUP formula referencing FX Rates, then press Enter.",
+  "action": {
+    "type": "keypress",
+    "keys": ["left"]
+  }
+}

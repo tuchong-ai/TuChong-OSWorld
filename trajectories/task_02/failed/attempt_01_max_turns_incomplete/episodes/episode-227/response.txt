@@ -1,0 +1,9 @@
+{
+  "analysis": "Find = ACTION_2 placeholder, Replace = action 2 text.",
+  "plan": "Click Replace All to apply the second action item text.",
+  "action": {
+    "type": "click",
+    "x": 850,
+    "y": 363
+  }
+}

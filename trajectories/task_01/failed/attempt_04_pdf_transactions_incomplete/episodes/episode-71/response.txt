@@ -1,0 +1,8 @@
+{
+  "analysis": "A3 contains Facilities. Continue entering remaining department labels.",
+  "plan": "Press Enter, type Finance, Enter, Sales, Enter, TOTAL.",
+  "action": {
+    "type": "keypress",
+    "keys": ["Return"]
+  }
+}

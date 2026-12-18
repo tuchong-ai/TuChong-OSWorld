@@ -1,0 +1,3 @@
+B2:C6 selected. Press Delete to clear all stale values.
+
+{"analysis":"Range B2:C6 selected with stray values.","plan":"Clear with Delete, then re-enter clean formulas in B2:B5 and B6 SUM.","action":{"type":"keypress","keys":["Delete"]}}

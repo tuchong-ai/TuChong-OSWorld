@@ -1,0 +1,33 @@
+{
+  "task_id": "task_05",
+  "record_type": "failure",
+  "failure_class": "model_capability",
+  "failure_subtype": "wrong_filename_or_extension",
+  "failure_label": "attempt_04_double_pdf_extension",
+  "failure_description": "The contract file was saved as CONTRACT_BLUEHARBORLLC_2025-11-01.pdf.pdf (duplicate .pdf extension); 2 checks failed; 19/21 checks passed.",
+  "model": "anthropic/deepseek-v4.1-flash",
+  "agent": "computer-1 v1.0.0",
+  "reward": 0.0,
+  "checks_passed": 19,
+  "checks_total": 21,
+  "goal_checks_passed": 18,
+  "goal_checks_total": 20,
+  "partial_score": 0.9,
+  "early_termination_reason": "task_complete",
+  "trajectory_steps": 202,
+  "screenshot_count": 199,
+  "episode_log_count": 201,
+  "trajectory_sha256": "a98b09209bc6fd3a0e8fb017c3da30942744fca5e25d9e09d209192264ce6bf4",
+  "failed_checks_preview": [
+    {
+      "name": "triage_exact_file_set",
+      "detail": "missing=['Contracts/CONTRACT_BLUEHARBORLLC_2025-11-01.pdf'] extra=['Contracts/CONTRACT_BLUEHARBORLLC_2025-11-01.pdf.pdf']"
+    },
+    {
+      "name": "contract_pdf_valid_content",
+      "detail": "cannot parse contract PDF: [Errno 2] No such file or directory: '/home/oai/Documents/Triage/Contracts/CONTRACT_BLUEHARBORLLC_2025-11-01.pdf'"
+    }
+  ],
+  "started_at": "2026-12-18T06:54:13.528982Z",
+  "finished_at": "2026-12-18T07:08:03.190220Z"
+}

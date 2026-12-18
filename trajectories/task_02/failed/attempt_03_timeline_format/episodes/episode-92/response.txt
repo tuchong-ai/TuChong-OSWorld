@@ -1,0 +1,8 @@
+{
+  "analysis": "Macros are disabled, so I will finish using the working Find & Replace dialog one placeholder at a time.",
+  "plan": "Close the Tools menu, open Find & Replace, and replace the remaining fields: duration, failed checkouts, estimated impact, timeline, root cause, and action items.",
+  "action": {
+    "type": "keypress",
+    "keys": ["escape"]
+  }
+}
