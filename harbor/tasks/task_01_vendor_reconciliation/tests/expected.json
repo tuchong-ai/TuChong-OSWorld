@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "transaction_headers": [
+    "Txn ID",
+    "Date",
+    "Vendor",
+    "Department",
+    "Invoice #",
+    "Amount",
+    "Currency",
+    "Payment Status",
+    "Notes"
+  ],
+  "initial_tx": [
+    [
+      "T-1001",
+      "2025-10-02",
+      "Northwind Paper",
+      "Facilities",
+      "NW-2201",
+      1200.0,
+      "USD",
+      "Paid",
+      "office supplies"
+    ],
+    [
+      "T-1002",
+      "2025-10-03",
+      "Helios Cloud",
+      "Engineering",
+      "HC-8841",
+      850.0,
+      "EUR",
+      "Paid",
+      "compute"
+    ],
+    [
+      "T-1003",
+      "2025-10-05",
+      "Northwind Paper",
+      "Facilities",
+      "NW-2201",
+      1200.0,
+      "USD",
+      "Paid",
+      "duplicate submission"
+    ],
+    [
+      "T-1004",
+      "2025-10-06",
+      "Brightline Travel",
+      "Sales",
+      "BT-5510",
+      640.0,
+      "GBP",
+      "Approved",
+      "conference"
+    ],
+    [
+      "T-1005",
+      "2025-10-07",
+      "Helios Cloud",
+      "Engineering",
+      "HC-8841",
+      850.0,
+      "EUR",
+      "Cancelled",
+      "later duplicate"
+    ],
+    [
+      "T-1006",
+      "2025-10-09",
+      "Acme Legal",
+      "Finance",
+      "AL-3302",
+      2000.0,
+      "CAD",
+      "Approved",
+      "retainer"
+    ],
+    [
+      "T-1007",
+      "2025-10-10",
+      "Northwind Paper",
+      "Facilities",
+      "NW-2201",
+      1200.0,
+      "USD",
+      "Approved",
+      "third copy"
+    ],
+    [
+      "T-1008",
+      "2025-10-11",
+      "Brightline Travel",
+      "Sales",
+      "BT-5512",
+      420.0,
+      "GBP",
+      "Paid",
+      "client visit"
+    ],
+    [
+      "T-1009",
+      "2025-10-12",
+      "Helios Cloud",
+      "Engineering",
+      "HC-8850",
+      300.0,
+      "USD",
+      "Approved",
+      "storage"
+    ],
+    [
+      "T-1010",
+      "2025-10-14",
+      "Acme Legal",
+      "Finance",
+      "AL-3302",
+      2000.0,
+      "CAD",
+      "Paid",
+      "duplicate invoice"
+    ],
+    [
+      "T-1011",
+      "2025-10-15",
+      "Brightline Travel",
+      "Sales",
+      "BT-5512",
+      420.0,
+      "GBP",
+      "Cancelled",
+      "duplicate submission"
+    ],
+    [
+      "T-1012",
+      "2025-10-17",
+      "Northwind Paper",
+      "Facilities",
+      "NW-2205",
+      450.0,
+      "USD",
+      "Paid",
+      "toner"
+    ]
+  ],
+  "initial_fx_headers": [
+    "Currency",
+    "USD per unit"
+  ],
+  "initial_fx": [
+    [
+      "CAD",
+      0.75
+    ],
+    [
+      "EUR",
+      1.1
+    ],
+    [
+      "GBP",
+      1.25
+    ],
+    [
+      "USD",
+      1.0
+    ]
+  ],
+  "expected_usd": {
+    "T-1001": 1200.0,
+    "T-1002": 935.0,
+    "T-1003": 1200.0,
+    "T-1004": 800.0,
+    "T-1005": 935.0,
+    "T-1006": 1500.0,
+    "T-1007": 1200.0,
+    "T-1008": 525.0,
+    "T-1009": 300.0,
+    "T-1010": 1500.0,
+    "T-1011": 525.0,
+    "T-1012": 450.0
+  },
+  "expected_dup": {
+    "T-1001": "NO",
+    "T-1002": "NO",
+    "T-1003": "YES",
+    "T-1004": "NO",
+    "T-1005": "YES",
+    "T-1006": "NO",
+    "T-1007": "YES",
+    "T-1008": "NO",
+    "T-1009": "NO",
+    "T-1010": "YES",
+    "T-1011": "YES",
+    "T-1012": "NO"
+  },
+  "expected_summary": [
+    [
+      "Engineering",
+      1235.0
+    ],
+    [
+      "Facilities",
+      1650.0
+    ],
+    [
+      "Finance",
+      1500.0
+    ],
+    [
+      "Sales",
+      1325.0
+    ]
+  ],
+  "expected_total": 5710.0
+}

@@ -1,0 +1,7 @@
+Vendor quote summary
+Vendor: Northwind Paper
+Quote reference: NP-Q-5521
+Validity: 30 days from 2025-11-01
+
+Item: A4 copy paper, 500-sheet packs
+Quoted unit price: $11.25 per pack for orders of 20 or more packs.

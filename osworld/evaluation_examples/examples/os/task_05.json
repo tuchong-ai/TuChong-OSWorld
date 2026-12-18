@@ -1,0 +1,37 @@
+{
+  "id": "917728c9-d6f6-53cb-9f3d-77e60376889a",
+  "snapshot": "osw_v2_task_05",
+  "instruction": "Please follow the Inbox Triage Policy on the Desktop to organize everything in your Inbox using the desktop file manager, text editor, PDF viewer, and archive manager. Complete all filing, renaming, duplicate handling, archiving, and reporting steps required by the policy, and leave the Inbox empty when you are done. Work entirely through the desktop GUI applications; no terminal is available.",
+  "source": "Tuchong AI Lab (Tuchong-OSWorld v3.0.0)",
+  "config": [
+    {
+      "type": "sleep",
+      "parameters": {
+        "seconds": 0.5
+      }
+    }
+  ],
+  "trajectory": "trajectories/task_05",
+  "related_apps": [
+    "os"
+  ],
+  "evaluator": {
+    "func": "osw_task_verifier",
+    "result": {
+      "type": "osw_artifact_bundle",
+      "paths": [
+        "home/oai/Documents/Triage",
+        "home/oai/Desktop/triage_report.csv",
+        "home/oai/Inbox",
+        "home/oai/Desktop/triage_policy.txt"
+      ]
+    },
+    "options": {
+      "task_id": "task_05",
+      "task_dir": "harbor/tasks/task_05_inbox_triage"
+    }
+  },
+  "proxy": false,
+  "fixed_ip": false,
+  "possibility_of_env_change": "low"
+}

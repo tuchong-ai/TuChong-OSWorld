@@ -1,0 +1,29 @@
+[
+  {
+    "task_id": "task_01",
+    "task_json": "osworld/evaluation_examples/examples/libreoffice_calc/task_01.json",
+    "task_dir": "harbor/tasks/task_01_vendor_reconciliation",
+    "solution": "harbor/tasks/task_01_vendor_reconciliation/solution/solve.sh",
+    "image": "osw-v3-task_01:latest",
+    "category": "libreoffice_calc",
+    "uuid": "225cdfa1-318a-5b95-881d-6fac622f0b96"
+  },
+  {
+    "task_id": "task_03",
+    "task_json": "osworld/evaluation_examples/examples/chrome/task_03.json",
+    "task_dir": "harbor/tasks/task_03_order_exceptions",
+    "solution": "harbor/tasks/task_03_order_exceptions/solution/solve.sh",
+    "image": "osw-v3-task_03:latest",
+    "category": "chrome",
+    "uuid": "7847b4cd-67e2-5919-ae0c-c4b79bbd379b"
+  },
+  {
+    "task_id": "task_05",
+    "task_json": "osworld/evaluation_examples/examples/os/task_05.json",
+    "task_dir": "harbor/tasks/task_05_inbox_triage",
+    "solution": "harbor/tasks/task_05_inbox_triage/solution/solve.sh",
+    "image": "osw-v3-task_05:latest",
+    "category": "os",
+    "uuid": "917728c9-d6f6-53cb-9f3d-77e60376889a"
+  }
+]

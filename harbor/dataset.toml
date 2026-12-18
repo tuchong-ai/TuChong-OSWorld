@@ -1,0 +1,21 @@
+# Tuchong-OSWorld v3.0.0 public demo dataset manifest
+# Task digest = sha256 over sorted (relative_path + "\0" + file_sha256 + "\n") entries
+[dataset]
+name = "tuchong-ai-lab/tuchong-osworld-demo-v3"
+version = "3.0.0"
+description = "Public demo subset of Tuchong-OSWorld 3.0.0: three OSWorld-compatible GUI tasks with guarded Harbor-native packages, OSWorld task JSONs and a strict/compat adapter"
+keywords = [ "osworld", "computer-use", "gui", "benchmark", "v3",]
+[[dataset.authors]]
+name = "Tuchong AI Lab"
+
+[[tasks]]
+name = "tuchong-ai-lab/osw-01-vendor-reconciliation"
+digest = "sha256:80a3b65fdcc49697c1139abaa2dfd701a8c9e05d6c79c7e75078e4056c361ba7"
+
+[[tasks]]
+name = "tuchong-ai-lab/osw-03-order-exceptions"
+digest = "sha256:191243f27190cefc073dc165fea4fa7c65b215ef0921b4523fe78f3b45deeb33"
+
+[[tasks]]
+name = "tuchong-ai-lab/osw-05-inbox-triage"
+digest = "sha256:990601ee8b314fd161ca09416716a4537351d5bf279f7790c54b57eeed3d67ce"

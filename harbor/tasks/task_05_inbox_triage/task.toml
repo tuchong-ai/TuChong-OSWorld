@@ -1,0 +1,47 @@
+schema_version = "1.4"
+artifacts = [
+  "/home/oai/Documents/Triage",
+  "/home/oai/Desktop/triage_report.csv",
+  "/home/oai/Inbox",
+  "/home/oai/Desktop/triage_policy.txt",
+]
+
+[task]
+name = "tuchong-ai-lab/osw-05-inbox-triage"
+version = "3.0.0"
+description = "Triage a desktop inbox of mixed PDFs, notes and images according to a Desktop policy: classify, rename, deduplicate, archive reports, and produce a sorted CSV manifest using GUI applications only."
+authors = [{ name = "Tuchong AI Lab" }]
+keywords = ["gui", "computer-use", "file-manager", "thunar", "archive", "desktop-os", "osworld-native"]
+
+[metadata]
+category = "os"
+track = "gui_computer_use"
+task_type = "osworld_task"
+difficulty = "L3"
+related_apps = ["thunar", "mousepad", "xpdf", "ristretto", "file-roller"]
+osworld_category = "os"
+osworld_snapshot = "inbox_triage_v2"
+osworld_related_apps = ["os"]
+osworld_source = "authors"
+osworld_proxy = false
+osworld_fixed_ip = false
+osworld_possibility_of_env_change = "low"
+osworld_evaluator_analog = "custom verifier (file tree + byte-level golden + archive + CSV checks)"
+osworld_native_task = "osworld/evaluation_examples/examples/os/task_05.json"
+estimated_actions = 90
+process_guard = "landlock+ptrace-seccomp-guard"
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[agent]
+user = "oai"
+timeout_sec = 4200.0
+
+[environment]
+docker_image = "osw-v3-task_05:latest"
+build_timeout_sec = 3600.0
+cpus = 2
+memory_mb = 4096
+network_mode = "no-network"

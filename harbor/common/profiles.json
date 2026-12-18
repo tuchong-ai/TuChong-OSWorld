@@ -1,0 +1,93 @@
+{
+  "libreoffice": {
+    "exec": [
+      "/usr/lib/libreoffice/program/oosplash"
+    ],
+    "allow_exec": [
+      "/usr/lib/libreoffice",
+      "/usr/lib/ure",
+      "/usr/lib/*-linux-gnu",
+      "/lib/*-linux-gnu",
+      "/usr/bin/mousepad"
+    ],
+    "allow_connect_tcp": [],
+    "allow_bind_tcp": []
+  },
+  "chromium": {
+    "exec": [
+      "/usr/lib/chromium/chromium"
+    ],
+    "allow_exec": [
+      "/usr/lib/chromium",
+      "/usr/lib/*-linux-gnu",
+      "/lib/*-linux-gnu"
+    ],
+    "allow_connect_tcp": [
+      8000
+    ],
+    "allow_bind_tcp": []
+  },
+  "mousepad": {
+    "exec": [
+      "/usr/bin/mousepad"
+    ],
+    "allow_exec": [
+      "/usr/bin/mousepad",
+      "/usr/lib/*-linux-gnu",
+      "/lib/*-linux-gnu"
+    ],
+    "allow_connect_tcp": [],
+    "allow_bind_tcp": []
+  },
+  "desktop-t05": {
+    "exec": [
+      "/usr/bin/thunar"
+    ],
+    "allow_exec": [
+      "/usr/bin/thunar",
+      "/usr/bin/mousepad",
+      "/usr/bin/xpdf",
+      "/usr/bin/ristretto",
+      "/usr/bin/exo-open",
+      "/usr/libexec/thunar-archive-plugin",
+      "/usr/lib/thunar-archive-plugin",
+      "/usr/lib/xfce4",
+      "/usr/lib/*-linux-gnu",
+      "/lib/*-linux-gnu"
+    ],
+    "allow_connect_tcp": [],
+    "allow_bind_tcp": []
+  },
+  "archive-t05": {
+    "exec": [
+      "/usr/bin/file-roller"
+    ],
+    "allow_exec": [
+      "/usr/bin/file-roller",
+      "/usr/bin/zip",
+      "/usr/bin/unzip",
+      "/usr/bin/mv",
+      "/usr/bin/rm",
+      "/usr/libexec/thunar-archive-plugin",
+      "/usr/lib/xfce4",
+      "/usr/lib/*-linux-gnu",
+      "/lib/*-linux-gnu"
+    ],
+    "allow_connect_tcp": [],
+    "allow_bind_tcp": []
+  },
+  "osworld-controller": {
+    "exec": [
+      "/usr/bin/python3"
+    ],
+    "allow_exec": [
+      "/usr/bin/python3",
+      "/usr/bin/xdotool",
+      "/usr/lib/*-linux-gnu",
+      "/lib/*-linux-gnu"
+    ],
+    "allow_connect_tcp": [],
+    "allow_bind_tcp": [],
+    "deny_fs_writes": true
+  }
+}

@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Local validation / runtime outputs
+validation/
+*.log
+harbor/runs/
+
+# Release image archives (distributed via GitHub Releases, not git)
+images/*.tar.zst
+images/*.tar

@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: >-
+  If this dataset supports your research, please cite it using the
+  following metadata.
+title: 'TuChong-OSWorld 3.0: Public Demo Release (v3.0.0)'
+authors:
+  - name: Tuchong AI Lab
+type: dataset
+date-released: '2026-12-18'
+version: 'v3.0.0'
+repository-code: 'https://github.com/tuchong-ai/TuChong-OSWorld'
+abstract: >-
+  TuChong-OSWorld is an OSWorld-compatible GUI and computer-use benchmark
+  with executable desktop tasks, guarded environments, and deterministic
+  fixed-checklist verifiers. This public demo release contains three tasks
+  from Tuchong-OSWorld 3.0 spanning LibreOffice Calc reconciliation,
+  browser-based ERP order resolution, and desktop inbox triage with archive
+  handling, provided in Harbor-native and OSWorld-compatible formats.
+  Difficulty labels are rubric-based; multi-model calibration has not been
+  run. The guarded runtime is verified on linux/arm64.
+keywords:
+  - osworld
+  - computer-use
+  - gui-agent
+  - benchmark
+  - dataset
+  - desktop-automation
+  - llm-evaluation
+license: Other
+license-url: 'https://github.com/tuchong-ai/TuChong-OSWorld/blob/main/LICENSE'

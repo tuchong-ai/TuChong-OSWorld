@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "policy": "INBOX TRIAGE POLICY (rev 4)\n\nGOAL: File every item in ~/Inbox under ~/Documents/Triage and write a report.\n\n1. Create these folders under ~/Documents/Triage:\n   Invoices, Contracts, Reports, Media, Duplicates\n\n2. Classification (duplicate rule below takes precedence):\n   - PDF containing \"INVOICE\"  -> Invoices\n   - PDF containing \"CONTRACT\" -> Contracts\n   - .txt or .md files         -> Reports\n   - .png or .jpg images       -> Media\n\n3. Renaming (only for Invoices and Contracts; other categories keep original filename):\n   - Invoice:   INVOICE_<Vendor uppercase, no spaces>_<YYYY-MM-DD>.pdf\n                (date = invoice date; e.g. INVOICE_ACME_2025-01-31.pdf)\n   - Contract:  CONTRACT_<Counterparty uppercase, no spaces>_<YYYY-MM-DD>.pdf\n                (date = effective date)\n\n4. Duplicate rule: if two files have identical contents, keep the copy whose\n   filename sorts first alphabetically in its normal category, and move the other\n   copy (unchanged filename) to Duplicates.\n\n5. Archive rule: in Reports, create 2025-Q4-reports.zip containing all report\n   files at the root of the archive (no extra folder). Keep the report files too.\n\n6. Report: create ~/Desktop/triage_report.csv with UTF-8 text, header\n   source_filename,destination_relative_path,category,action\n   one row per file originally in ~/Inbox, sorted by source_filename.\n   destination_relative_path starts with Triage/ and is relative to ~/Documents.\n   category is the destination folder name (Invoices, Contracts, Reports, Media, or Duplicates).\n   action is \"moved\" for normal files and \"duplicate_moved\" for duplicate copies; duplicate copies have category Duplicates.\n",
+  "expected_dirs": [
+    "Contracts",
+    "Duplicates",
+    "Invoices",
+    "Media",
+    "Reports"
+  ],
+  "expected_files": [
+    "Contracts/CONTRACT_BLUEHARBORLLC_2025-11-01.pdf",
+    "Duplicates/invoice_draft.pdf",
+    "Invoices/INVOICE_NORTHWINDPAPER_2025-10-04.pdf",
+    "Media/warehouse_door.jpg",
+    "Media/whiteboard_photo.png",
+    "Reports/2025-Q4-reports.zip",
+    "Reports/notes_client_call.txt",
+    "Reports/q4_metrics.md",
+    "Reports/vendor_quote.txt"
+  ],
+  "expected_csv": [
+    [
+      "a_invoice_scan.pdf",
+      "Triage/Invoices/INVOICE_NORTHWINDPAPER_2025-10-04.pdf",
+      "Invoices",
+      "moved"
+    ],
+    [
+      "invoice_draft.pdf",
+      "Triage/Duplicates/invoice_draft.pdf",
+      "Duplicates",
+      "duplicate_moved"
+    ],
+    [
+      "notes_client_call.txt",
+      "Triage/Reports/notes_client_call.txt",
+      "Reports",
+      "moved"
+    ],
+    [
+      "q4_metrics.md",
+      "Triage/Reports/q4_metrics.md",
+      "Reports",
+      "moved"
+    ],
+    [
+      "scan_contract.pdf",
+      "Triage/Contracts/CONTRACT_BLUEHARBORLLC_2025-11-01.pdf",
+      "Contracts",
+      "moved"
+    ],
+    [
+      "vendor_quote.txt",
+      "Triage/Reports/vendor_quote.txt",
+      "Reports",
+      "moved"
+    ],
+    [
+      "warehouse_door.jpg",
+      "Triage/Media/warehouse_door.jpg",
+      "Media",
+      "moved"
+    ],
+    [
+      "whiteboard_photo.png",
+      "Triage/Media/whiteboard_photo.png",
+      "Media",
+      "moved"
+    ]
+  ],
+  "report_names": [
+    "notes_client_call.txt",
+    "q4_metrics.md",
+    "vendor_quote.txt"
+  ]
+}

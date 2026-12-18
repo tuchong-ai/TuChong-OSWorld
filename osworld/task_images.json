@@ -1,0 +1,17 @@
+{
+  "task_01": {
+    "image": "osw-v3-task_01:latest",
+    "task_dir": "harbor/tasks/task_01_vendor_reconciliation",
+    "category": "libreoffice_calc"
+  },
+  "task_03": {
+    "image": "osw-v3-task_03:latest",
+    "task_dir": "harbor/tasks/task_03_order_exceptions",
+    "category": "chrome"
+  },
+  "task_05": {
+    "image": "osw-v3-task_05:latest",
+    "task_dir": "harbor/tasks/task_05_inbox_triage",
+    "category": "os"
+  }
+}

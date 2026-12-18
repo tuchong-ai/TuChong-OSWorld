@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#111c33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="0.5" stop-color="#10b981"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+
+  <!-- subtle grid -->
+  <g stroke="#1e293b" stroke-width="1" opacity="0.35">
+    <path d="M160 0V640M320 0V640M480 0V640M640 0V640M800 0V640M960 0V640M1120 0V640"/>
+    <path d="M0 80H1280M0 448H1280"/>
+  </g>
+
+  <!-- brand -->
+  <text x="96" y="132" font-family="'Helvetica Neue','PingFang SC',Arial,sans-serif" font-size="23" font-weight="600" letter-spacing="8" fill="#60a5fa">TUCHONG AI LAB</text>
+  <rect x="96" y="148" width="120" height="7" rx="3.5" fill="url(#accent)"/>
+
+  <!-- main title -->
+  <text x="96" y="226" font-family="'Helvetica Neue','PingFang SC',Arial,sans-serif" font-size="70" font-weight="700" fill="#f8fafc">TuChong-OSWorld</text>
+
+  <!-- subtitles -->
+  <text x="96" y="278" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif" font-size="27" fill="#94a3b8">面向真实桌面环境的 GUI / Computer-Use 智能体评测基准</text>
+  <text x="96" y="314" font-family="'Helvetica Neue',Arial,sans-serif" font-size="20" fill="#64748b">Executable desktop tasks · Guarded environments · Fixed-checklist verifiers · Harbor + OSWorld</text>
+
+  <!-- stat chips -->
+  <g font-family="'Helvetica Neue',Arial,sans-serif">
+    <g>
+      <rect x="96" y="348" width="244" height="96" rx="14" fill="#16213a" stroke="#243050"/>
+      <text x="218" y="390" font-size="36" font-weight="700" fill="#60a5fa" text-anchor="middle">3</text>
+      <text x="218" y="422" font-size="18" fill="#cbd5e1" text-anchor="middle">Demo Tasks</text>
+    </g>
+    <g>
+      <rect x="364" y="348" width="244" height="96" rx="14" fill="#16213a" stroke="#243050"/>
+      <text x="486" y="390" font-size="36" font-weight="700" fill="#34d399" text-anchor="middle">3</text>
+      <text x="486" y="422" font-size="18" fill="#cbd5e1" text-anchor="middle">App Categories</text>
+    </g>
+    <g>
+      <rect x="632" y="348" width="244" height="96" rx="14" fill="#16213a" stroke="#243050"/>
+      <text x="754" y="390" font-size="36" font-weight="700" fill="#a78bfa" text-anchor="middle">156</text>
+      <text x="754" y="422" font-size="18" fill="#cbd5e1" text-anchor="middle">Fixed Verifier Checks</text>
+    </g>
+    <g>
+      <rect x="900" y="348" width="244" height="96" rx="14" fill="#16213a" stroke="#243050"/>
+      <text x="1022" y="390" font-size="32" font-weight="700" fill="#fbbf24" text-anchor="middle">arm64</text>
+      <text x="1022" y="422" font-size="18" fill="#cbd5e1" text-anchor="middle">Verified Runtime</text>
+    </g>
+  </g>
+
+  <!-- format tags -->
+  <g font-family="'SF Mono',Menlo,Consolas,monospace" font-size="20">
+    <rect x="96" y="484" width="196" height="42" rx="8" fill="none" stroke="#3b82f6"/>
+    <text x="194" y="512" fill="#93c5fd" text-anchor="middle">Harbor-native</text>
+    <rect x="310" y="484" width="224" height="42" rx="8" fill="none" stroke="#10b981"/>
+    <text x="422" y="512" fill="#6ee7b7" text-anchor="middle">OSWorld-compatible</text>
+    <rect x="552" y="484" width="196" height="42" rx="8" fill="none" stroke="#8b5cf6"/>
+    <text x="650" y="512" fill="#c4b5fd" text-anchor="middle">Oracle 1.0</text>
+    <rect x="766" y="484" width="196" height="42" rx="8" fill="none" stroke="#f59e0b"/>
+    <text x="864" y="512" fill="#fcd34d" text-anchor="middle">NOP 0.0</text>
+  </g>
+
+  <!-- footer -->
+  <text x="96" y="592" font-family="'Helvetica Neue',Arial,sans-serif" font-size="19" fill="#64748b">v3.0.0 Public Demo · github.com/tuchong-ai/TuChong-OSWorld</text>
+</svg>
