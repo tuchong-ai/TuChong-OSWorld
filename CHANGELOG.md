@@ -3,6 +3,59 @@
 All notable changes to the public Tuchong-OSWorld dataset are documented
 here. Versions follow the Tuchong-OSWorld dataset release version.
 
+## v3.2.0 — 2026-12-22
+
+Recorded-run release: full-length continuous GUI recordings for all five tasks,
+with synchronized success trajectories, alignment maps, verifier results, and
+artifacts from the same Harbor executions.
+
+### Added
+
+- `recordings/task_01` … `recordings/task_05`: one recorded trial per task, each
+  containing `recording.mp4` (continuous real-X11 desktop capture, 1280×800,
+  15 fps target, H.264/yuv420p, mouse cursor drawn), `trajectory.json` (original
+  ATIF-v1.8 trajectory from the same trial), `screenshot_*.webp`,
+  `alignment.json`, `alignment_verification.json`, `recording_metadata.json`,
+  `summary.json`, `verifier/`, `artifacts/`, and a task `README.md`.
+- `recordings/MANIFEST.json` and `recordings/README.md`: machine-readable index
+  (counts, video parameters, per-file SHA-256) and usage documentation.
+- `docs/RECORDING_FORMAT.md`: capture method, video parameters, trajectory
+  fields, alignment semantics, verification method, and limitations.
+- Root `README.md` / `README.zh-CN.md`: Recorded Runs section with per-task
+  Trajectory, Recording, Result links and video parameter tables.
+- `INDEX.jsonl`, `bundle.json`, `DATA_CARD*.md`: v3.2.0 release metadata,
+  recording paths, rewards, check counts, durations, and sizes.
+- `tools/verify_dataset.py`: recorded-run dataset validation (manifest, task
+  directories, trajectories, screenshot references, video hashes, alignment,
+  per-file manifest hashes, INDEX/bundle consistency).
+
+### Recorded results
+
+- `task_01` — reward 0.00 (86/87 checks), 124 trajectory steps, 124 screenshots, 10:06 video (20.5 MB).
+- `task_02` — reward 1.00 (70/70 checks), 141 trajectory steps, 135 screenshots, 16:33 video (42.6 MB).
+- `task_03` — reward 1.00 (48/48 checks), 46 trajectory steps, 46 screenshots, 2:41 video (20.3 MB).
+- `task_04` — reward 1.00 (26/26 checks), 70 trajectory steps, 69 screenshots, 4:57 video (33.8 MB).
+- `task_05` — reward 1.00 (21/21 checks), 165 trajectory steps, 165 screenshots, 13:58 video (11.9 MB).
+
+### Notes
+
+- Task packages remain version `3.0.0`; instructions, initialization scripts,
+  guards, verifiers, expected values, and scoring logic are unchanged from
+  v3.1.0. The capture environment was a recording-only overlay (adds `ffmpeg`
+  and a screen recorder to the exact v3.1.0 task images).
+- Recordings are continuous `ffmpeg x11grab` captures of the real Xvfb desktop
+  from environment initialization to Harbor container shutdown — not
+  screenshot slideshows, trajectory replays, or edited highlights. Raw
+  fragmented captures are retained outside the repository; published MP4s are
+  lossless stream-copy remuxes or documented one-pass size-cap transcodes.
+- The v3.1.0 historical trajectory dataset under `trajectories/` (3 success +
+  13 model-failure trajectories) is preserved unchanged.
+- `LICENSE` scope wording was extended to cover the v3.2.0 Tuchong-authored
+  recordings, trajectories, and alignment metadata; third-party components and
+  model outputs remain governed by their own terms.
+- Post-v3.1.0 documentation corrections (`02c11be`) are included in this
+  release.
+
 ## Unreleased — post-v3.1.0 audit documentation corrections
 
 - Corrected v3.0.0 leftovers in `README.md` / `README.zh-CN.md` (five task

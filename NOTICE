@@ -1,4 +1,4 @@
-Tuchong-OSWorld v3.1.0 — Public Release
+Tuchong-OSWorld v3.2.0 — Public Release
 ========================================
 
 Copyright (c) 2026 Tuchong AI Lab. All rights reserved.
@@ -6,13 +6,16 @@ Copyright (c) 2026 Tuchong AI Lab. All rights reserved.
 This repository contains the public release of Tuchong-OSWorld 3.0.0: all five
 independently runnable, verifier-checked OSWorld-compatible GUI tasks provided
 in both Harbor-native and OSWorld-compatible formats, the shared guarded
-desktop runtime definitions and compatibility adapter, and a real-model GUI
+desktop runtime definitions and compatibility adapter, a v3.1.0 real-model GUI
 trajectory dataset (3 success trajectories and 13 curated model-failure
-trajectories).
+trajectories), and the v3.2.0 recorded-run dataset (continuous desktop MP4
+recordings, synchronized trajectories, alignment metadata, and verifier results
+for all five tasks).
 
 The task content, verifiers, environment definitions, adapters, trajectory
-data, and documentation are proprietary works of Tuchong AI Lab licensed under
-the TuChong-OSWorld 3.0 Public Demo Dataset License (see LICENSE).
+data, screen recordings, alignment metadata, and documentation are proprietary
+works of Tuchong AI Lab licensed under the TuChong-OSWorld 3.0 Public Demo
+Dataset License (see LICENSE).
 
 The task environments are built from public Debian bookworm packages and
 third-party open-source applications. Those components remain under their own

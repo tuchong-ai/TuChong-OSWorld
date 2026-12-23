@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "task_id": "task_04",
+  "task_name": "Workshop Scheduling",
+  "record_type": "success",
+  "run": {
+    "job_name": "osw_record_20261222_t04_r1",
+    "trial_name": "task_04_workshop_scheduling__8XRde8g",
+    "trial_id": "f40141aa-549a-40d3-a7b8-656c1c100b09",
+    "task_name": "tuchong-ai-lab/osw-04-workshop-scheduling",
+    "model": "anthropic/deepseek-v4.1-flash",
+    "agent": {
+      "name": "computer-1",
+      "version": "1.0.0",
+      "model_name": "anthropic/deepseek-v4.1-flash"
+    },
+    "trajectory_schema": "ATIF-v1.8",
+    "session_id": "af8d6d19-220e-48a1-9a74-b461be2d921e",
+    "started_at": "2026-12-22T11:26:13.502928Z",
+    "finished_at": "2026-12-22T11:31:28.409628Z",
+    "reward_valid": true,
+    "reward": 1.0,
+    "checks_passed": 26,
+    "checks_total": 26,
+    "partial_score": 1.0,
+    "goal_checks_passed": 15,
+    "goal_checks_total": 15,
+    "early_termination_reason": "task_complete",
+    "n_episodes": 69,
+    "trajectory_steps": 70,
+    "screenshot_count": 69,
+    "final_answer": "Scheduled Q1 Launch Readiness Workshop for Fri 13 Feb 2026, 14:00–15:30 UTC in Atlas with Amara Okafor, Ben Sato, Carla Mendes, and Priya Nair. Temporary hold removed; video link https://meet.harbor.test/q1-launch included.",
+    "exception": null
+  },
+  "video": {
+    "file": "recording.mp4",
+    "sha256": "5292a2de599cc1a8e82a65b009f4d4f9421e52b97c0e7ebe2781de44d81d2be7",
+    "size_bytes": 35444558,
+    "container_format": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration_seconds": 297.0,
+    "video_codec": "h264",
+    "pix_fmt": "yuv420p",
+    "width": 1280,
+    "height": 800,
+    "r_frame_rate": "15/1",
+    "avg_frame_rate": "15/1",
+    "frame_count": "4455",
+    "bit_rate": "954735",
+    "recording_started_utc": "2026-12-22T11:26:18.387280Z",
+    "recording_ended_utc": "2026-12-22T11:31:17.443357Z",
+    "recording_ended_source": "recorder_last_heartbeat_or_video_end_fallback",
+    "capture_method": "Continuous ffmpeg x11grab screen capture of the real Xvfb :1 desktop (1280x800, 15 fps target, wall-clock timestamps, libx264 ultrafast CRF 20, yuv420p, mouse cursor drawn) recorded as fragmented MP4 from GUI initialization until environment shutdown. The raw capture is retained outside the repository; see published_encoding for how recording.mp4 was produced from it.",
+    "published_encoding": {
+      "mode": "lossless_stream_copy_remux",
+      "source": "raw fragmented capture",
+      "video_codec": "h264 (unchanged bitstream)"
+    },
+    "raw_capture": {
+      "format": "fragmented-mp4 (libx264, same bitstream as recording.mp4)",
+      "sha256": "4005b216956e673f241d29984ab67e935f3ecd06e6c32c3949ef12cdc5a65e6a",
+      "size_bytes": 35476247,
+      "duration_seconds": 297.0,
+      "retained_at": "local capture archive (outside repository)"
+    },
+    "coverage": {
+      "video_start_before_first_step": true,
+      "video_end_after_last_step": false,
+      "start_lead_seconds": 5.653,
+      "video_end_minus_last_step_seconds": -2.058,
+      "recorder_end_minus_last_step_seconds": -0.002,
+      "recorder_end_minus_video_end_seconds": 2.056,
+      "final_screenshot": "screenshot_ep68.webp",
+      "final_frame_vs_last_screenshot_mae": 1.6037,
+      "final_frame_vs_last_screenshot_correlation": 0.996883,
+      "final_frame_matches_last_screenshot": true,
+      "video_covers_trajectory": true
+    }
+  },
+  "files": {
+    "trajectory": "trajectory.json",
+    "trajectory_sha256": "b6407ac9fd015fbe0774f40d76025443f555383d96d9da8819a588cfb6e5e4ee",
+    "alignment": "alignment.json",
+    "recording_metadata": "recording_metadata.json",
+    "verifier": "verifier/",
+    "artifacts": "artifacts/"
+  },
+  "alignment_verification": {
+    "agent_steps_checked": 67,
+    "skipped_non_full_frame_screenshots": 1,
+    "mean_corr_at_claimed_time": 0.99928,
+    "min_corr_at_claimed_time": 0.99572,
+    "fraction_steps_corr_ge_0.95_at_claimed_time": 1.0,
+    "distinctive_local_lag_median_seconds": 0.414,
+    "distinctive_p50_abs_local_lag_seconds": 0.91,
+    "fraction_distinctive_local_lag_within_1s": 0.5522
+  }
+}

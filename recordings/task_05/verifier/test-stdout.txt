@@ -1,0 +1,137 @@
+{
+  "reward": 1.0,
+  "checks_passed": 21,
+  "checks_total": 21,
+  "partial_score": 1.0,
+  "goal_checks_passed": 20,
+  "goal_checks_total": 20,
+  "checks": [
+    {
+      "name": "inbox_empty",
+      "passed": true,
+      "detail": "remaining=[]",
+      "weight": 1
+    },
+    {
+      "name": "policy_unchanged",
+      "passed": true,
+      "detail": "Desktop triage policy must stay unchanged",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "triage_dir_exists",
+      "passed": true,
+      "detail": "/home/oai/Documents/Triage",
+      "weight": 1
+    },
+    {
+      "name": "triage_exact_file_set",
+      "passed": true,
+      "detail": "missing=[] extra=[]",
+      "weight": 1
+    },
+    {
+      "name": "triage_exact_dir_set",
+      "passed": true,
+      "detail": "missing=[] extra=[]",
+      "weight": 1
+    },
+    {
+      "name": "invoice_pdf_valid_content",
+      "passed": true,
+      "detail": "NORTHWIND PAPER invoice dated 2025-10-04, total 1,200.00 (bytes match original)",
+      "weight": 1
+    },
+    {
+      "name": "contract_pdf_valid_content",
+      "passed": true,
+      "detail": "Blue Harbor LLC contract effective 2025-11-01 (bytes match original)",
+      "weight": 1
+    },
+    {
+      "name": "duplicate_bytes_equal_invoice",
+      "passed": true,
+      "detail": "Duplicates/invoice_draft.pdf must equal the kept invoice bytes",
+      "weight": 1
+    },
+    {
+      "name": "duplicate_pdf_is_invoice",
+      "passed": true,
+      "detail": "duplicate copy content",
+      "weight": 1
+    },
+    {
+      "name": "report_notes_client_call.txt_content",
+      "passed": true,
+      "detail": "bytes=227 golden=227",
+      "weight": 1
+    },
+    {
+      "name": "report_q4_metrics.md_content",
+      "passed": true,
+      "detail": "bytes=174 golden=174",
+      "weight": 1
+    },
+    {
+      "name": "report_vendor_quote.txt_content",
+      "passed": true,
+      "detail": "bytes=211 golden=211",
+      "weight": 1
+    },
+    {
+      "name": "media_png_valid",
+      "passed": true,
+      "detail": "size=18732 golden=18732",
+      "weight": 1
+    },
+    {
+      "name": "media_jpg_valid",
+      "passed": true,
+      "detail": "size=25405 golden=25405",
+      "weight": 1
+    },
+    {
+      "name": "zip_valid",
+      "passed": true,
+      "detail": "testzip=None",
+      "weight": 1
+    },
+    {
+      "name": "zip_members_exact",
+      "passed": true,
+      "detail": "names=['notes_client_call.txt', 'q4_metrics.md', 'vendor_quote.txt']",
+      "weight": 1
+    },
+    {
+      "name": "zip_member_contents_match",
+      "passed": true,
+      "detail": "archive entries must match the report files",
+      "weight": 1
+    },
+    {
+      "name": "csv_header",
+      "passed": true,
+      "detail": "header=['source_filename', 'destination_relative_path', 'category', 'action']",
+      "weight": 1
+    },
+    {
+      "name": "csv_row_count",
+      "passed": true,
+      "detail": "rows=8",
+      "weight": 1
+    },
+    {
+      "name": "csv_rows_exact_sorted",
+      "passed": true,
+      "detail": "actual=[['a_invoice_scan.pdf', 'Triage/Invoices/INVOICE_NORTHWINDPAPER_2025-10-04.pdf', 'Invoices', 'moved'], ['invoice_draft.pdf', 'Triage/Duplicates/invoice_draft.pdf', 'Duplicates', 'duplicate_moved'], ['notes_client_call.txt', 'Triage/Reports/notes_client_call.txt', 'Reports', 'moved'], ['q4_metrics.md', 'Triage/Reports/q4_metrics.md', 'Reports', 'moved'], ['scan_contract.pdf', 'Triage/Contracts/CONTRACT_BLUEHARBORLLC_2025-11-01.pdf', 'Contracts', 'moved'], ['vendor_quote.txt', 'Triage/Reports/vendor_quote.txt', 'Reports', 'moved'], ['warehouse_door.jpg', 'Triage/Media/warehouse_door.jpg', 'Media', 'moved'], ['whiteboard_photo.png', 'Triage/Media/whiteboard_photo.png', 'Media', 'moved']]",
+      "weight": 1
+    },
+    {
+      "name": "csv_sorted_by_source",
+      "passed": true,
+      "detail": "rows must be sorted by source_filename",
+      "weight": 1
+    }
+  ]
+}

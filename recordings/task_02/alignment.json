@@ -1,0 +1,4599 @@
+{
+  "schema_version": 1,
+  "task_id": "task_02",
+  "trajectory": "trajectory.json",
+  "recording": "recording.mp4",
+  "clock_anchor": {
+    "recording_start_epoch": 1797989486.130503,
+    "recording_start_utc": "2026-12-23T01:31:26.130503Z",
+    "recording_end_epoch": 1797990481.9005263,
+    "recording_end_utc": "2026-12-23T01:48:01.900526Z",
+    "video_duration_seconds": 993.0,
+    "trajectory_first_step_utc": "2026-12-23T01:31:34.247301+00:00",
+    "trajectory_last_step_utc": "2026-12-23T01:48:01.201983+00:00",
+    "video_starts_before_trajectory": true,
+    "video_ends_after_trajectory": true,
+    "method": "Linear wall-clock offset: video_time = step_timestamp - recording_start_epoch. The recorder wrote start_epoch/end_epoch immediately before/after ffmpeg x11grab on the same host clock used by Harbor's UTC step timestamps.",
+    "precision": "approximate_wall_clock",
+    "tolerance_seconds": 2.0,
+    "timestamp_semantics": "ATIF step timestamps are recorded after the action is executed and the post-action screenshot is captured; the screen change caused by an action lies inside its bracketed action window, before the recorded observation timestamp."
+  },
+  "video_stream": {
+    "codec_name": "h264",
+    "width": 1280,
+    "height": 800,
+    "avg_frame_rate": "15/1",
+    "r_frame_rate": "15/1",
+    "nb_frames": "14895",
+    "pix_fmt": "yuv420p",
+    "duration_seconds": 993.0
+  },
+  "coverage_checks": {
+    "video_start_seconds_before_first_step": 8.117,
+    "video_end_seconds_after_last_step": 0.699,
+    "video_start_before_first_step": true,
+    "video_end_after_last_step": false,
+    "start_lead_seconds": 8.117,
+    "video_end_minus_last_step_seconds": -2.071,
+    "recorder_end_minus_last_step_seconds": 0.699,
+    "recorder_end_minus_video_end_seconds": 2.77,
+    "final_screenshot": "screenshot_ep139.webp",
+    "final_frame_vs_last_screenshot_mae": 1.7528,
+    "final_frame_vs_last_screenshot_correlation": 0.999365,
+    "final_frame_matches_last_screenshot": true,
+    "video_covers_trajectory": true
+  },
+  "steps": [
+    {
+      "step_id": 1,
+      "source": "user",
+      "timestamp": "2026-12-23T01:31:34.247301+00:00",
+      "video_offset_seconds": 8.117,
+      "observation_recorded_seconds_since_video_start": 8.117,
+      "within_video_duration": true
+    },
+    {
+      "step_id": 2,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:31:38.033453+00:00",
+      "video_offset_seconds": 11.903,
+      "observation_recorded_seconds_since_video_start": 11.903,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        7.867,
+        12.403
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "ctrl",
+              "alt",
+              "t"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep0.webp"
+      ]
+    },
+    {
+      "step_id": 3,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:31:40.487392+00:00",
+      "video_offset_seconds": 14.357,
+      "observation_recorded_seconds_since_video_start": 14.357,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        11.653,
+        14.857
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "escape"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep1.webp"
+      ]
+    },
+    {
+      "step_id": 4,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:31:42.965881+00:00",
+      "video_offset_seconds": 16.835,
+      "observation_recorded_seconds_since_video_start": 16.835,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        14.107,
+        17.335
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "super"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep2.webp"
+      ]
+    },
+    {
+      "step_id": 5,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:31:45.411524+00:00",
+      "video_offset_seconds": 19.281,
+      "observation_recorded_seconds_since_video_start": 19.281,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        16.585,
+        19.781
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "ctrl",
+              "o"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep3.webp"
+      ]
+    },
+    {
+      "step_id": 6,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:31:47.582326+00:00",
+      "video_offset_seconds": 21.452,
+      "observation_recorded_seconds_since_video_start": 21.452,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        19.031,
+        21.952
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "double_click",
+          "arguments": {
+            "type": "double_click",
+            "x": 532,
+            "y": 291,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep4.webp"
+      ]
+    },
+    {
+      "step_id": 7,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:31:49.823960+00:00",
+      "video_offset_seconds": 23.693,
+      "observation_recorded_seconds_since_video_start": 23.693,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        21.202,
+        24.193
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "double_click",
+          "arguments": {
+            "type": "double_click",
+            "x": 496,
+            "y": 294,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep5.webp"
+      ]
+    },
+    {
+      "step_id": 8,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:31:53.408672+00:00",
+      "video_offset_seconds": 27.278,
+      "observation_recorded_seconds_since_video_start": 27.278,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        23.443,
+        27.778
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "ctrl",
+              "a"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep6.webp"
+      ]
+    },
+    {
+      "step_id": 9,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:31:56.665469+00:00",
+      "video_offset_seconds": 30.535,
+      "observation_recorded_seconds_since_video_start": 30.535,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        27.028,
+        31.035
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "ctrl",
+              "o"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep7.webp"
+      ]
+    },
+    {
+      "step_id": 10,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:31:58.817159+00:00",
+      "video_offset_seconds": 32.687,
+      "observation_recorded_seconds_since_video_start": 32.687,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        30.285,
+        33.187
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "double_click",
+          "arguments": {
+            "type": "double_click",
+            "x": 495,
+            "y": 294,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep8.webp"
+      ]
+    },
+    {
+      "step_id": 11,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:32:02.046415+00:00",
+      "video_offset_seconds": 35.916,
+      "observation_recorded_seconds_since_video_start": 35.916,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        32.437,
+        36.416
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "ctrl",
+              "o"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep9.webp"
+      ]
+    },
+    {
+      "step_id": 12,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:32:05.842143+00:00",
+      "video_offset_seconds": 39.712,
+      "observation_recorded_seconds_since_video_start": 39.712,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        35.666,
+        40.212
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 493,
+            "y": 295,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep10.webp"
+      ]
+    },
+    {
+      "step_id": 13,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:32:08.296158+00:00",
+      "video_offset_seconds": 42.166,
+      "observation_recorded_seconds_since_video_start": 42.166,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        39.462,
+        42.666
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 497,
+            "y": 314,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep11.webp"
+      ]
+    },
+    {
+      "step_id": 14,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:32:10.922740+00:00",
+      "video_offset_seconds": 44.792,
+      "observation_recorded_seconds_since_video_start": 44.792,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        41.916,
+        45.292
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 526,
+            "y": 482,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep12.webp"
+      ]
+    },
+    {
+      "step_id": 15,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:32:13.236544+00:00",
+      "video_offset_seconds": 47.106,
+      "observation_recorded_seconds_since_video_start": 47.106,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        44.542,
+        47.606
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "ctrl",
+              "a"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep13.webp"
+      ]
+    },
+    {
+      "step_id": 16,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:32:15.875100+00:00",
+      "video_offset_seconds": 49.745,
+      "observation_recorded_seconds_since_video_start": 49.745,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        46.856,
+        50.245
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "/home/oai/Documents/Incident_Review/raw_notes.txt",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep14.webp"
+      ]
+    },
+    {
+      "step_id": 17,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:32:22.713417+00:00",
+      "video_offset_seconds": 56.583,
+      "observation_recorded_seconds_since_video_start": 56.583,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        49.495,
+        57.083
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 926,
+            "y": 482,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep15.webp"
+      ]
+    },
+    {
+      "step_id": 18,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:32:25.939623+00:00",
+      "video_offset_seconds": 59.809,
+      "observation_recorded_seconds_since_video_start": 59.809,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        56.333,
+        60.309
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "ctrl",
+              "a"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep16.webp"
+      ]
+    },
+    {
+      "step_id": 19,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:32:34.863832+00:00",
+      "video_offset_seconds": 68.733,
+      "observation_recorded_seconds_since_video_start": 68.733,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        59.559,
+        69.233
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 378,
+            "y": 43,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep17.webp"
+      ]
+    },
+    {
+      "step_id": 20,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:32:37.726389+00:00",
+      "video_offset_seconds": 71.596,
+      "observation_recorded_seconds_since_video_start": 71.596,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        68.483,
+        72.096
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 381,
+            "y": 43,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep18.webp"
+      ]
+    },
+    {
+      "step_id": 21,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:32:40.626322+00:00",
+      "video_offset_seconds": 74.496,
+      "observation_recorded_seconds_since_video_start": 74.496,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        71.346,
+        74.996
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "alt",
+              "w"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep19.webp"
+      ]
+    },
+    {
+      "step_id": 22,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:32:43.482032+00:00",
+      "video_offset_seconds": 77.352,
+      "observation_recorded_seconds_since_video_start": 77.352,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        74.246,
+        77.852
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 458,
+            "y": 96,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep20.webp"
+      ]
+    },
+    {
+      "step_id": 23,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:32:46.945448+00:00",
+      "video_offset_seconds": 80.815,
+      "observation_recorded_seconds_since_video_start": 80.815,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        77.102,
+        81.315
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "ctrl",
+              "end"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep21.webp"
+      ]
+    },
+    {
+      "step_id": 24,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:32:53.773383+00:00",
+      "video_offset_seconds": 87.643,
+      "observation_recorded_seconds_since_video_start": 87.643,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        80.565,
+        88.143
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "ctrl",
+              "a"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep22.webp"
+      ]
+    },
+    {
+      "step_id": 25,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:33:17.857522+00:00",
+      "video_offset_seconds": 111.727,
+      "observation_recorded_seconds_since_video_start": 111.727,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        87.393,
+        112.227
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "Incident Postmortem: INC-2291 - Checkout API Configuration Outage\n\n1. Executive Summary\nOn 2025-11-03, a bad configuration change in release cfg-4417 caused checkout API error rates to rise above 18%, resulting in 1,840 failed checkouts and approximately EUR 46,000 in delayed orders across the EU and US. The team identified the configuration issue and rolled back cfg-4417, resolving the incident in 28 minutes.\n\n2. Severity and Impact\nSeverity: Severity 1\nDuration: 28 minutes (08:42–09:10 UTC)\nFailed checkouts: 1,840\nEstimated impact: EUR 46,000 in delayed orders across the EU and US\n\n3. Timeline (UTC)\n- 08:42 UTC - Incident opened - Priya Nair\n- 08:53 UTC - Root cause identified - Daniel Okafor\n- 08:58 UTC - Rollback completed - Daniel Okafor\n- 09:07 UTC - Customer impact reported - Lena Fischer\n- 09:10 UTC - Incident resolved - Priya Nair\n\n4. Root Cause\nCategory: Configuration change\nRelease cfg-4417 included a bad configuration change that set retry_timeout_ms to 50 ms, causing elevated checkout API errors. Rolling back cfg-4417 resolved the incident.\n\n5. Action Items\n- Prevent recurrence - Add a change-freeze guard for payment-service config - Owner: Daniel Okafor - Due: 2025-11-14\n- Detect earlier - Add a webhook retry-rate alert at 800/min - Owner: Priya Nair - Due: 2025-11-12\n- Improve response - Update the customer status-page macro for checkout outages - Owner: Lena Fischer - Due: 2025-11-17",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep23.webp"
+      ]
+    },
+    {
+      "step_id": 26,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:33:22.854448+00:00",
+      "video_offset_seconds": 116.724,
+      "observation_recorded_seconds_since_video_start": 116.724,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        111.477,
+        117.224
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "ctrl",
+              "home"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep24.webp"
+      ]
+    },
+    {
+      "step_id": 27,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:33:34.186346+00:00",
+      "video_offset_seconds": 128.056,
+      "observation_recorded_seconds_since_video_start": 128.056,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        116.474,
+        128.556
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "ctrl",
+              "a",
+              "ctrl",
+              "m",
+              "ctrl",
+              "0"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep25.webp"
+      ]
+    },
+    {
+      "step_id": 28,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:33:39.302740+00:00",
+      "video_offset_seconds": 133.172,
+      "observation_recorded_seconds_since_video_start": 133.172,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        127.806,
+        133.672
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "ctrl",
+              "a",
+              "delete"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep26.webp"
+      ]
+    },
+    {
+      "step_id": 29,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:33:43.207337+00:00",
+      "video_offset_seconds": 137.077,
+      "observation_recorded_seconds_since_video_start": 137.077,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        132.922,
+        137.577
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 696,
+            "y": 402,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep27.webp"
+      ]
+    },
+    {
+      "step_id": 30,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:33:46.032744+00:00",
+      "video_offset_seconds": 139.902,
+      "observation_recorded_seconds_since_video_start": 139.902,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        136.827,
+        140.402
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [],
+      "screenshots": []
+    },
+    {
+      "step_id": 31,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:34:07.578030+00:00",
+      "video_offset_seconds": 161.448,
+      "observation_recorded_seconds_since_video_start": 161.448,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        139.652,
+        161.948
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 268,
+            "y": 43,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep29.webp"
+      ]
+    },
+    {
+      "step_id": 32,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:34:11.718085+00:00",
+      "video_offset_seconds": 165.588,
+      "observation_recorded_seconds_since_video_start": 165.588,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        161.198,
+        166.088
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "alt",
+              "f11"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep30.webp"
+      ]
+    },
+    {
+      "step_id": 33,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:34:15.758345+00:00",
+      "video_offset_seconds": 169.628,
+      "observation_recorded_seconds_since_video_start": 169.628,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        165.338,
+        170.128
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "alt",
+              "f2"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep31.webp"
+      ]
+    },
+    {
+      "step_id": 34,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:34:22.038078+00:00",
+      "video_offset_seconds": 175.908,
+      "observation_recorded_seconds_since_video_start": 175.908,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        169.378,
+        176.408
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 85,
+            "y": 43,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep32.webp"
+      ]
+    },
+    {
+      "step_id": 35,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:34:30.931953+00:00",
+      "video_offset_seconds": 184.801,
+      "observation_recorded_seconds_since_video_start": 184.801,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        175.658,
+        185.301
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 653,
+            "y": 350,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep33.webp"
+      ]
+    },
+    {
+      "step_id": 36,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:34:34.997809+00:00",
+      "video_offset_seconds": 188.867,
+      "observation_recorded_seconds_since_video_start": 188.867,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        184.551,
+        189.367
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "ctrl",
+              "a"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep34.webp"
+      ]
+    },
+    {
+      "step_id": 37,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:34:38.264713+00:00",
+      "video_offset_seconds": 192.134,
+      "observation_recorded_seconds_since_video_start": 192.134,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        188.617,
+        192.634
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "backspace"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep35.webp"
+      ]
+    },
+    {
+      "step_id": 38,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:34:45.307221+00:00",
+      "video_offset_seconds": 199.177,
+      "observation_recorded_seconds_since_video_start": 199.177,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        191.884,
+        199.677
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "ctrl",
+              "0"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep36.webp"
+      ]
+    },
+    {
+      "step_id": 39,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:34:49.009342+00:00",
+      "video_offset_seconds": 202.879,
+      "observation_recorded_seconds_since_video_start": 202.879,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        198.927,
+        203.379
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 449,
+            "y": 86,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep37.webp"
+      ]
+    },
+    {
+      "step_id": 40,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:34:57.620557+00:00",
+      "video_offset_seconds": 211.49,
+      "observation_recorded_seconds_since_video_start": 211.49,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        202.629,
+        211.99
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 268,
+            "y": 43,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep38.webp"
+      ]
+    },
+    {
+      "step_id": 41,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:35:02.124020+00:00",
+      "video_offset_seconds": 215.994,
+      "observation_recorded_seconds_since_video_start": 215.994,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        211.24,
+        216.494
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "alt",
+              "t"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep39.webp"
+      ]
+    },
+    {
+      "step_id": 42,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:35:07.159841+00:00",
+      "video_offset_seconds": 221.029,
+      "observation_recorded_seconds_since_video_start": 221.029,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        215.744,
+        221.529
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 376,
+            "y": 447,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep40.webp"
+      ]
+    },
+    {
+      "step_id": 43,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:35:11.609956+00:00",
+      "video_offset_seconds": 225.479,
+      "observation_recorded_seconds_since_video_start": 225.479,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        220.779,
+        225.979
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 641,
+            "y": 486,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep41.webp"
+      ]
+    },
+    {
+      "step_id": 44,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:35:18.187583+00:00",
+      "video_offset_seconds": 232.057,
+      "observation_recorded_seconds_since_video_start": 232.057,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        225.229,
+        232.557
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 637,
+            "y": 486,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep42.webp"
+      ]
+    },
+    {
+      "step_id": 45,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:35:24.286284+00:00",
+      "video_offset_seconds": 238.156,
+      "observation_recorded_seconds_since_video_start": 238.156,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        231.807,
+        238.656
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "escape"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep43.webp"
+      ]
+    },
+    {
+      "step_id": 46,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:35:28.241878+00:00",
+      "video_offset_seconds": 242.111,
+      "observation_recorded_seconds_since_video_start": 242.111,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        237.906,
+        242.611
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 392,
+            "y": 447,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep44.webp"
+      ]
+    },
+    {
+      "step_id": 47,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:35:33.014944+00:00",
+      "video_offset_seconds": 246.884,
+      "observation_recorded_seconds_since_video_start": 246.884,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        241.861,
+        247.384
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "escape"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep45.webp"
+      ]
+    },
+    {
+      "step_id": 48,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:35:38.853431+00:00",
+      "video_offset_seconds": 252.723,
+      "observation_recorded_seconds_since_video_start": 252.723,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        246.634,
+        253.223
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "escape"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep46.webp"
+      ]
+    },
+    {
+      "step_id": 49,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:35:59.920609+00:00",
+      "video_offset_seconds": 273.79,
+      "observation_recorded_seconds_since_video_start": 273.79,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        252.473,
+        274.29
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "alt",
+              "t"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep47.webp"
+      ]
+    },
+    {
+      "step_id": 50,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:36:04.313026+00:00",
+      "video_offset_seconds": 278.183,
+      "observation_recorded_seconds_since_video_start": 278.183,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        273.54,
+        278.683
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 390,
+            "y": 466,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep48.webp"
+      ]
+    },
+    {
+      "step_id": 51,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:36:13.779843+00:00",
+      "video_offset_seconds": 287.649,
+      "observation_recorded_seconds_since_video_start": 287.649,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        277.933,
+        288.149
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 470,
+            "y": 251,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep49.webp"
+      ]
+    },
+    {
+      "step_id": 52,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:36:20.569293+00:00",
+      "video_offset_seconds": 294.439,
+      "observation_recorded_seconds_since_video_start": 294.439,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        287.399,
+        294.939
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [],
+      "screenshots": []
+    },
+    {
+      "step_id": 53,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:36:30.877417+00:00",
+      "video_offset_seconds": 304.747,
+      "observation_recorded_seconds_since_video_start": 304.747,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        294.189,
+        305.247
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "Incident Postmortem: INC-2291 - Checkout API Configuration Outage",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep51.webp"
+      ]
+    },
+    {
+      "step_id": 54,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:36:41.795782+00:00",
+      "video_offset_seconds": 315.665,
+      "observation_recorded_seconds_since_video_start": 315.665,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        304.497,
+        316.165
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "enter"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep52.webp"
+      ]
+    },
+    {
+      "step_id": 55,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:36:58.227016+00:00",
+      "video_offset_seconds": 332.097,
+      "observation_recorded_seconds_since_video_start": 332.097,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        315.415,
+        332.597
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [],
+      "screenshots": []
+    },
+    {
+      "step_id": 56,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:37:02.920043+00:00",
+      "video_offset_seconds": 336.79,
+      "observation_recorded_seconds_since_video_start": 336.79,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        331.847,
+        337.29
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "1. Executive Summary",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep54.webp"
+      ]
+    },
+    {
+      "step_id": 57,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:37:08.973541+00:00",
+      "video_offset_seconds": 342.843,
+      "observation_recorded_seconds_since_video_start": 342.843,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        336.54,
+        343.343
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "enter"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep55.webp"
+      ]
+    },
+    {
+      "step_id": 58,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:37:15.986890+00:00",
+      "video_offset_seconds": 349.856,
+      "observation_recorded_seconds_since_video_start": 349.856,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        342.593,
+        350.356
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "On 2025-11-03, a bad configuration change in release cfg-4417 caused checkout API error rates to rise above 18%, resulting in 1,840 failed checkouts and approximately EUR 46,000 in delayed orders across the EU and US. The team identified the configuration issue and rolled back cfg-4417, resolving the incident in 28 minutes.",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep56.webp"
+      ]
+    },
+    {
+      "step_id": 59,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:37:22.159397+00:00",
+      "video_offset_seconds": 356.029,
+      "observation_recorded_seconds_since_video_start": 356.029,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        349.606,
+        356.529
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "enter"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep57.webp"
+      ]
+    },
+    {
+      "step_id": 60,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:37:26.493443+00:00",
+      "video_offset_seconds": 360.363,
+      "observation_recorded_seconds_since_video_start": 360.363,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        355.779,
+        360.863
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "2. Severity and Impact",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep58.webp"
+      ]
+    },
+    {
+      "step_id": 61,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:37:30.682861+00:00",
+      "video_offset_seconds": 364.552,
+      "observation_recorded_seconds_since_video_start": 364.552,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        360.113,
+        365.052
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "enter"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep59.webp"
+      ]
+    },
+    {
+      "step_id": 62,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:37:34.585104+00:00",
+      "video_offset_seconds": 368.455,
+      "observation_recorded_seconds_since_video_start": 368.455,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        364.302,
+        368.955
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "Severity: Severity 1",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep60.webp"
+      ]
+    },
+    {
+      "step_id": 63,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:37:39.850982+00:00",
+      "video_offset_seconds": 373.72,
+      "observation_recorded_seconds_since_video_start": 373.72,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        368.205,
+        374.22
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "enter"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep61.webp"
+      ]
+    },
+    {
+      "step_id": 64,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:37:43.927403+00:00",
+      "video_offset_seconds": 377.797,
+      "observation_recorded_seconds_since_video_start": 377.797,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        373.47,
+        378.297
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "Duration: 28 minutes (08:42-09:10 UTC)",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep62.webp"
+      ]
+    },
+    {
+      "step_id": 65,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:37:48.735568+00:00",
+      "video_offset_seconds": 382.605,
+      "observation_recorded_seconds_since_video_start": 382.605,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        377.547,
+        383.105
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [],
+      "screenshots": []
+    },
+    {
+      "step_id": 66,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:37:54.877258+00:00",
+      "video_offset_seconds": 388.747,
+      "observation_recorded_seconds_since_video_start": 388.747,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        382.355,
+        389.247
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "enter"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep64.webp"
+      ]
+    },
+    {
+      "step_id": 67,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:37:59.223196+00:00",
+      "video_offset_seconds": 393.093,
+      "observation_recorded_seconds_since_video_start": 393.093,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        388.497,
+        393.593
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "Failed checkouts: 1,840",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep65.webp"
+      ]
+    },
+    {
+      "step_id": 68,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:38:03.066368+00:00",
+      "video_offset_seconds": 396.936,
+      "observation_recorded_seconds_since_video_start": 396.936,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        392.843,
+        397.436
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [],
+      "screenshots": []
+    },
+    {
+      "step_id": 69,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:38:13.260739+00:00",
+      "video_offset_seconds": 407.13,
+      "observation_recorded_seconds_since_video_start": 407.13,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        396.686,
+        407.63
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "enter"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep67.webp"
+      ]
+    },
+    {
+      "step_id": 70,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:38:22.821071+00:00",
+      "video_offset_seconds": 416.691,
+      "observation_recorded_seconds_since_video_start": 416.691,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        406.88,
+        417.191
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "home"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep68.webp"
+      ]
+    },
+    {
+      "step_id": 71,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:38:28.797606+00:00",
+      "video_offset_seconds": 422.667,
+      "observation_recorded_seconds_since_video_start": 422.667,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        416.441,
+        423.167
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "shift",
+              "end"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep69.webp"
+      ]
+    },
+    {
+      "step_id": 72,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:38:33.775763+00:00",
+      "video_offset_seconds": 427.645,
+      "observation_recorded_seconds_since_video_start": 427.645,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        422.417,
+        428.145
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "backspace"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep70.webp"
+      ]
+    },
+    {
+      "step_id": 73,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:38:40.018203+00:00",
+      "video_offset_seconds": 433.888,
+      "observation_recorded_seconds_since_video_start": 433.888,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        427.395,
+        434.388
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "Failed checkouts: 1,840",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep71.webp"
+      ]
+    },
+    {
+      "step_id": 74,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:38:45.220682+00:00",
+      "video_offset_seconds": 439.09,
+      "observation_recorded_seconds_since_video_start": 439.09,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        433.638,
+        439.59
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "escape"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep72.webp"
+      ]
+    },
+    {
+      "step_id": 75,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:38:50.402241+00:00",
+      "video_offset_seconds": 444.272,
+      "observation_recorded_seconds_since_video_start": 444.272,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        438.84,
+        444.772
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "enter"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep73.webp"
+      ]
+    },
+    {
+      "step_id": 76,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:38:56.126043+00:00",
+      "video_offset_seconds": 449.996,
+      "observation_recorded_seconds_since_video_start": 449.996,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        444.022,
+        450.496
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "Estimated impact: EUR 46,000 in delayed orders across the EU and US",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep74.webp"
+      ]
+    },
+    {
+      "step_id": 77,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:39:05.094988+00:00",
+      "video_offset_seconds": 458.964,
+      "observation_recorded_seconds_since_video_start": 458.964,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        449.746,
+        459.464
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "escape"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep75.webp"
+      ]
+    },
+    {
+      "step_id": 78,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:39:12.288863+00:00",
+      "video_offset_seconds": 466.158,
+      "observation_recorded_seconds_since_video_start": 466.158,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        458.714,
+        466.658
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "enter"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep76.webp"
+      ]
+    },
+    {
+      "step_id": 79,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:39:17.491396+00:00",
+      "video_offset_seconds": 471.361,
+      "observation_recorded_seconds_since_video_start": 471.361,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        465.908,
+        471.861
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "3. Timeline (UTC)",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep77.webp"
+      ]
+    },
+    {
+      "step_id": 80,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:39:26.688052+00:00",
+      "video_offset_seconds": 480.558,
+      "observation_recorded_seconds_since_video_start": 480.558,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        471.111,
+        481.058
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "alt",
+              "t"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep78.webp"
+      ]
+    },
+    {
+      "step_id": 81,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:39:33.996047+00:00",
+      "video_offset_seconds": 487.866,
+      "observation_recorded_seconds_since_video_start": 487.866,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        480.308,
+        488.366
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 410,
+            "y": 158,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep79.webp"
+      ]
+    },
+    {
+      "step_id": 82,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:39:40.180936+00:00",
+      "video_offset_seconds": 494.05,
+      "observation_recorded_seconds_since_video_start": 494.05,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        487.616,
+        494.55
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 410,
+            "y": 233,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep80.webp"
+      ]
+    },
+    {
+      "step_id": 83,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:39:49.782078+00:00",
+      "video_offset_seconds": 503.652,
+      "observation_recorded_seconds_since_video_start": 503.652,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        493.8,
+        504.152
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 846,
+            "y": 443,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep81.webp"
+      ]
+    },
+    {
+      "step_id": 84,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:39:57.673015+00:00",
+      "video_offset_seconds": 511.543,
+      "observation_recorded_seconds_since_video_start": 511.543,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        503.402,
+        512.043
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "enter"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep82.webp"
+      ]
+    },
+    {
+      "step_id": 85,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:40:09.624655+00:00",
+      "video_offset_seconds": 523.494,
+      "observation_recorded_seconds_since_video_start": 523.494,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        511.293,
+        523.994
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "- 08:42 UTC - Incident opened - Priya Nair",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep83.webp"
+      ]
+    },
+    {
+      "step_id": 86,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:40:17.114831+00:00",
+      "video_offset_seconds": 530.984,
+      "observation_recorded_seconds_since_video_start": 530.984,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        523.244,
+        531.484
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "escape"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep84.webp"
+      ]
+    },
+    {
+      "step_id": 87,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:40:22.739079+00:00",
+      "video_offset_seconds": 536.609,
+      "observation_recorded_seconds_since_video_start": 536.609,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        530.734,
+        537.109
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "enter"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep85.webp"
+      ]
+    },
+    {
+      "step_id": 88,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:40:29.152817+00:00",
+      "video_offset_seconds": 543.022,
+      "observation_recorded_seconds_since_video_start": 543.022,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        536.359,
+        543.522
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "- 08:53 UTC - Root cause identified - Daniel Okafor",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep86.webp"
+      ]
+    },
+    {
+      "step_id": 89,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:40:34.974286+00:00",
+      "video_offset_seconds": 548.844,
+      "observation_recorded_seconds_since_video_start": 548.844,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        542.772,
+        549.344
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "enter"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep87.webp"
+      ]
+    },
+    {
+      "step_id": 90,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:40:52.369249+00:00",
+      "video_offset_seconds": 566.239,
+      "observation_recorded_seconds_since_video_start": 566.239,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        548.594,
+        566.739
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "- 08:58 UTC - Rollback completed - Daniel Okafor",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep88.webp"
+      ]
+    },
+    {
+      "step_id": 91,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:40:59.133996+00:00",
+      "video_offset_seconds": 573.003,
+      "observation_recorded_seconds_since_video_start": 573.003,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        565.989,
+        573.503
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "enter"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep89.webp"
+      ]
+    },
+    {
+      "step_id": 92,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:41:05.122420+00:00",
+      "video_offset_seconds": 578.992,
+      "observation_recorded_seconds_since_video_start": 578.992,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        572.753,
+        579.492
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "- 09:07 UTC - Customer impact reported - Lena Fischer",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep90.webp"
+      ]
+    },
+    {
+      "step_id": 93,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:41:10.430709+00:00",
+      "video_offset_seconds": 584.3,
+      "observation_recorded_seconds_since_video_start": 584.3,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        578.742,
+        584.8
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "enter"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep91.webp"
+      ]
+    },
+    {
+      "step_id": 94,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:41:19.386511+00:00",
+      "video_offset_seconds": 593.256,
+      "observation_recorded_seconds_since_video_start": 593.256,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        584.05,
+        593.756
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "- 09:10 UTC - Incident resolved - Priya Nair",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep92.webp"
+      ]
+    },
+    {
+      "step_id": 95,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:41:24.385804+00:00",
+      "video_offset_seconds": 598.255,
+      "observation_recorded_seconds_since_video_start": 598.255,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        593.006,
+        598.755
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "enter"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep93.webp"
+      ]
+    },
+    {
+      "step_id": 96,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:41:29.877846+00:00",
+      "video_offset_seconds": 603.747,
+      "observation_recorded_seconds_since_video_start": 603.747,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        598.005,
+        604.247
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "4. Root Cause",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep94.webp"
+      ]
+    },
+    {
+      "step_id": 97,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:41:35.112527+00:00",
+      "video_offset_seconds": 608.982,
+      "observation_recorded_seconds_since_video_start": 608.982,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        603.497,
+        609.482
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "enter"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep95.webp"
+      ]
+    },
+    {
+      "step_id": 98,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:41:41.356746+00:00",
+      "video_offset_seconds": 615.226,
+      "observation_recorded_seconds_since_video_start": 615.226,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        608.732,
+        615.726
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "Category: Configuration change",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep96.webp"
+      ]
+    },
+    {
+      "step_id": 99,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:41:48.333959+00:00",
+      "video_offset_seconds": 622.203,
+      "observation_recorded_seconds_since_video_start": 622.203,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        614.976,
+        622.703
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "escape"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep97.webp"
+      ]
+    },
+    {
+      "step_id": 100,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:41:55.342417+00:00",
+      "video_offset_seconds": 629.212,
+      "observation_recorded_seconds_since_video_start": 629.212,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        621.953,
+        629.712
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "enter"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep98.webp"
+      ]
+    },
+    {
+      "step_id": 101,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:42:02.950619+00:00",
+      "video_offset_seconds": 636.82,
+      "observation_recorded_seconds_since_video_start": 636.82,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        628.962,
+        637.32
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "Release cfg-4417 included a bad configuration change that set retry_timeout_ms to 50 ms, causing elevated checkout API errors. Rolling back cfg-4417 resolved the incident.",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep99.webp"
+      ]
+    },
+    {
+      "step_id": 102,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:42:09.526500+00:00",
+      "video_offset_seconds": 643.396,
+      "observation_recorded_seconds_since_video_start": 643.396,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        636.57,
+        643.896
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "escape"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep100.webp"
+      ]
+    },
+    {
+      "step_id": 103,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:42:16.324998+00:00",
+      "video_offset_seconds": 650.194,
+      "observation_recorded_seconds_since_video_start": 650.194,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        643.146,
+        650.694
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "enter"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep101.webp"
+      ]
+    },
+    {
+      "step_id": 104,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:42:28.824991+00:00",
+      "video_offset_seconds": 662.694,
+      "observation_recorded_seconds_since_video_start": 662.694,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        649.944,
+        663.194
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "5. Action Items",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep102.webp"
+      ]
+    },
+    {
+      "step_id": 105,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:42:35.556175+00:00",
+      "video_offset_seconds": 669.426,
+      "observation_recorded_seconds_since_video_start": 669.426,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        662.444,
+        669.926
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "enter"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep103.webp"
+      ]
+    },
+    {
+      "step_id": 106,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:42:44.627047+00:00",
+      "video_offset_seconds": 678.497,
+      "observation_recorded_seconds_since_video_start": 678.497,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        669.176,
+        678.997
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "- Prevent recurrence - Add a change-freeze guard for payment-service config - Owner: Daniel Okafor - Due: 2025-11-14",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep104.webp"
+      ]
+    },
+    {
+      "step_id": 107,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:42:51.758180+00:00",
+      "video_offset_seconds": 685.628,
+      "observation_recorded_seconds_since_video_start": 685.628,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        678.247,
+        686.128
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "enter"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep105.webp"
+      ]
+    },
+    {
+      "step_id": 108,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:42:59.142351+00:00",
+      "video_offset_seconds": 693.012,
+      "observation_recorded_seconds_since_video_start": 693.012,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        685.378,
+        693.512
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "- Detect earlier - Add a webhook retry-rate alert at 800/min - Owner: Priya Nair - Due: 2025-11-12",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep106.webp"
+      ]
+    },
+    {
+      "step_id": 109,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:43:13.753812+00:00",
+      "video_offset_seconds": 707.623,
+      "observation_recorded_seconds_since_video_start": 707.623,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        692.762,
+        708.123
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "enter"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep107.webp"
+      ]
+    },
+    {
+      "step_id": 110,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:43:21.365492+00:00",
+      "video_offset_seconds": 715.235,
+      "observation_recorded_seconds_since_video_start": 715.235,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        707.373,
+        715.735
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "- Improve response - Update the customer status-page macro for checkout outages - Owner: Lena Fischer - Due: 2025-11-17",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep108.webp"
+      ]
+    },
+    {
+      "step_id": 111,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:43:31.273704+00:00",
+      "video_offset_seconds": 725.143,
+      "observation_recorded_seconds_since_video_start": 725.143,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        714.985,
+        725.643
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "ctrl",
+              "shift",
+              "s"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep109.webp"
+      ]
+    },
+    {
+      "step_id": 112,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:43:37.994661+00:00",
+      "video_offset_seconds": 731.864,
+      "observation_recorded_seconds_since_video_start": 731.864,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        724.893,
+        732.364
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "ctrl",
+              "a"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep110.webp"
+      ]
+    },
+    {
+      "step_id": 113,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:43:44.495374+00:00",
+      "video_offset_seconds": 738.365,
+      "observation_recorded_seconds_since_video_start": 738.365,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        731.614,
+        738.865
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "Postmortem_INC-2291",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep111.webp"
+      ]
+    },
+    {
+      "step_id": 114,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:43:51.866568+00:00",
+      "video_offset_seconds": 745.736,
+      "observation_recorded_seconds_since_video_start": 745.736,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        738.115,
+        746.236
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 924,
+            "y": 482,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep112.webp"
+      ]
+    },
+    {
+      "step_id": 115,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:43:58.502122+00:00",
+      "video_offset_seconds": 752.372,
+      "observation_recorded_seconds_since_video_start": 752.372,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        745.486,
+        752.872
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 779,
+            "y": 467,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep113.webp"
+      ]
+    },
+    {
+      "step_id": 116,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:44:06.263571+00:00",
+      "video_offset_seconds": 760.133,
+      "observation_recorded_seconds_since_video_start": 760.133,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        752.122,
+        760.633
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 160,
+            "y": 77,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep114.webp"
+      ]
+    },
+    {
+      "step_id": 117,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:44:19.410233+00:00",
+      "video_offset_seconds": 773.28,
+      "observation_recorded_seconds_since_video_start": 773.28,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        759.883,
+        773.78
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "escape"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep115.webp"
+      ]
+    },
+    {
+      "step_id": 118,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:44:27.523002+00:00",
+      "video_offset_seconds": 781.392,
+      "observation_recorded_seconds_since_video_start": 781.392,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        773.03,
+        781.892
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "alt",
+              "f"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep116.webp"
+      ]
+    },
+    {
+      "step_id": 119,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:44:38.336435+00:00",
+      "video_offset_seconds": 792.206,
+      "observation_recorded_seconds_since_video_start": 792.206,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        781.142,
+        792.706
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 69,
+            "y": 349,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep117.webp"
+      ]
+    },
+    {
+      "step_id": 120,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:44:47.788362+00:00",
+      "video_offset_seconds": 801.658,
+      "observation_recorded_seconds_since_video_start": 801.658,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        791.956,
+        802.158
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 272,
+            "y": 365,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep118.webp"
+      ]
+    },
+    {
+      "step_id": 121,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:44:53.982561+00:00",
+      "video_offset_seconds": 807.852,
+      "observation_recorded_seconds_since_video_start": 807.852,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        801.408,
+        808.352
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 928,
+            "y": 514,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep119.webp"
+      ]
+    },
+    {
+      "step_id": 122,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:45:00.925768+00:00",
+      "video_offset_seconds": 814.795,
+      "observation_recorded_seconds_since_video_start": 814.795,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        807.602,
+        815.295
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "ctrl",
+              "f"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep120.webp"
+      ]
+    },
+    {
+      "step_id": 123,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:45:09.080468+00:00",
+      "video_offset_seconds": 822.95,
+      "observation_recorded_seconds_since_video_start": 822.95,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        814.545,
+        823.45
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "{{",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep121.webp"
+      ]
+    },
+    {
+      "step_id": 124,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:45:14.995485+00:00",
+      "video_offset_seconds": 828.865,
+      "observation_recorded_seconds_since_video_start": 828.865,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        822.7,
+        829.365
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "enter"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep122.webp"
+      ]
+    },
+    {
+      "step_id": 125,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:45:26.180861+00:00",
+      "video_offset_seconds": 840.05,
+      "observation_recorded_seconds_since_video_start": 840.05,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        828.615,
+        840.55
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "escape",
+              "ctrl",
+              "o"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep123.webp"
+      ]
+    },
+    {
+      "step_id": 126,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:45:32.689468+00:00",
+      "video_offset_seconds": 846.559,
+      "observation_recorded_seconds_since_video_start": 846.559,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        839.8,
+        847.059
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "ctrl",
+              "o"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep124.webp"
+      ]
+    },
+    {
+      "step_id": 127,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:45:42.412187+00:00",
+      "video_offset_seconds": 856.282,
+      "observation_recorded_seconds_since_video_start": 856.282,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        846.309,
+        856.782
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 917,
+            "y": 481,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep125.webp"
+      ]
+    },
+    {
+      "step_id": 128,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:45:51.644539+00:00",
+      "video_offset_seconds": 865.514,
+      "observation_recorded_seconds_since_video_start": 865.514,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        856.032,
+        866.014
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "escape"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep126.webp"
+      ]
+    },
+    {
+      "step_id": 129,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:46:06.418213+00:00",
+      "video_offset_seconds": 880.288,
+      "observation_recorded_seconds_since_video_start": 880.288,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        865.264,
+        880.788
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "done",
+          "arguments": {
+            "type": "done",
+            "result": "Completed and saved Documents/Incident_Review/Postmortem_INC-2291.docx and exported Documents/Incident_Review/Postmortem_INC-2291.pdf.",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        },
+        {
+          "function_name": "mark_task_complete",
+          "action_type": null,
+          "arguments": {
+            "result": "Completed and saved Documents/Incident_Review/Postmortem_INC-2291.docx and exported Documents/Incident_Review/Postmortem_INC-2291.pdf."
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep127.webp"
+      ]
+    },
+    {
+      "step_id": 130,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:46:21.153043+00:00",
+      "video_offset_seconds": 895.023,
+      "observation_recorded_seconds_since_video_start": 895.023,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        880.038,
+        895.523
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 701,
+            "y": 437,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep128.webp"
+      ]
+    },
+    {
+      "step_id": 131,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:46:28.386237+00:00",
+      "video_offset_seconds": 902.256,
+      "observation_recorded_seconds_since_video_start": 902.256,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        894.773,
+        902.756
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "end"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep129.webp"
+      ]
+    },
+    {
+      "step_id": 132,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:46:35.808218+00:00",
+      "video_offset_seconds": 909.678,
+      "observation_recorded_seconds_since_video_start": 909.678,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        902.006,
+        910.178
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "backspace"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep130.webp"
+      ]
+    },
+    {
+      "step_id": 133,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:46:43.232035+00:00",
+      "video_offset_seconds": 917.102,
+      "observation_recorded_seconds_since_video_start": 917.102,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        909.428,
+        917.602
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "ctrl",
+              "s"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep131.webp"
+      ]
+    },
+    {
+      "step_id": 134,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:46:51.822001+00:00",
+      "video_offset_seconds": 925.691,
+      "observation_recorded_seconds_since_video_start": 925.691,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        916.852,
+        926.191
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [],
+      "screenshots": []
+    },
+    {
+      "step_id": 135,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:47:11.712107+00:00",
+      "video_offset_seconds": 945.582,
+      "observation_recorded_seconds_since_video_start": 945.582,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        925.441,
+        946.082
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "alt",
+              "f"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep133.webp"
+      ]
+    },
+    {
+      "step_id": 136,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:47:22.696125+00:00",
+      "video_offset_seconds": 956.566,
+      "observation_recorded_seconds_since_video_start": 956.566,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        945.332,
+        957.066
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 73,
+            "y": 348,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep134.webp"
+      ]
+    },
+    {
+      "step_id": 137,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:47:30.939639+00:00",
+      "video_offset_seconds": 964.809,
+      "observation_recorded_seconds_since_video_start": 964.809,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        956.316,
+        965.309
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 268,
+            "y": 366,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep135.webp"
+      ]
+    },
+    {
+      "step_id": 138,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:47:38.034755+00:00",
+      "video_offset_seconds": 971.904,
+      "observation_recorded_seconds_since_video_start": 971.904,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        964.559,
+        972.404
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 923,
+            "y": 514,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep136.webp"
+      ]
+    },
+    {
+      "step_id": 139,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:47:44.908839+00:00",
+      "video_offset_seconds": 978.778,
+      "observation_recorded_seconds_since_video_start": 978.778,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        971.654,
+        979.278
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 772,
+            "y": 445,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep137.webp"
+      ]
+    },
+    {
+      "step_id": 140,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:47:53.268330+00:00",
+      "video_offset_seconds": 987.138,
+      "observation_recorded_seconds_since_video_start": 987.138,
+      "within_video_duration": true,
+      "action_window_seconds": [
+        978.528,
+        987.638
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "done",
+          "arguments": {
+            "type": "done",
+            "result": "Completed and saved Documents/Incident_Review/Postmortem_INC-2291.docx and exported Documents/Incident_Review/Postmortem_INC-2291.pdf.",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        },
+        {
+          "function_name": "mark_task_complete",
+          "action_type": null,
+          "arguments": {
+            "result": "Completed and saved Documents/Incident_Review/Postmortem_INC-2291.docx and exported Documents/Incident_Review/Postmortem_INC-2291.pdf."
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep138.webp"
+      ]
+    },
+    {
+      "step_id": 141,
+      "source": "agent",
+      "timestamp": "2026-12-23T01:48:01.201983+00:00",
+      "video_offset_seconds": 995.071,
+      "observation_recorded_seconds_since_video_start": 995.071,
+      "within_video_duration": false,
+      "action_window_seconds": [
+        986.888,
+        995.571
+      ],
+      "action_window_note": "Trajectory timestamps are written after action execution and post-action screenshot capture; this window brackets the corresponding input/effect in the video.",
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "done",
+          "arguments": {
+            "type": "done",
+            "result": "Completed and saved Documents/Incident_Review/Postmortem_INC-2291.docx and exported Documents/Incident_Review/Postmortem_INC-2291.pdf.",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        },
+        {
+          "function_name": "mark_task_complete",
+          "action_type": null,
+          "arguments": {
+            "result": "Completed and saved Documents/Incident_Review/Postmortem_INC-2291.docx and exported Documents/Incident_Review/Postmortem_INC-2291.pdf."
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep139.webp"
+      ]
+    }
+  ],
+  "key_actions": [
+    {
+      "step_id": 16,
+      "label": "Enter full path to raw_notes.txt",
+      "timestamp": "2026-12-23T01:32:15.875100+00:00",
+      "video_time_seconds": 49.745,
+      "action_window_seconds": [
+        46.856,
+        50.245
+      ],
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "/home/oai/Documents/Incident_Review/raw_notes.txt",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep14.webp"
+      ],
+      "within_video_duration": true,
+      "frame_verification": {
+        "screenshot": "screenshot_ep14.webp",
+        "corr_at_claimed_time": 0.99949,
+        "local_best_within_5s_video_time_seconds": 51.2,
+        "local_best_within_5s_lag_seconds": 1.455,
+        "local_best_within_5s_corr": 0.99964,
+        "best_match_corr": 0.99964
+      }
+    },
+    {
+      "step_id": 34,
+      "label": "Reload clean template.docx after corrupted typing",
+      "timestamp": "2026-12-23T01:34:22.038078+00:00",
+      "video_time_seconds": 175.908,
+      "action_window_seconds": [
+        169.378,
+        176.408
+      ],
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 85,
+            "y": 43,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep32.webp"
+      ],
+      "within_video_duration": true,
+      "frame_verification": {
+        "screenshot": "screenshot_ep32.webp",
+        "corr_at_claimed_time": 0.99919,
+        "local_best_within_5s_video_time_seconds": 178.133,
+        "local_best_within_5s_lag_seconds": 2.225,
+        "local_best_within_5s_corr": 0.9992,
+        "best_match_corr": 0.99952
+      }
+    },
+    {
+      "step_id": 56,
+      "label": "Complete document title and Executive Summary",
+      "timestamp": "2026-12-23T01:37:02.920043+00:00",
+      "video_time_seconds": 336.79,
+      "action_window_seconds": [
+        331.847,
+        337.29
+      ],
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "1. Executive Summary",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep54.webp"
+      ],
+      "within_video_duration": true,
+      "frame_verification": {
+        "screenshot": "screenshot_ep54.webp",
+        "corr_at_claimed_time": 0.99964,
+        "local_best_within_5s_video_time_seconds": 336.0,
+        "local_best_within_5s_lag_seconds": -0.79,
+        "local_best_within_5s_corr": 0.99976,
+        "best_match_corr": 0.99976
+      }
+    },
+    {
+      "step_id": 62,
+      "label": "Enter Severity 1",
+      "timestamp": "2026-12-23T01:37:34.585104+00:00",
+      "video_time_seconds": 368.455,
+      "action_window_seconds": [
+        364.302,
+        368.955
+      ],
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "Severity: Severity 1",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep60.webp"
+      ],
+      "within_video_duration": true,
+      "frame_verification": {
+        "screenshot": "screenshot_ep60.webp",
+        "corr_at_claimed_time": 0.99955,
+        "local_best_within_5s_video_time_seconds": 371.2,
+        "local_best_within_5s_lag_seconds": 2.745,
+        "local_best_within_5s_corr": 0.99972,
+        "best_match_corr": 0.99972
+      }
+    },
+    {
+      "step_id": 94,
+      "label": "Enter fifth UTC timeline milestone (09:10 resolved)",
+      "timestamp": "2026-12-23T01:41:19.386511+00:00",
+      "video_time_seconds": 593.256,
+      "action_window_seconds": [
+        584.05,
+        593.756
+      ],
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "- 09:10 UTC - Incident resolved - Priya Nair",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep92.webp"
+      ],
+      "within_video_duration": true,
+      "frame_verification": {
+        "screenshot": "screenshot_ep92.webp",
+        "corr_at_claimed_time": 0.99957,
+        "local_best_within_5s_video_time_seconds": 592.533,
+        "local_best_within_5s_lag_seconds": -0.723,
+        "local_best_within_5s_corr": 0.9996,
+        "best_match_corr": 0.9996
+      }
+    },
+    {
+      "step_id": 98,
+      "label": "Enter root cause category (Configuration change)",
+      "timestamp": "2026-12-23T01:41:41.356746+00:00",
+      "video_time_seconds": 615.226,
+      "action_window_seconds": [
+        608.732,
+        615.726
+      ],
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "Category: Configuration change",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep96.webp"
+      ],
+      "within_video_duration": true,
+      "frame_verification": {
+        "screenshot": "screenshot_ep96.webp",
+        "corr_at_claimed_time": 0.99959,
+        "local_best_within_5s_video_time_seconds": 617.6,
+        "local_best_within_5s_lag_seconds": 2.374,
+        "local_best_within_5s_corr": 0.99959,
+        "best_match_corr": 0.99959
+      }
+    },
+    {
+      "step_id": 110,
+      "label": "Enter third agreed action item",
+      "timestamp": "2026-12-23T01:43:21.365492+00:00",
+      "video_time_seconds": 715.235,
+      "action_window_seconds": [
+        707.373,
+        715.735
+      ],
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "type",
+          "arguments": {
+            "type": "type",
+            "text": "- Improve response - Update the customer status-page macro for checkout outages - Owner: Lena Fischer - Due: 2025-11-17",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep108.webp"
+      ],
+      "within_video_duration": true,
+      "frame_verification": {
+        "screenshot": "screenshot_ep108.webp",
+        "corr_at_claimed_time": 0.99937,
+        "local_best_within_5s_video_time_seconds": 714.667,
+        "local_best_within_5s_lag_seconds": -0.568,
+        "local_best_within_5s_corr": 0.99958,
+        "best_match_corr": 0.99958
+      }
+    },
+    {
+      "step_id": 114,
+      "label": "Save Postmortem_INC-2291.docx",
+      "timestamp": "2026-12-23T01:43:51.866568+00:00",
+      "video_time_seconds": 745.736,
+      "action_window_seconds": [
+        738.115,
+        746.236
+      ],
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 924,
+            "y": 482,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep112.webp"
+      ],
+      "within_video_duration": true,
+      "frame_verification": {
+        "screenshot": "screenshot_ep112.webp",
+        "corr_at_claimed_time": 0.99956,
+        "local_best_within_5s_video_time_seconds": 748.8,
+        "local_best_within_5s_lag_seconds": 3.064,
+        "local_best_within_5s_corr": 0.99957,
+        "best_match_corr": 0.99957
+      }
+    },
+    {
+      "step_id": 121,
+      "label": "First export to Postmortem_INC-2291.pdf",
+      "timestamp": "2026-12-23T01:44:53.982561+00:00",
+      "video_time_seconds": 807.852,
+      "action_window_seconds": [
+        801.408,
+        808.352
+      ],
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 928,
+            "y": 514,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep119.webp"
+      ],
+      "within_video_duration": true,
+      "frame_verification": {
+        "screenshot": "screenshot_ep119.webp",
+        "corr_at_claimed_time": 0.99919,
+        "local_best_within_5s_video_time_seconds": 812.8,
+        "local_best_within_5s_lag_seconds": 4.948,
+        "local_best_within_5s_corr": 0.9994,
+        "best_match_corr": 0.99972
+      }
+    },
+    {
+      "step_id": 129,
+      "label": "First mark_task_complete (done)",
+      "timestamp": "2026-12-23T01:46:06.418213+00:00",
+      "video_time_seconds": 880.288,
+      "action_window_seconds": [
+        865.264,
+        880.788
+      ],
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "done",
+          "arguments": {
+            "type": "done",
+            "result": "Completed and saved Documents/Incident_Review/Postmortem_INC-2291.docx and exported Documents/Incident_Review/Postmortem_INC-2291.pdf.",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        },
+        {
+          "function_name": "mark_task_complete",
+          "action_type": null,
+          "arguments": {
+            "result": "Completed and saved Documents/Incident_Review/Postmortem_INC-2291.docx and exported Documents/Incident_Review/Postmortem_INC-2291.pdf."
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep127.webp"
+      ],
+      "within_video_duration": true,
+      "frame_verification": {
+        "screenshot": "screenshot_ep127.webp",
+        "corr_at_claimed_time": 0.99905,
+        "local_best_within_5s_video_time_seconds": 876.267,
+        "local_best_within_5s_lag_seconds": -4.021,
+        "local_best_within_5s_corr": 0.99905,
+        "best_match_corr": 0.99966
+      }
+    },
+    {
+      "step_id": 132,
+      "label": "Remove stray character from final due date",
+      "timestamp": "2026-12-23T01:46:35.808218+00:00",
+      "video_time_seconds": 909.678,
+      "action_window_seconds": [
+        902.006,
+        910.178
+      ],
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "keypress",
+          "arguments": {
+            "type": "keypress",
+            "keys": [
+              "backspace"
+            ],
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep130.webp"
+      ],
+      "within_video_duration": true,
+      "frame_verification": {
+        "screenshot": "screenshot_ep130.webp",
+        "corr_at_claimed_time": 0.9997,
+        "local_best_within_5s_video_time_seconds": 909.867,
+        "local_best_within_5s_lag_seconds": 0.189,
+        "local_best_within_5s_corr": 0.9997,
+        "best_match_corr": 0.9997
+      }
+    },
+    {
+      "step_id": 139,
+      "label": "Confirm overwrite of corrected PDF",
+      "timestamp": "2026-12-23T01:47:44.908839+00:00",
+      "video_time_seconds": 978.778,
+      "action_window_seconds": [
+        971.654,
+        979.278
+      ],
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "click",
+          "arguments": {
+            "type": "click",
+            "x": 772,
+            "y": 445,
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep137.webp"
+      ],
+      "within_video_duration": true,
+      "frame_verification": {
+        "screenshot": "screenshot_ep137.webp",
+        "corr_at_claimed_time": 0.99956,
+        "local_best_within_5s_video_time_seconds": 980.8,
+        "local_best_within_5s_lag_seconds": 2.022,
+        "local_best_within_5s_corr": 0.99956,
+        "best_match_corr": 0.99972
+      }
+    },
+    {
+      "step_id": 141,
+      "label": "Final task completion confirmation (done)",
+      "timestamp": "2026-12-23T01:48:01.201983+00:00",
+      "video_time_seconds": 995.071,
+      "action_window_seconds": [
+        986.888,
+        995.571
+      ],
+      "tools": [
+        {
+          "function_name": "computer_action",
+          "action_type": "done",
+          "arguments": {
+            "type": "done",
+            "result": "Completed and saved Documents/Incident_Review/Postmortem_INC-2291.docx and exported Documents/Incident_Review/Postmortem_INC-2291.pdf.",
+            "source": "native_prescaled",
+            "scroll_at_cursor": false
+          }
+        },
+        {
+          "function_name": "mark_task_complete",
+          "action_type": null,
+          "arguments": {
+            "result": "Completed and saved Documents/Incident_Review/Postmortem_INC-2291.docx and exported Documents/Incident_Review/Postmortem_INC-2291.pdf."
+          }
+        }
+      ],
+      "screenshots": [
+        "screenshot_ep139.webp"
+      ],
+      "within_video_duration": false,
+      "frame_verification": {
+        "screenshot": "screenshot_ep139.webp",
+        "corr_at_claimed_time": 0.99936,
+        "local_best_within_5s_video_time_seconds": 990.933,
+        "local_best_within_5s_lag_seconds": -4.138,
+        "local_best_within_5s_corr": 0.99957,
+        "best_match_corr": 0.99958
+      }
+    }
+  ],
+  "notes": [
+    "All step entries are generated from the trailing ATIF trajectory of the same Harbor trial that produced recording.mp4.",
+    "No fabricated timestamps: offsets are computed from recorded UTC timestamps only.",
+    "A trajectory step timestamp is written after the action executes and its observation screenshot is captured; the action's visible effect lies inside the bracketed action window before that offset.",
+    "Terminal done/mark_task_complete steps can be recorded a few seconds after the last visible GUI change; the final video frame was compared with the final observation screenshot (see coverage_checks)."
+  ]
+}

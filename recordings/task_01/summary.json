@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "task_id": "task_01",
+  "task_name": "Vendor Ledger Reconciliation",
+  "record_type": "completed_trial",
+  "run": {
+    "job_name": "osw_record_20261222_t01_r5",
+    "trial_name": "task_01_vendor_reconciliation__oWgCCnR",
+    "trial_id": "4e2b8494-4aaf-456b-aa56-017f6a61e211",
+    "task_name": "tuchong-ai-lab/osw-01-vendor-reconciliation",
+    "model": "anthropic/deepseek-v4.1-flash",
+    "agent": {
+      "name": "computer-1",
+      "version": "1.0.0",
+      "model_name": "anthropic/deepseek-v4.1-flash"
+    },
+    "trajectory_schema": "ATIF-v1.8",
+    "session_id": "4d9e4f81-b83c-422e-a0a3-cc9a6380ddee",
+    "started_at": "2026-12-23T01:50:16.691179Z",
+    "finished_at": "2026-12-23T02:00:42.895500Z",
+    "reward_valid": true,
+    "reward": 0.0,
+    "checks_passed": 86,
+    "checks_total": 87,
+    "partial_score": 0.9881,
+    "goal_checks_passed": 83,
+    "goal_checks_total": 84,
+    "early_termination_reason": "task_complete",
+    "n_episodes": 123,
+    "trajectory_steps": 124,
+    "screenshot_count": 124,
+    "final_answer": "Completed: Added Amount (USD) (FX-converted, 2dp) and Duplicate? (YES if same Vendor+Invoice # appeared on an earlier date) columns to Transactions; created Reconciliation sheet with Department/Approved USD (Paid or Approved non-duplicates summed alphabetically: Engineering 1235, Facilities 1650, Finance 1500, Sales 1325, TOTAL 5710), TOTAL row, and column chart; saved as Documents/Vendor_Ledger_Reviewed.xlsx and exported entire workbook to Documents/Vendor_Ledger_Reviewed.pdf, leaving the original unchanged.",
+    "exception": null
+  },
+  "video": {
+    "file": "recording.mp4",
+    "sha256": "d85ed36a3278af7c24d942786b7907fe58e6f44a66fb33d4a2f0179c3c42a4c5",
+    "size_bytes": 21524068,
+    "container_format": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration_seconds": 606.0,
+    "video_codec": "h264",
+    "pix_fmt": "yuv420p",
+    "width": 1280,
+    "height": 800,
+    "r_frame_rate": "15/1",
+    "avg_frame_rate": "15/1",
+    "frame_count": "9090",
+    "bit_rate": "284146",
+    "recording_started_utc": "2026-12-23T01:50:21.767438Z",
+    "recording_ended_utc": "2026-12-23T02:00:29.836267Z",
+    "recording_ended_source": "recorder_last_heartbeat_or_video_end_fallback",
+    "capture_method": "Continuous ffmpeg x11grab screen capture of the real Xvfb :1 desktop (1280x800, 15 fps target, wall-clock timestamps, libx264 ultrafast CRF 20, yuv420p, mouse cursor drawn) recorded as fragmented MP4 from GUI initialization until environment shutdown. The raw capture is retained outside the repository; see published_encoding for how recording.mp4 was produced from it.",
+    "published_encoding": {
+      "mode": "transcoded_from_raw_capture_for_repository_size",
+      "source": "raw fragmented capture",
+      "encoder": "libx264",
+      "preset": "slow",
+      "crf": 23,
+      "target_fps": 15,
+      "gop": 30,
+      "pix_fmt": "yuv420p",
+      "reason": "lossless remux exceeded 48000000 bytes; single transcodes from raw capture with readable UI/mouse detail"
+    },
+    "raw_capture": {
+      "format": "fragmented-mp4 (libx264, same bitstream as recording.mp4)",
+      "sha256": "bf996cdb78ccacf28be942998b7298a7bbf7e2520b7b299f4a5049036e19c6f7",
+      "size_bytes": 92273002,
+      "duration_seconds": 606.0,
+      "retained_at": "local capture archive (outside repository)"
+    },
+    "coverage": {
+      "video_start_before_first_step": true,
+      "video_end_after_last_step": false,
+      "start_lead_seconds": 4.763,
+      "video_end_minus_last_step_seconds": -1.811,
+      "recorder_end_minus_last_step_seconds": 0.258,
+      "recorder_end_minus_video_end_seconds": 2.069,
+      "final_screenshot": "screenshot_ep122.webp",
+      "final_frame_vs_last_screenshot_mae": 1.6902,
+      "final_frame_vs_last_screenshot_correlation": 0.999454,
+      "final_frame_matches_last_screenshot": true,
+      "video_covers_trajectory": true
+    }
+  },
+  "files": {
+    "trajectory": "trajectory.json",
+    "trajectory_sha256": "2da050c8f6da0540a612765afffbf6f8f5e89e09228d785342292b6bd3934b1c",
+    "alignment": "alignment.json",
+    "recording_metadata": "recording_metadata.json",
+    "verifier": "verifier/",
+    "artifacts": "artifacts/"
+  },
+  "alignment_verification": {
+    "agent_steps_checked": 122,
+    "skipped_non_full_frame_screenshots": 1,
+    "mean_corr_at_claimed_time": 0.99711,
+    "min_corr_at_claimed_time": 0.80138,
+    "fraction_steps_corr_ge_0.95_at_claimed_time": 0.9836,
+    "distinctive_local_lag_median_seconds": 0.439,
+    "distinctive_p50_abs_local_lag_seconds": 1.127,
+    "fraction_distinctive_local_lag_within_1s": 0.4754
+  }
+}

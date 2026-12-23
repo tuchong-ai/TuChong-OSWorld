@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "task_id": "task_05",
+  "task_name": "Inbox Triage and Archive",
+  "record_type": "success",
+  "run": {
+    "job_name": "osw_record_20261222_t05_r2",
+    "trial_name": "task_05_inbox_triage__j6R4HTF",
+    "trial_id": "6d306080-2284-456a-9bc5-aeb0d8bbe6b2",
+    "task_name": "tuchong-ai-lab/osw-05-inbox-triage",
+    "model": "anthropic/deepseek-v4.1-flash",
+    "agent": {
+      "name": "computer-1",
+      "version": "1.0.0",
+      "model_name": "anthropic/deepseek-v4.1-flash"
+    },
+    "trajectory_schema": "ATIF-v1.8",
+    "session_id": "d762c812-2c6b-4aed-a26a-f0905c18d610",
+    "started_at": "2026-12-22T13:09:02.911847Z",
+    "finished_at": "2026-12-22T13:23:23.067006Z",
+    "reward_valid": true,
+    "reward": 1.0,
+    "checks_passed": 21,
+    "checks_total": 21,
+    "partial_score": 1.0,
+    "goal_checks_passed": 20,
+    "goal_checks_total": 20,
+    "early_termination_reason": "task_complete",
+    "n_episodes": 164,
+    "trajectory_steps": 165,
+    "screenshot_count": 165,
+    "final_answer": "Completed Inbox triage per policy: created Triage folders (Invoices, Contracts, Reports, Media, Duplicates); renamed a_invoice_scan.pdf to INVOICE_NORTHWINDPAPER_2025-10-04.pdf (Invoices) and scan_contract.pdf to CONTRACT_BLUEHARBORLLC_2025-11-01.pdf (Contracts); moved duplicate invoice_draft.pdf unchanged to Duplicates; filed notes_client_call.txt, q4_metrics.md, vendor_quote.txt to Reports; filed warehouse_door.jpg and whiteboard_photo.png to Media; created Reports/2025-Q4-reports.zip with the report files at the archive root; wrote ~/Desktop/triage_report.csv (header + 8 rows sorted by source_filename); Inbox is now empty.",
+    "exception": null
+  },
+  "video": {
+    "file": "recording.mp4",
+    "sha256": "84282b192f49fa57bf5fe6ac00704419cbec4e7aafb47c3b9678e2f5ace90db5",
+    "size_bytes": 12493462,
+    "container_format": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration_seconds": 838.0,
+    "video_codec": "h264",
+    "pix_fmt": "yuv420p",
+    "width": 1280,
+    "height": 800,
+    "r_frame_rate": "15/1",
+    "avg_frame_rate": "15/1",
+    "frame_count": "12570",
+    "bit_rate": "119269",
+    "recording_started_utc": "2026-12-22T13:09:09.395373Z",
+    "recording_ended_utc": "2026-12-22T13:23:10.055751Z",
+    "recording_ended_source": "recorder_last_heartbeat_or_video_end_fallback",
+    "capture_method": "Continuous ffmpeg x11grab screen capture of the real Xvfb :1 desktop (1280x800, 15 fps target, wall-clock timestamps, libx264 ultrafast CRF 20, yuv420p, mouse cursor drawn) recorded as fragmented MP4 from GUI initialization until environment shutdown. The raw capture is retained outside the repository; see published_encoding for how recording.mp4 was produced from it.",
+    "published_encoding": {
+      "mode": "transcoded_from_raw_capture_for_repository_size",
+      "source": "raw fragmented capture",
+      "encoder": "libx264",
+      "preset": "slow",
+      "crf": 23,
+      "target_fps": 15,
+      "gop": 30,
+      "pix_fmt": "yuv420p",
+      "reason": "lossless remux exceeded 48000000 bytes; single transcodes from raw capture with readable UI/mouse detail"
+    },
+    "raw_capture": {
+      "format": "fragmented-mp4 (libx264, same bitstream as recording.mp4)",
+      "sha256": "b8d87a6181124a0c3702491baaa39a4e853479445ae781044736acdc270623b1",
+      "size_bytes": 50065702,
+      "duration_seconds": 838.0,
+      "retained_at": "local capture archive (outside repository)"
+    },
+    "coverage": {
+      "video_start_before_first_step": true,
+      "video_end_after_last_step": false,
+      "start_lead_seconds": 10.083,
+      "video_end_minus_last_step_seconds": -2.299,
+      "recorder_end_minus_last_step_seconds": 0.361,
+      "recorder_end_minus_video_end_seconds": 2.66,
+      "final_screenshot": "screenshot_ep163.webp",
+      "final_frame_vs_last_screenshot_mae": 2.43,
+      "final_frame_vs_last_screenshot_correlation": 0.998479,
+      "final_frame_matches_last_screenshot": true,
+      "video_covers_trajectory": true
+    }
+  },
+  "files": {
+    "trajectory": "trajectory.json",
+    "trajectory_sha256": "0a7fc84999d0805abbfe2687697218792d193b2abad14e2ca762d84c487d97a4",
+    "alignment": "alignment.json",
+    "recording_metadata": "recording_metadata.json",
+    "verifier": "verifier/",
+    "artifacts": "artifacts/"
+  },
+  "alignment_verification": {
+    "agent_steps_checked": 159,
+    "skipped_non_full_frame_screenshots": 5,
+    "mean_corr_at_claimed_time": 0.97043,
+    "min_corr_at_claimed_time": 0.26785,
+    "fraction_steps_corr_ge_0.95_at_claimed_time": 0.9434,
+    "distinctive_local_lag_median_seconds": -0.021,
+    "distinctive_p50_abs_local_lag_seconds": 1.23,
+    "fraction_distinctive_local_lag_within_1s": 0.3648
+  }
+}

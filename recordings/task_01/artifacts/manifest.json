@@ -1,0 +1,34 @@
+[
+  {
+    "source": "/logs/artifacts",
+    "destination": "artifacts/logs/artifacts",
+    "type": "directory",
+    "status": "ok",
+    "service": null,
+    "exclude": []
+  },
+  {
+    "source": "/home/oai/Documents/Vendor_Ledger_Reviewed.xlsx",
+    "destination": "artifacts/home/oai/Documents/Vendor_Ledger_Reviewed.xlsx",
+    "type": "file",
+    "status": "ok",
+    "service": null,
+    "exclude": []
+  },
+  {
+    "source": "/home/oai/Documents/Vendor_Ledger_Reviewed.pdf",
+    "destination": "artifacts/home/oai/Documents/Vendor_Ledger_Reviewed.pdf",
+    "type": "file",
+    "status": "ok",
+    "service": null,
+    "exclude": []
+  },
+  {
+    "source": "/home/oai/Documents/Vendor_Ledger.xlsx",
+    "destination": "artifacts/home/oai/Documents/Vendor_Ledger.xlsx",
+    "type": "file",
+    "status": "ok",
+    "service": null,
+    "exclude": []
+  }
+]

@@ -2,12 +2,12 @@ cff-version: 1.2.0
 message: >-
   If this dataset supports your research, please cite it using the
   following metadata.
-title: 'TuChong-OSWorld v3.1.0: Public Release (All Five Tasks + Real-Model Trajectories)'
+title: 'TuChong-OSWorld v3.2.0: Public Release (All Five Tasks + Real-Model Trajectories + Full GUI Recordings)'
 authors:
   - name: Tuchong AI Lab
 type: dataset
-date-released: '2026-12-18'
-version: 'v3.1.0'
+date-released: '2026-12-22'
+version: 'v3.2.0'
 repository-code: 'https://github.com/tuchong-ai/TuChong-OSWorld'
 abstract: >-
   TuChong-OSWorld is an OSWorld-compatible GUI and computer-use benchmark
@@ -17,8 +17,10 @@ abstract: >-
   LibreOffice Writer postmortem authoring, browser-based ERP exception
   handling and calendar scheduling, and desktop inbox triage with archive
   handling, provided in Harbor-native and OSWorld-compatible formats. It also
-  includes a real-model trajectory dataset with 3 official success trajectories
-  and 13 curated model-failure trajectories.
+  includes a v3.1.0 real-model trajectory dataset with 3 official success
+  trajectories and 13 curated model-failure trajectories, plus the v3.2.0
+  recorded-run dataset with full-length continuous GUI recordings, synchronized
+  trajectories, alignment maps, and verifier results for all five tasks.
   Difficulty labels are rubric-based; multi-model calibration has not been
   run. The guarded runtime is verified on linux/arm64.
 keywords:

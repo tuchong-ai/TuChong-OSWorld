@@ -2,9 +2,9 @@
 
 ## Dataset Overview
 
-- **Name:** Tuchong-OSWorld 3.1.0 — Public Release (`tuchong-ai-lab/tuchong-osworld-demo-v3`)
-- **Scale:** all five tasks from the acceptance-verified Tuchong-OSWorld 3.0.0 release (task packages remain version `3.0.0`), plus **16 real-model trajectories**: **3 success trajectories** and **13 model-failure trajectories** (2,232 WebP screenshots).
-- **Formats:** Harbor-native task packages (`harbor/`), OSWorld-compatible task JSONs + adapter (`osworld/`), and trajectory dataset (`trajectories/`).
+- **Name:** Tuchong-OSWorld 3.2.0 — Public Release (`tuchong-ai-lab/tuchong-osworld-demo-v3`)
+- **Scale:** all five tasks from the acceptance-verified Tuchong-OSWorld 3.0.0 release (task packages remain version `3.0.0`); **16 historical real-model trajectories** from v3.1.0 (**3 success**, **13 model-failure**, 2,232 WebP screenshots); and the **v3.2.0 recorded-run dataset** with **5 full-length continuous GUI recordings** and **5 synchronized trajectories** (546 steps, 539 screenshots, 2895.0 s of MP4, 129.2 MB; 4 success / 1 completed).
+- **Formats:** Harbor-native task packages (`harbor/`), OSWorld-compatible task JSONs + adapter (`osworld/`), historical trajectory dataset (`trajectories/`), and recorded-run dataset (`recordings/`; H.264 MP4 + ATIF trajectory + alignment JSON).
 - **Categories:** `libreoffice_calc` (1), `libreoffice_writer` (1), `chrome` (2), `os` (1).
 - **Applications:** LibreOffice Calc; LibreOffice Writer with Mousepad; Chromium with the local HarborOps ERP app; Chromium with the local ScheduleHub app; Thunar, Mousepad, Xpdf, Ristretto, and File Roller.
 - **Task types:** spreadsheet reconciliation; policy-based postmortem document authoring; browser ERP exception resolution with collateral-invariant preservation and handoff email; cross-timezone workshop constraint scheduling; desktop inbox triage with duplicate handling, archive creation, and CSV reporting.
@@ -12,7 +12,7 @@
 - **Verifiers:** fixed-checklist Python verifiers with 252 total checks (87 / 70 / 48 / 26 / 21); reward 1.0 iff every check passes.
 - **Source:** tasks, fixtures, verifiers, guard, adapter, and trajectories authored/produced by Tuchong AI Lab. Task fixtures are generated from code; no third-party creative content is included.
 - **License:** TuChong-OSWorld 3.0 Public Demo Dataset License — free for non-commercial academic research and evaluation, no redistribution, citation required; commercial use requires a written license.
-- **Release:** tag `v3.1.0` (repository/public packaging), 2026-12-18; task packages version `3.0.0`.
+- **Release:** tag `v3.2.0` (records release), 2026-12-22; task packages version `3.0.0`; prior release tag `v3.1.0` (public tasks + historical trajectories), 2026-12-18.
 
 ## Task Inventory
 
@@ -50,10 +50,41 @@ Per-task summaries, paths, digests, and Oracle/NOP results are in
   See `trajectories/README.md` and `docs/TRAJECTORY_FORMAT.md` for field details
   and usage examples.
 
+
+## Recorded Runs (v3.2.0)
+
+- **Contents:** one continuously captured real-GUI run per task under
+  `recordings/task_0X/`: `recording.mp4` (full interaction video),
+  `trajectory.json` (original ATIF-v1.8 trajectory from the same trial),
+  `screenshot_*.webp`, `alignment.json`, `alignment_verification.json`,
+  `recording_metadata.json`, `summary.json`, `verifier/`, and `artifacts/`.
+- **Results:** 4 of 5 recorded runs achieved official `reward=1.0` and 1 completed non-success trial is preserved with full recordings; per task: task_01 reward 0.00 (86/87); task_02 reward 1.00 (70/70); task_03 reward 1.00 (48/48); task_04 reward 1.00 (26/26); task_05 reward 1.00 (21/21).
+- **`task_01` result note:** completed non-success trial (86/87); only failed check is `pdf_has_transactions_header` because the model exported the PDF with the Transactions header truncated at column J (`Amount (UDuplicate?`). Five complete recorded retries reproduced the limitation (best 86/87; also 84/87 and 59/87); the packaged run is a best complete recorded attempt. No success is claimed; recording, trajectory, verifier result, and artifacts are from the same trial.
+- **Video:** 1280×800, 15 fps target, H.264 (yuv420p), mouse cursor drawn, no audio; total
+  2895.0 s, 129.2 MB across 5 MP4 files.
+- **Capture:** container-side `ffmpeg -f x11grab` continuous capture of real Xvfb
+  `:1` from GUI initialization (before the first agent turn) to Harbor task-container
+  shutdown; raw fragmented captures retained outside the repository; published MP4s are
+  lossless stream-copy remuxes or documented one-pass size-cap transcodes from raw.
+  The recording-only overlay adds `ffmpeg` + recorder to the exact v3.1.0 task image;
+  task logic, initial state, guard, verifier, expected values, and artifacts are unchanged.
+- **Alignment:** wall-clock anchor from `recording_metadata.json`; step offsets are
+  `step_timestamp − recording_start_epoch` with **±2 s** stated tolerance and bracketed
+  `action_window_seconds` (ATIF step timestamps are recorded after action execution +
+  post-action screenshot capture). Independent 0.5 s frame-vs-screenshot checks are in
+  each task's `alignment_verification.json`; final video frames are compared with the
+  final observation screenshots.
+- **Provenance:** Harbor 0.27.0, `computer-1` v1.0.0,
+  `anthropic/deepseek-v4.1-flash` (`anthropic_messages`), 1280×800, temperature 0.7,
+  max_turns 360, one concurrent trial; task packages v3.0.0 (unchanged).
+- **Machine-readable index:** `recordings/MANIFEST.json`; format and usage:
+  `docs/RECORDING_FORMAT.md` and `recordings/README.md`.
+
 ## Public Release and Scope
 
 All five tasks of Tuchong-OSWorld 3.0.0 are included in this public release,
-along with the trajectory dataset described above. The release includes
+along with the historical v3.1.0 trajectory dataset and the v3.2.0 recorded-run
+dataset described above. The release includes
 Harbor-native and OSWorld-compatible task packages, shared guarded runtime,
 initialization scripts, Oracle reference solutions, verifiers, expected-value
 files, and documentation. Internal release-audit/validation dossiers, private
@@ -103,6 +134,7 @@ Validated on a native `linux/arm64` Docker host (Harbor 0.27.0, OSWorld commit
 | GUI / PyAutoGUI behavior matrix | 12/12 PASS |
 | Dataset integrity (`tools/verify_dataset.py`) | ALL PASS (tasks + trajectories + checksums) |
 | Trajectory dataset | 3 success / 13 model-failure / 16 total; counts, paths, checks, ATIF JSON, and 2,232 WebP screenshots validated (2,216 observation references + 16 initial screenshots) |
+| Recorded runs (v3.2.0) | 5 recorded trials (4 success, 1 completed); 546 trajectory steps, 539 screenshots, 2895.0 s H.264 MP4 (129.2 MB); videos decoded, trajectory/image/alignment checks and manifest hashes PASS |
 
 Detailed results and residual risks are published in the release notes and
 package documentation.

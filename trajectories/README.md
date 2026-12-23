@@ -6,6 +6,11 @@ images, verifiers, and scoring logic are unchanged from the public task packages
 this directory records actual agent rollouts, including both successful attempts
 and curated model-behavior failures.
 
+> **v3.2.0 note:** this historical collection is preserved unchanged. The
+> v3.2.0 recorded runs (full-length continuous GUI MP4 recordings plus the
+> synchronized success trajectory and verifier artifacts from the same trial)
+> live under [`../recordings/`](../recordings/README.md).
+
 ## Statistics
 
 | Task | Success trajectories | Model-failure trajectories | Total |

@@ -11,7 +11,8 @@
 [![Verifier Checks](https://img.shields.io/badge/Verifier_Checks-252_Fixed-8B5CF6?style=flat-square)](#quality--evaluation--质量与评测)
 [![Trajectories](https://img.shields.io/badge/Trajectories-3_Success_%C2%B7_13_Model_Failure-F59E0B?style=flat-square)](#trajectory-dataset--轨迹数据集)
 [![Architecture](https://img.shields.io/badge/Runtime-linux%2Farm64-0EA5E9?style=flat-square)](#reproducibility--可复现性)
-[![Release](https://img.shields.io/badge/Release-v3.1.0-6B7280?style=flat-square)](https://github.com/tuchong-ai/TuChong-OSWorld/releases/tag/v3.1.0)
+[![Recordings](https://img.shields.io/badge/Recordings-5_Full_MP4_Runs-EC4899?style=flat-square)](#recordings)
+[![Release](https://img.shields.io/badge/Release-v3.2.0-6B7280?style=flat-square)](https://github.com/tuchong-ai/TuChong-OSWorld/releases/tag/v3.2.0)
 [![Access](https://img.shields.io/badge/Access-Public_Release_%C2%B7_Demo_License-EF4444?style=flat-square)](#data-access--数据获取)
 
 <p>
@@ -19,6 +20,7 @@
   <a href="#public-release--公开发布">Public Release</a> ·
   <a href="#task-coverage--任务覆盖">Tasks</a> ·
   <a href="#trajectory-dataset--轨迹数据集">Trajectories</a> ·
+  <a href="#recordings">Recordings</a> ·
   <a href="#repository-layout--仓库结构">Layout</a> ·
   <a href="#quick-start--快速上手">Quick Start</a> ·
   <a href="#quality--evaluation--质量与评测">Quality</a> ·
@@ -37,11 +39,11 @@
 
 **图虫 Tuchong-OSWorld** 面向真实桌面工作流评测 GUI / Computer-Use 智能体：电子表格对账、浏览器业务应用操作、以及多应用桌面文件管理。每个任务都附带版本钉定的 Docker 环境、确定性初始状态、受保护的进程边界与确定性固定检查清单验证器，并同时提供 **Harbor 原生** 与 **OSWorld 兼容** 两种格式（后者通过适配器接入未修改的官方 OSWorld harness）。
 
-This repository hosts the **public release (`v3.1.0`)** of Tuchong-OSWorld 3.0: all **5 tasks** from the acceptance-verified 3.0 release, spanning 4 application categories, with **252 fixed verifier checks** in total, plus a **real-model trajectory dataset** containing **3 official `reward=1.0` success trajectories** and **13 curated model-failure trajectories**. The public release data is free for non-commercial academic research and evaluation; commercial use and custom dataset services require a separate written license — see [Data Access](#data-access--数据获取).
+This repository hosts the **public release (`v3.2.0`)** of Tuchong-OSWorld 3.0: all **5 tasks** from the acceptance-verified 3.0 release, spanning 4 application categories, with **252 fixed verifier checks** in total, a **historical real-model trajectory dataset** (3 official `reward=1.0` success trajectories and 13 curated model-failure trajectories, v3.1.0), and the **v3.2.0 recorded-run dataset** under [`recordings/`](recordings/README.md) providing a **full-length continuous GUI recording, synchronized trajectory, alignment map, and verifier result for every task** — 4 of 5 recorded runs achieved official `reward=1.0` and 1 completed non-success trial is preserved with full recordings. The public release data is free for non-commercial academic research and evaluation; commercial use and custom dataset services require a separate written license — see [Data Access](#data-access--数据获取).
 
-本仓库发布 **Tuchong-OSWorld 3.0 的正式公开版本（`v3.1.0`）**：包含已验收 3.0 版本的全部 **5 个任务**，覆盖 4 个应用类别，共 **252 项固定验证检查**；同时提供真实模型 **GUI 轨迹数据集**，包含 **3 条官方 `reward=1.0` 成功轨迹** 与 **13 条经过筛选的模型能力失败轨迹**。公开版本数据免费供非商业学术研究与评估使用；商业用途与定制数据服务需另行书面授权，详见 [Data Access · 数据获取](#data-access--数据获取)。
+本仓库发布 **Tuchong-OSWorld 3.0 的正式公开版本（`v3.2.0`）**：包含已验收 3.0 版本的全部 **5 个任务**，覆盖 4 个应用类别，共 **252 项固定验证检查**；同时提供 **历史真实模型轨迹数据集**（3 条官方 `reward=1.0` 成功轨迹与 13 条经过筛选的模型能力失败轨迹，v3.1.0），以及 [`recordings/`](recordings/README.md) 下的 **v3.2.0 录屏数据集**——为每个任务提供**完整连续 GUI 操作录屏、同一执行轮次的同步轨迹、对齐映射与验证器结果**——4/5 条录屏运行取得官方 `reward=1.0`，其余 1 条作为完成的非成功运行如实保留。公开版本数据免费供非商业学术研究与评估使用；商业用途与定制数据服务需另行书面授权，详见 [Data Access · 数据获取](#data-access--数据获取)。
 
-> **Release line.** `v3.1.0` is the public release that publishes all five accepted 3.0 tasks (task packages remain version `3.0.0`) and adds the real-model trajectory dataset. Task content, verifiers, and scoring logic are unchanged from the accepted 3.0 artifacts; repository layout, packaging metadata, and trajectory data were added or updated for this release (see [`CHANGELOG.md`](CHANGELOG.md)).
+> **Release line.** `v3.2.0` adds full-length continuous GUI recordings and synchronized trajectories for all five tasks under [`recordings/`](recordings/README.md), on top of the v3.1.0 public task packages and historical trajectory dataset. Task content, task packages, verifiers, and scoring logic remain unchanged from the accepted 3.0 artifacts (task packages remain version `3.0.0`); repository layout, packaging metadata, recordings, and recorded-run data were added or updated for this release (see [`CHANGELOG.md`](CHANGELOG.md)).
 
 ---
 
@@ -53,7 +55,9 @@ This repository contains the complete five-task public release:
   and OSWorld-compatible formats, the shared guarded desktop base, initialization
   scripts, Oracle reference solutions, verifiers, expected-value files,
   documentation, and the real-model trajectory dataset under `trajectories/`
-  (success and curated model-failure rollouts).
+  (success and curated model-failure rollouts), plus the v3.2.0 recorded-run dataset
+  under [`recordings/`](recordings/README.md) (continuous desktop MP4 recordings,
+  synchronized trajectories, alignment maps, verifier results, and artifacts for all five tasks).
 - **What is not public:** internal release-audit/validation dossiers, private
   evaluation infrastructure, and custom datasets/services. Commercial use of the
   public data requires a separate written license — see [Data Access](#data-access--数据获取).
@@ -104,7 +108,8 @@ This repository contains the complete five-task public release:
 | Estimated GUI actions · 预计 GUI 动作 | 380 |
 | Difficulty labels (rubric) · 难度标签（规则标注） | L3 ×3, L4 ×2 |
 | Formats · 数据格式 | Harbor-native + OSWorld-compatible |
-| Trajectories · 轨迹数量 | 3 success / 13 model-failure / 16 total (2,232 screenshots) |
+| Trajectories · 轨迹数量 | 16 historical (v3.1.0: 3 success / 13 model-failure, 2,232 screenshots) + 5 recorded-run trajectories (v3.2.0: 546 steps, 539 screenshots) |
+| Recorded runs · 录屏运行 | 5 tasks: 4 success / 1 completed; 2895.0 s total video, 129.2 MB MP4 |
 | Verified runtime architecture · 已验证架构 | `linux/arm64` |
 | Docker images · 镜像 | 1 base + 5 task images |
 | Task package version · 任务包版本 | `3.0.0` (`v3.1.0` public packaging) |
@@ -116,11 +121,55 @@ Per-task metadata, digests, and Oracle/NOP results are in [`INDEX.jsonl`](INDEX.
 
 ---
 
+
+<a id="recordings"></a>
+## Recorded Runs & Full Interaction Videos · 录屏与同步轨迹
+
+**v3.2.0** adds a complete recorded GUI execution for each of the five tasks under [`recordings/`](recordings/README.md). Each task provides:
+
+- **Task Definition** — Harbor task package and OSWorld JSON under [`harbor/tasks/`](harbor/tasks/) / [`osworld/`](osworld/);
+- **Agent Trajectory** — original Harbor `computer-1` ATIF-v1.8 JSON plus every observation screenshot;
+- **Full Interaction Recording** — continuous `recording.mp4` of the real desktop from environment initialization through task end (whether it completed successfully or not);
+- **Execution Result** — official verifier `reward.json` / `checks.json`, final answer, collected artifacts, and run summary;
+- **Environment Information** — task environment definition plus recorder metadata (start/end UTC, capture parameters).
+
+| Task | Description | Trajectory | Recording | Result |
+|---|---|---|---|---|
+| `task_01` | Vendor Ledger Reconciliation | [JSON](recordings/task_01/trajectory.json) | [MP4](recordings/task_01/recording.mp4) | Completed · reward 0.00 (86/87) |
+| `task_02` | Incident Postmortem Finalization | [JSON](recordings/task_02/trajectory.json) | [MP4](recordings/task_02/recording.mp4) | Success · reward 1.00 (70/70) |
+| `task_03` | HarborOps Order Exception Resolution | [JSON](recordings/task_03/trajectory.json) | [MP4](recordings/task_03/recording.mp4) | Success · reward 1.00 (48/48) |
+| `task_04` | Workshop Scheduling | [JSON](recordings/task_04/trajectory.json) | [MP4](recordings/task_04/recording.mp4) | Success · reward 1.00 (26/26) |
+| `task_05` | Inbox Triage and Archive | [JSON](recordings/task_05/trajectory.json) | [MP4](recordings/task_05/recording.mp4) | Success · reward 1.00 (21/21) |
+
+| Task | Video duration | Resolution | FPS | Codec / pixel format | Size |
+|---|---:|---|---:|---|---:|
+| `task_01` | 10:06 | 1280×800 | 15/1 | h264 / yuv420p | 20.5 MB |
+| `task_02` | 16:33 | 1280×800 | 15/1 | h264 / yuv420p | 42.6 MB |
+| `task_03` | 2:41 | 1280×800 | 15/1 | h264 / yuv420p | 20.3 MB |
+| `task_04` | 4:57 | 1280×800 | 15/1 | h264 / yuv420p | 33.8 MB |
+| `task_05` | 13:58 | 1280×800 | 15/1 | h264 / yuv420p | 11.9 MB |
+
+- **How it was captured:** real-model execution with Harbor 0.27.0 `computer-1` v1.0.0 + `anthropic/deepseek-v4.1-flash` (`anthropic_messages`), desktop 1280×800, one trial at a time; `ffmpeg -f x11grab` continuously captured the actual Xvfb `:1` desktop with mouse cursor drawn, starting before the agent's first turn and running until Harbor stopped the task container. No screenshot slideshows, trajectory replays, or promotional edits.
+- **Single-run integrity:** the trajectory, recording, alignment map, verifier result, and artifacts in each `recordings/task_0X/` directory come from the **same Harbor trial**. The raw fragmented capture is retained outside the repository; published MP4s are lossless stream-copy remuxes, or documented one-pass size-cap transcodes from raw (`summary.json` → `video.published_encoding`).
+- **Recording-only overlay:** the capture environment adds `ffmpeg` and a screen recorder to the exact v3.1.0 task image; task instruction, initial state, guard, verifier, expected values, and artifacts are unchanged. The verifier ran in its separate official image.
+- **Alignment:** `alignment.json` anchors every ATIF step to UTC wall-clock video offsets and brackets each action in an `action_window_seconds`; `alignment_verification.json` independently checks full-frame screenshots against sampled video frames (mean correlation and claimed-time agreement are in [`recordings/README.md`](recordings/README.md)). Terminal `done` steps may fall just after the last flushed fragment; the final video frame is verified against the final observation screenshot.
+- **Files:** [`recordings/README.md`](recordings/README.md) · [`recordings/MANIFEST.json`](recordings/MANIFEST.json) · [`docs/RECORDING_FORMAT.md`](docs/RECORDING_FORMAT.md). The v3.1.0 historical trajectory collection under [`trajectories/`](trajectories/README.md) is preserved unchanged.
+
+> **Result note (`task_01`):** `task_01` is a genuine completed non-success recorded run (reward 0.00, **86/87 checks**). Its only failed check is `pdf_has_transactions_header`: the model exported the PDF with the Transactions header truncated at column J (`Amount (UDuplicate?` instead of `Amount (USD)` / `Duplicate?`). Five recorded retries reproduced the limitation (best 86/87; other attempts 84/87 and 59/87); the packaged run is a best complete recorded attempt. The recording, trajectory, verifier result, and artifacts are from the same Harbor trial; no success is claimed.
+>
+> **结果说明（`task_01`）**：`task_01` 为真实的已完成但未成功录屏运行（reward 0.00，**86/87 项检查**）。唯一未通过项为 `pdf_has_transactions_header`：模型导出的 PDF 事务表头在 J 列被截断（显示为 `Amount (UDuplicate?`，缺少 `Amount (USD)` / `Duplicate?` 完整表头）。5 次完整录制重试均复现该模型能力限制（最好 86/87，另见 84/87、59/87）；打包样本为其中一次最佳完整录制。录屏、轨迹、验证器结果与产物来自同一次 Harbor trial，不声称成功。
+
+**录屏数据集（v3.2.0）**：`recordings/task_01`–`task_05` 各包含同一次真实 Harbor 执行的完整连续桌面录屏 `recording.mp4`、原始 ATIF 轨迹 `trajectory.json`、动作-视频对齐 `alignment.json`、验证器结果与产物。录屏使用容器内 `ffmpeg -f x11grab` 对真实 Xvfb `:1` 桌面连续采集（1280×800、15 fps、绘制鼠标指针），从环境初始化开始至任务容器关闭，不用截图拼接、不重放轨迹、不做剪辑或水印。每个任务的具体结果、视频参数与对齐校验见 [`recordings/README.md`](recordings/README.md) 与 [`docs/RECORDING_FORMAT.md`](docs/RECORDING_FORMAT.md)。
+
+---
+
 ## Trajectory Dataset · 轨迹数据集
 
-The repository includes a real-model GUI trajectory dataset under
+The repository includes a historical real-model GUI trajectory dataset under
 [`trajectories/`](trajectories/README.md), collected with Harbor's `computer-1`
-agent against the five task packages:
+agent against the five task packages (v3.1.0, preserved unchanged here). The v3.2.0
+recorded runs with full-length videos and their synchronized success trajectories
+live under [`recordings/`](recordings/README.md).
 
 | Task ID | Success trajectories | Model-failure trajectories | Total |
 |---|---:|---:|---:|
@@ -180,6 +229,7 @@ TuChong-OSWorld/
 │   ├── HARBOR_FORMAT.md          # Harbor-native format · Harbor 格式
 │   ├── OSWORLD_FORMAT.md         # OSWorld-compatible format · OSWorld 兼容格式
 │   ├── TRAJECTORY_FORMAT.md      # Trajectory dataset format + usage · 轨迹格式与使用
+│   ├── RECORDING_FORMAT.md       # Recorded-run video/alignment format + usage · 录屏与对齐格式
 │   ├── SECURITY_MODEL.md         # Guard and trust boundary · 安全模型
 │   ├── VERIFIER_SPEC.md          # Fixed-check verifier spec · 验证器规格
 │   ├── ENVIRONMENT_BUILD.md      # Images, build contract, architecture · 环境构建
@@ -188,10 +238,14 @@ TuChong-OSWorld/
 ├── images/
 │   ├── images.jsonl              # Image manifest · 镜像清单
 │   └── README.md
-├── trajectories/                 # Real-model GUI trajectories · 真实模型轨迹数据集
+├── trajectories/                 # v3.1.0 historical real-model GUI trajectories · 历史真实模型轨迹
 │   ├── README.md
 │   ├── MANIFEST.json             # Counts, paths, per-file hashes · 数量/路径/哈希
 │   └── task_01/ … task_05/       # Per-task success/ and failed/ attempt directories
+├── recordings/                   # v3.2.0 recorded runs: videos + synchronized trajectories
+│   ├── README.md
+│   ├── MANIFEST.json             # Counts, video params, per-file hashes · 数量/参数/哈希
+│   └── task_01/ … task_05/       # recording.mp4, trajectory.json, alignment.json, summary.json, verifier/, artifacts/
 ├── harbor/                       # Harbor-native package · Harbor 原生包
 │   ├── build.sh                  # Build base + five task images · 构建脚本
 │   ├── dataset.toml              # Dataset manifest with task tree digests

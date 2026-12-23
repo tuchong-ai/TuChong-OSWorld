@@ -3,11 +3,13 @@ Copyright (c) 2026 Tuchong AI Lab (图虫)
 
 1. Scope
 
-   This License governs the public demo materials distributed in this
-   repository at tag v3.0.0 ("Demo Data"): task instructions, task
-   specifications, environment definitions and initialization scripts, verifier
-   programs, expected-value files, golden fixtures, compatibility adapters,
-   sample indexes, metadata, and documentation authored by Tuchong AI Lab.
+   This License governs the public materials distributed in this repository
+   at tag v3.0.0 and in the v3.1.0 and v3.2.0 releases ("Demo Data") that are
+   authored by Tuchong AI Lab: task instructions, task specifications,
+   environment definitions and initialization scripts, verifier programs,
+   expected-value files, golden fixtures, compatibility adapters, sample
+   indexes, metadata, documentation, and the Tuchong-authored screen
+   recordings, trajectories, and alignment metadata added in v3.2.0.
 
    It does not govern third-party software, third-party assets, or container
    images built from third-party packages, which remain subject to their own

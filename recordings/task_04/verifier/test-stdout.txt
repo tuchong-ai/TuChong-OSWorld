@@ -1,0 +1,177 @@
+{
+  "reward": 1.0,
+  "checks_passed": 26,
+  "checks_total": 26,
+  "partial_score": 1.0,
+  "goal_checks_passed": 15,
+  "goal_checks_total": 15,
+  "checks": [
+    {
+      "name": "state_file_valid_json",
+      "passed": true,
+      "detail": "loaded /var/lib/schedulehub/state.json",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "people_unchanged",
+      "passed": true,
+      "detail": "people directory must be unchanged",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "rooms_unchanged",
+      "passed": true,
+      "detail": "rooms and equipment must be unchanged",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "messages_unchanged",
+      "passed": true,
+      "detail": "messages must be unchanged",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "hold_removed",
+      "passed": true,
+      "detail": "temporary hold must be deleted",
+      "weight": 1
+    },
+    {
+      "name": "existing_EVT-101_unchanged",
+      "passed": true,
+      "detail": "actual={'attendees': ['amara'], 'date': '2026-02-09', 'duration_minutes': 90, 'end': '15:30', 'id': 'EVT-101', 'room': '', 'start': '14:00', 'title': 'Quarterly planning', 'video_link': ''}",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "existing_EVT-102_unchanged",
+      "passed": true,
+      "detail": "actual={'attendees': ['priya'], 'date': '2026-02-09', 'duration_minutes': 90, 'end': '16:00', 'id': 'EVT-102', 'room': '', 'start': '14:30', 'title': 'Budget review', 'video_link': ''}",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "existing_EVT-103_unchanged",
+      "passed": true,
+      "detail": "actual={'attendees': ['ben'], 'date': '2026-02-10', 'duration_minutes': 60, 'end': '15:00', 'id': 'EVT-103', 'room': '', 'start': '14:00', 'title': 'Sales standup', 'video_link': ''}",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "existing_EVT-104_unchanged",
+      "passed": true,
+      "detail": "actual={'attendees': ['carla'], 'date': '2026-02-11', 'duration_minutes': 480, 'end': '20:00', 'id': 'EVT-104', 'room': '', 'start': '12:00', 'title': 'Customer offsite', 'video_link': ''}",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "existing_EVT-105_unchanged",
+      "passed": true,
+      "detail": "actual={'attendees': ['priya'], 'date': '2026-02-12', 'duration_minutes': 90, 'end': '15:30', 'id': 'EVT-105', 'room': '', 'start': '14:00', 'title': 'Audit committee', 'video_link': ''}",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "existing_EVT-106_unchanged",
+      "passed": true,
+      "detail": "actual={'attendees': [], 'date': '2026-02-13', 'duration_minutes': 90, 'end': '15:00', 'id': 'EVT-106', 'room': 'Mariner', 'start': '13:30', 'title': 'Vendor review', 'video_link': ''}",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "event_count_7",
+      "passed": true,
+      "detail": "count=7 ids=['EVT-101', 'EVT-102', 'EVT-103', 'EVT-104', 'EVT-105', 'EVT-106', 'EVT-201']",
+      "weight": 0,
+      "invariant": true
+    },
+    {
+      "name": "exactly_one_new_event",
+      "passed": true,
+      "detail": "count=1",
+      "weight": 1
+    },
+    {
+      "name": "event_title",
+      "passed": true,
+      "detail": "title='Q1 Launch Readiness Workshop'",
+      "weight": 1
+    },
+    {
+      "name": "event_date",
+      "passed": true,
+      "detail": "date='2026-02-13'",
+      "weight": 1
+    },
+    {
+      "name": "event_start",
+      "passed": true,
+      "detail": "start='14:00'",
+      "weight": 1
+    },
+    {
+      "name": "event_end",
+      "passed": true,
+      "detail": "end='15:30'",
+      "weight": 1
+    },
+    {
+      "name": "event_duration_90",
+      "passed": true,
+      "detail": "duration=90",
+      "weight": 1
+    },
+    {
+      "name": "event_room",
+      "passed": true,
+      "detail": "room='Atlas'",
+      "weight": 1
+    },
+    {
+      "name": "event_all_four_attendees",
+      "passed": true,
+      "detail": "attendees=['amara', 'ben', 'carla', 'priya']",
+      "weight": 1
+    },
+    {
+      "name": "event_video_link",
+      "passed": true,
+      "detail": "video_link='https://meet.harbor.test/q1-launch'",
+      "weight": 1
+    },
+    {
+      "name": "invitations_exactly_4",
+      "passed": true,
+      "detail": "count=4",
+      "weight": 1
+    },
+    {
+      "name": "invitations_event_match",
+      "passed": true,
+      "detail": "matching=4",
+      "weight": 1
+    },
+    {
+      "name": "invitations_all_people",
+      "passed": true,
+      "detail": "people=['amara', 'ben', 'carla', 'priya']",
+      "weight": 1
+    },
+    {
+      "name": "invitations_emails",
+      "passed": true,
+      "detail": "emails=['amara.okafor@example.com', 'ben.sato@example.com', 'carla.mendes@example.com', 'priya.nair@example.com']",
+      "weight": 1
+    },
+    {
+      "name": "invitations_sent_status",
+      "passed": true,
+      "detail": "statuses=['Sent', 'Sent', 'Sent', 'Sent']",
+      "weight": 1
+    }
+  ]
+}

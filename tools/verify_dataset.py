@@ -18,8 +18,9 @@ Checks:
   8. Aggregate counts (tasks, categories, verifier checks) match computed values
   9. images/images.jsonl lists the base image and every per-task image
  10. Trajectory dataset: manifest counts, per-task links, JSON validity, screenshot paths
- 11. No local-path / cache / credential residue in dataset files
- 12. CHECKSUMS.sha256 covers all data payload files and verifies correctly
+ 11. Recorded-run dataset: manifest counts, videos, trajectories, alignment, summaries, hashes
+ 12. No local-path / cache / credential residue in dataset files
+ 13. CHECKSUMS.sha256 covers all data payload files and verifies correctly
      (Release-hosted image archive not yet downloaded is reported as skipped)
 
 Exit status is 0 only when all checks pass.
@@ -586,6 +587,169 @@ def verify(repo: Path) -> bool:
             and bt.get("total_trajectories") == len(succ_runs) + len(fail_runs)
             and bt.get("screenshots") == counts.get("screenshots"),
             f"{bt} vs {counts}",
+        )
+
+    # --- 10b. recorded-run dataset ---
+    rec_root = repo / "recordings"
+    rec_manifest_path = rec_root / "MANIFEST.json"
+    rec_manifest = safe_read_json(rec_manifest_path) if rec_manifest_path.is_file() else None
+    if rec_manifest is None:
+        all_ok &= check("recordings/MANIFEST.json exists and is valid JSON", False)
+    else:
+        all_ok &= check("recordings/MANIFEST.json exists and is valid JSON", True)
+        rec_tasks = rec_manifest.get("task_summary", {})
+        rec_counts = rec_manifest.get("counts", {})
+        traj_ids = {e["task_id"] for e in entries}
+        all_ok &= check(
+            "recordings: README and format documentation exist",
+            (rec_root / "README.md").is_file() and (repo / "docs" / "RECORDING_FORMAT.md").is_file(),
+        )
+        all_ok &= check(
+            "recordings: no debug.json dumps packaged",
+            not list(rec_root.rglob("debug.json")),
+        )
+        all_ok &= check(
+            "recordings: task_summary covers exactly INDEX task IDs",
+            set(rec_tasks) == traj_ids,
+            f"{sorted(rec_tasks)} vs {sorted(traj_ids)}",
+        )
+        all_ok &= check(
+            "recordings: counts match task_summary",
+            rec_counts.get("tasks") == len(rec_tasks)
+            and rec_counts.get("videos") == len(rec_tasks)
+            and rec_counts.get("success", 0) + rec_counts.get("completed_trial", 0) == len(rec_tasks),
+            f"counts={rec_counts}",
+        )
+        actual_rec_files = {
+            p.relative_to(rec_root).as_posix()
+            for p in rec_root.rglob("*")
+            if p.is_file() and p.name != "MANIFEST.json"
+        }
+        manifest_rec_files = {f.get("path"): f for f in rec_manifest.get("files", []) if isinstance(f, dict)}
+        all_ok &= check(
+            "recordings: MANIFEST file list covers actual files",
+            actual_rec_files == set(manifest_rec_files) and rec_manifest.get("file_count") == len(manifest_rec_files),
+            f"actual={len(actual_rec_files)} manifest={len(manifest_rec_files)}",
+        )
+        rec_issues: list[str] = []
+        rec_screenshot_refs = 0
+        for e in entries:
+            tid = e["task_id"]
+            meta = rec_tasks.get(tid) or {}
+            path = meta.get("path")
+            if path != tid:
+                rec_issues.append(f"{tid}: manifest path mismatch ({path!r})")
+                continue
+            tdir = rec_root / path
+            required = [
+                "README.md", "recording.mp4", "trajectory.json", "alignment.json",
+                "alignment_verification.json", "summary.json", "recording_metadata.json",
+                "verifier/reward.json", "verifier/checks.json",
+            ]
+            missing = [name for name in required if not (tdir / name).is_file()]
+            if missing:
+                rec_issues.append(f"{tid}: missing {missing}")
+                continue
+            traj = safe_read_json(tdir / "trajectory.json")
+            summary = safe_read_json(tdir / "summary.json")
+            align = safe_read_json(tdir / "alignment.json")
+            averif = safe_read_json(tdir / "alignment_verification.json")
+            if not isinstance(traj, dict) or not isinstance(traj.get("steps"), list) or not traj["steps"]:
+                rec_issues.append(f"{tid}: invalid trajectory.json")
+                continue
+            if not isinstance(summary, dict) or not isinstance(summary.get("run"), dict):
+                rec_issues.append(f"{tid}: invalid summary.json")
+                continue
+            if not isinstance(align, dict) or not isinstance(align.get("steps"), list):
+                rec_issues.append(f"{tid}: invalid alignment.json")
+                continue
+            if not isinstance(averif, dict) or "mean_corr_at_claimed_time" not in averif:
+                rec_issues.append(f"{tid}: invalid alignment_verification.json")
+                continue
+            run = summary["run"]
+            if summary.get("task_id") != tid or run.get("reward_valid") is not True:
+                rec_issues.append(f"{tid}: summary task_id/reward_valid mismatch")
+            if meta.get("reward") != run.get("reward") or meta.get("checks_passed") != run.get("checks_passed") or meta.get("checks_total") != run.get("checks_total"):
+                rec_issues.append(f"{tid}: manifest/summary reward/check mismatch")
+            if e.get("verifier_checks") != run.get("checks_total"):
+                rec_issues.append(f"{tid}: checks_total {run.get('checks_total')} != task verifier_checks {e.get('verifier_checks')}")
+            if meta.get("record_type") == "success":
+                if not (run.get("reward") == 1.0 and run.get("checks_passed") == run.get("checks_total")):
+                    rec_issues.append(f"{tid}: success record is not reward=1.0/all checks")
+            elif meta.get("record_type") != "completed_trial":
+                rec_issues.append(f"{tid}: unknown record_type {meta.get('record_type')!r}")
+            traj_path = tdir / "trajectory.json"
+            if meta.get("trajectory_sha256") != sha256_file(traj_path) or summary.get("files", {}).get("trajectory_sha256") != sha256_file(traj_path):
+                rec_issues.append(f"{tid}: trajectory_sha256 mismatch")
+            if run.get("trajectory_steps") != len(traj["steps"]) or meta.get("trajectory_steps") != len(traj["steps"]):
+                rec_issues.append(f"{tid}: trajectory step count mismatch")
+            if len(align["steps"]) != len(traj["steps"]):
+                rec_issues.append(f"{tid}: alignment step count {len(align['steps'])} != trajectory {len(traj['steps'])}")
+            shot_files = [p for p in tdir.iterdir() if p.is_file() and p.name.startswith("screenshot_")]
+            if run.get("screenshot_count") != len(shot_files) or meta.get("screenshot_count") != len(shot_files):
+                rec_issues.append(f"{tid}: screenshot_count mismatch ({len(shot_files)})")
+            for step in traj["steps"]:
+                for result in (step.get("observation") or {}).get("results", []):
+                    content = result.get("content")
+                    if not isinstance(content, list):
+                        continue
+                    for item in content:
+                        if isinstance(item, dict) and item.get("type") == "image":
+                            src = (item.get("source") or {}).get("path")
+                            rec_screenshot_refs += 1
+                            if not src or not (tdir / src).is_file():
+                                rec_issues.append(f"{tid}: missing screenshot {src!r}")
+            video = meta.get("video") or {}
+            vfile = tdir / "recording.mp4"
+            if video.get("sha256") != sha256_file(vfile) or video.get("size_bytes") != vfile.stat().st_size:
+                rec_issues.append(f"{tid}: recording.mp4 hash/size mismatch")
+            if summary.get("video", {}).get("sha256") != video.get("sha256"):
+                rec_issues.append(f"{tid}: summary/manifest video sha256 mismatch")
+            cov = video.get("coverage") or {}
+            if not (cov.get("final_frame_matches_last_screenshot") and cov.get("video_covers_trajectory")):
+                rec_issues.append(f"{tid}: video coverage flags not satisfied")
+            anchor = align.get("clock_anchor") or {}
+            if not (anchor.get("video_starts_before_trajectory") and anchor.get("video_ends_after_trajectory")):
+                # final-frame equivalence can cover the short fragment-boundary tail
+                if not cov.get("final_frame_matches_last_screenshot"):
+                    rec_issues.append(f"{tid}: recording does not cover trajectory bounds")
+            if not isinstance(align.get("key_actions"), list) or not align["key_actions"]:
+                rec_issues.append(f"{tid}: missing/empty key_actions")
+        all_ok &= check(
+            f"recordings: 5 task directories valid, trajectories parsed, {rec_screenshot_refs} screenshot references resolved, alignment/JSON/video hashes checked",
+            not rec_issues,
+            f"issues={rec_issues[:5]}" if rec_issues else "",
+        )
+        # verify every manifest file hash
+        rec_hash_issues = []
+        for rel, fmeta in manifest_rec_files.items():
+            fp = rec_root / rel
+            if not fp.is_file():
+                rec_hash_issues.append(f"{rel}: missing")
+                continue
+            if fmeta.get("sha256") != sha256_file(fp) or fmeta.get("size_bytes") != fp.stat().st_size:
+                rec_hash_issues.append(f"{rel}: hash/size mismatch")
+        all_ok &= check(
+            f"recordings: MANIFEST per-file hashes verified ({len(manifest_rec_files)} files)",
+            not rec_hash_issues,
+            f"issues={rec_hash_issues[:5]}" if rec_hash_issues else "",
+        )
+        for e in entries:
+            tid = e["task_id"]
+            if e.get("recording_video") != f"recordings/{tid}/recording.mp4":
+                all_ok &= check(
+                    f"{tid}: INDEX recording_video matches manifest layout",
+                    False, f"{e.get('recording_video')!r}",
+                )
+            elif not (repo / e["recording_video"]).is_file():
+                all_ok &= check(f"{tid}: INDEX recording_video exists", False)
+        br = bundle.get("recordings", {})
+        all_ok &= check(
+            "bundle.json: recordings summary matches manifest counts",
+            br.get("success_runs") == rec_counts.get("success")
+            and br.get("total_runs") == rec_counts.get("tasks")
+            and br.get("total_video_duration_seconds") == rec_counts.get("total_video_duration_seconds"),
+            f"{br} vs {rec_counts}",
         )
 
     # --- 11. residue scan ---
